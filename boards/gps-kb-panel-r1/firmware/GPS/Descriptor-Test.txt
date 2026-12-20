@@ -1,0 +1,1 @@
+PASS: both descriptors round-trip; 18 corruptions rejected

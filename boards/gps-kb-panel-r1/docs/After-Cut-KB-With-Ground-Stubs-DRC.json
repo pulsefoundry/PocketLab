@@ -1,0 +1,151 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-09T23:22:26",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.5",
+    "schematic_parity": [],
+    "source": "After-Cut-KB.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "电路板边缘间距违规 (<电路板配置> 中的 \"板边\" 约束 间距 0.2500 mm; 实际 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 线段",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 60.0
+                    },
+                    "uuid": "374bbbdd-f70d-4cbd-8dbf-13557002068e"
+                },
+                {
+                    "description": "走线 [GND] (F.Cu), 长度: 0.9000 mm",
+                    "pos": {
+                        "x": 135.1,
+                        "y": 96.0
+                    },
+                    "uuid": "710391ed-b11a-46c7-960d-06be2dd770c3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "电路板边缘间距违规 (<电路板配置> 中的 \"板边\" 约束 间距 0.2500 mm; 实际 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 线段",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 60.0
+                    },
+                    "uuid": "374bbbdd-f70d-4cbd-8dbf-13557002068e"
+                },
+                {
+                    "description": "走线 [GND] (F.Cu), 长度: 0.9000 mm",
+                    "pos": {
+                        "x": 135.1,
+                        "y": 82.0
+                    },
+                    "uuid": "a61281d0-941b-468c-92b1-1c6fb6372b45"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "电路板边缘间距违规 (<电路板配置> 中的 \"板边\" 约束 间距 0.2500 mm; 实际 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 线段",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 60.0
+                    },
+                    "uuid": "374bbbdd-f70d-4cbd-8dbf-13557002068e"
+                },
+                {
+                    "description": "走线 [GND] (F.Cu), 长度: 0.9000 mm",
+                    "pos": {
+                        "x": 135.1,
+                        "y": 68.0
+                    },
+                    "uuid": "c5505aa3-9e6c-4e7f-b940-21ecf538ea2f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走线 [GND] (F.Cu), 长度: 0.9000 mm",
+                    "pos": {
+                        "x": 135.1,
+                        "y": 96.0
+                    },
+                    "uuid": "710391ed-b11a-46c7-960d-06be2dd770c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走线 [GND] (F.Cu), 长度: 0.9000 mm",
+                    "pos": {
+                        "x": 135.1,
+                        "y": 82.0
+                    },
+                    "uuid": "a61281d0-941b-468c-92b1-1c6fb6372b45"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走线 [GND] (F.Cu), 长度: 0.9000 mm",
+                    "pos": {
+                        "x": 135.1,
+                        "y": 68.0
+                    },
+                    "uuid": "c5505aa3-9e6c-4e7f-b940-21ecf538ea2f"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        }
+    ]
+}

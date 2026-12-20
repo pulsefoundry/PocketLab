@@ -1,0 +1,5 @@
+{
+  "HPM_datasheet_sha256": "f4e4a11b7a07e64d996e318856850604e6f9fb0d2568cc7f03718cd81e4920e6",
+  "HPM_iomux_header_sha256": "48f5e0c3ef4d174165d128bba77cad3f350eab1191669b101c85cd1659e4f755",
+  "HPM_iomux_url": "https://raw.githubusercontent.com/hpmicro/hpm_sdk/main/soc/HPM6P00/HPM6P81/hpm_iomux.h"
+}

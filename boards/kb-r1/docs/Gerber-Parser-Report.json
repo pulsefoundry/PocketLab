@@ -1,0 +1,22 @@
+{
+  "parser": "gerbonara",
+  "layers": [
+    "top/copper",
+    "top/mask",
+    "top/silk",
+    "top/paste",
+    "bottom/copper",
+    "bottom/mask",
+    "bottom/silk",
+    "bottom/paste",
+    "mechanical/outline"
+  ],
+  "closed_outline_mm": [
+    36,
+    44
+  ],
+  "front_paste_apertures": 75,
+  "bottom_paste_empty": true,
+  "all_layer_files_parsed": true,
+  "connector_mask_openings_verified_per_side": 20
+}

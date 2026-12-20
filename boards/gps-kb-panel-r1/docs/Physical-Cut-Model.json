@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-09",
+  "sections": [
+    {
+      "section": "KB",
+      "unconnected": 0,
+      "expected_exposed_ground_cut_edges": 3,
+      "expected_open_ended_ground_stubs": 3,
+      "other_drc_violations": 0,
+      "model": "Flush trim at nominal board boundary, retain three 0.30 mm GND trace stubs ending at cut edge."
+    },
+    {
+      "section": "GPS",
+      "unconnected": 0,
+      "expected_exposed_ground_cut_edges": 3,
+      "expected_open_ended_ground_stubs": 3,
+      "other_drc_violations": 0,
+      "model": "Flush trim at nominal board boundary, retain three 0.30 mm GND trace stubs ending at cut edge."
+    }
+  ],
+  "note": "The three expected copper-edge findings per separated board represent exposed GND copper at cut faces. They are not pre-fabrication panel DRC findings. No waiver was added to the release PCB."
+}

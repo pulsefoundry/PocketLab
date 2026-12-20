@@ -1,0 +1,4 @@
+﻿LCSC,MPN,Designators,Quantity_per_panel,Value,Footprint,Assembly,Notes,Source
+,"Generic keyed IDC 2x10 2.54mm vertical male, no latches","J1,J101",2,SLOT / IDC20,Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical,手焊/通孔,FC-20 straight-through cable <=100mm; continuity-check all 20 positions; power off before changing modules,
+,USBLC6-2SC6,"U3,U4",2,USBLC6-2SC6 / ST,Package_TO_SOT_SMD:SOT-23-6,手焊,ST USBLC6-2SC6. Two per KB board. Fit by hand.,https://www.st.com/resource/en/datasheet/usblc6-2.pdf
+,Generic 1x5 2.54mm male header,J102,1,GNSS BREAKOUT / 5V,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,手焊/通孔,"External finished GNSS board accepting 5V supply and 3.3V UART. Wiring is by function, not cable color. NOT a bare L76K socket.",

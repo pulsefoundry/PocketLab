@@ -1,0 +1,25 @@
+{
+  "release": "PocketLab Main R1",
+  "date": "2026-12-09",
+  "status": "Reviewed prototype manufacturing release; physical validation pending",
+  "pcb_sha256": "99ed78f60b4d485020d417305d2cf20e74437e3214c6747111cad928ecd6b530",
+  "ERC_violations": 0,
+  "DRC_violations": 0,
+  "unconnected": 0,
+  "schematic_parity_issues": 0,
+  "pin_checks_passed": 1019,
+  "manufacturing_readback_checks_passed": 386,
+  "simulation_cases": 5,
+  "BOM_groups": 40,
+  "fitted_parts": 115,
+  "SMD_placements": 108,
+  "files_reviewed": {
+    "hardware/PocketLab-Main-R1.kicad_pcb": "99ed78f60b4d485020d417305d2cf20e74437e3214c6747111cad928ecd6b530",
+    "hardware/PocketLab-Main-R1.kicad_pro": "091a8d1c6d0414d0acf589ce37358858a503c266aa685befbb85f49b7aa86431",
+    "docs/validation/DRC.json": "75ad0083796c3f5e926528e219d9bf1dff69ca6319e4b8461920f82a43c39389",
+    "docs/validation/ERC.json": "966e187b5f790f2311b577f02a6e40ad4e9db385f9815e0b566e5d3661a1c185",
+    "docs/Pin-Audit-Results.json": "91cc1d9dd263a9fb9d6d5d326c3d3deec4831bc82c74deca659401dca64bcf8d",
+    "docs/validation/Gerber-Readback.json": "a69c96b318c2ceefd0654181e34a57d82b37098c9edce79a5da883d2cf0323bb",
+    "simulation/metrics.json": "c341d120264a24690389241d1accf54954b1ec7abd0f0b838e2c5224922c4aca"
+  }
+}

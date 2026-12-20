@@ -1,0 +1,28 @@
+{
+  "pcb_sha256": "99ed78f60b4d485020d417305d2cf20e74437e3214c6747111cad928ecd6b530",
+  "footprints": 125,
+  "fitted_parts": 115,
+  "schematic_parts_with_testpoints": 121,
+  "smd_placements": 108,
+  "tracks": 2931,
+  "vias": 279,
+  "min_track_mm": 0.15,
+  "via_sizes": [
+    [
+      0.6,
+      0.3
+    ]
+  ],
+  "ground_vias": 79,
+  "layers": 4,
+  "functional_nets": 87,
+  "track_length_mm": {
+    "USB_DP": 64.4873592105536,
+    "USB_DM": 63.10643648263006,
+    "XTALI": 13.937025881838345,
+    "XTALO": 3.458147545195113,
+    "XTAL_O": 10.26284974852492,
+    "CORE_SW": 2.888087488839953,
+    "BUCK_SW": 2.497619407771256
+  }
+}

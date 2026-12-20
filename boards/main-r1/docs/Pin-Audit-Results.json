@@ -1,0 +1,4082 @@
+{
+  "checks": [
+    {
+      "check": "U1 pin 1 name PA15",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 1 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 2 name PA14",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 2 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 3 name PA13",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 3 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 4 name PA12",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 4 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 5 name VDD_SOC",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 5 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 5 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 6 name PA11",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 6 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 7 name PA10",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 7 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 8 name PA09",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 8 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 9 name PA08",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 9 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 10 name VIO_B00",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 10 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 10 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 11 name VDD_SOC",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 11 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 11 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 12 name PA07",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 12 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 13 name PA06",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 13 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 14 name PA05",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 14 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 15 name PA04",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 15 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 16 name VIO_B00",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 16 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 16 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 17 name OTPCAP",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 17 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 17 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 18 name PA19",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 18 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 19 name PA18",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 19 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 20 name PA17",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 20 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 21 name PA16",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 21 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 22 name PA03",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 22 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 23 name PA02",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 23 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 24 name PA01",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 24 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 25 name PA00",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 25 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 26 name DCDC_IN",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 26 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 26 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 27 name DCDC_LP",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 27 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 27 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 28 name DCDC_GND",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 28 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 28 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 29 name RESET",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 29 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 29 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 30 name WAKEUP",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 30 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 30 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 31 name DCDC_SNS",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 31 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 31 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 32 name VPMC",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 32 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 32 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 33 name PY00",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 33 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 34 name PY01",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 34 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 35 name PY02",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 35 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 36 name PY03",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 36 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 37 name VPMCCAP",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 37 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 37 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 38 name VREFL",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 38 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 38 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 39 name VSSA",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 39 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 39 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 40 name VREFH",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 40 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 40 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 41 name VANA",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 41 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 41 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 42 name PD27",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 42 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 43 name PD26",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 43 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 44 name PD25",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 44 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 45 name PD24",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 45 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 46 name PD23",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 46 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 47 name PD22",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 47 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 48 name PD21",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 48 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 49 name PD20",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 49 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 50 name VDD_SOC",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 50 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 50 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 51 name PD19",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 51 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 52 name PD18",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 52 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 53 name PD17",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 53 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 54 name PD16",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 54 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 55 name VIO_B02",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 55 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 55 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 56 name PD10",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 56 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 57 name PD09",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 57 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 58 name PD08",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 58 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 59 name PD07",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 59 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 60 name PD06",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 60 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 61 name PD05",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 61 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 62 name PD04",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 62 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 63 name PD03",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 63 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 64 name PD02",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 64 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 65 name PD01",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 65 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 66 name PD00",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 66 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 67 name VPLLVUSB",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 67 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 67 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 68 name VDD_SOC",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 68 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 68 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 69 name VBUS",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 69 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 69 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 70 name XTALO",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 70 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 70 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 71 name XTALI",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 71 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 71 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 72 name VDD_SOC",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 72 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 72 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 73 name PC21",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 73 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 74 name PC20",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 74 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 75 name PC19",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 75 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 76 name PC18",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 76 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 77 name PC17",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 77 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 78 name PC16",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 78 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 79 name VIO_B01",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 79 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 79 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 80 name PC15",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 80 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 81 name PC14",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 81 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 82 name PC13",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 82 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 83 name PC12",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 83 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 84 name VDD_SOC",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 84 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 84 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 85 name PB20",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 85 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 86 name PB19",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 86 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 87 name PB18",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 87 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 88 name PB17",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 88 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 89 name PB16",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 89 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 90 name PB15",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 90 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 91 name PB14",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 91 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 92 name PB13",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 92 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 93 name PB12",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 93 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 94 name VIO_B01",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 94 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 94 expected net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 95 name PB05",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 95 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 96 name PB04",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 96 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 97 name PB03",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 97 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 98 name PB02",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 98 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 99 name PB01",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 99 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 100 name PB00",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 100 net",
+      "pass": true
+    },
+    {
+      "check": "U1 pin 101 name VSS",
+      "pass": true
+    },
+    {
+      "check": "U1 pad 101 net",
+      "pass": true
+    },
+    {
+      "check": "U1 power pin 101 expected net",
+      "pass": true
+    },
+    {
+      "check": "U2.1 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U2.2 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U2.3 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U2.4 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U2.5 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U2.6 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U2.7 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U2.8 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.1 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.2 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.3 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.4 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.5 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.6 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.1 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.2 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.3 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.4 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.5 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.6 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U5.1 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U5.2 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U5.3 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U5.4 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U5.5 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U5.6 independent datasheet net",
+      "pass": true
+    },
+    {
+      "check": "USB DP physical PD00=66",
+      "pass": true
+    },
+    {
+      "check": "USB DM physical PD01=65",
+      "pass": true
+    },
+    {
+      "check": "Boot PA02=23 / PA03=22",
+      "pass": true
+    },
+    {
+      "check": "SDK mux DBG_TX IOC_PA00_FUNC_CTL_UART0_TXD",
+      "pass": true
+    },
+    {
+      "check": "SDK mux DBG_RX IOC_PA01_FUNC_CTL_UART0_RXD",
+      "pass": true
+    },
+    {
+      "check": "SDK mux BOOT0 IOC_PA02_FUNC_CTL_GPIO_A_02",
+      "pass": true
+    },
+    {
+      "check": "SDK mux BOOT1 IOC_PA03_FUNC_CTL_GPIO_A_03",
+      "pass": true
+    },
+    {
+      "check": "SDK mux JTAG_TDO IOC_PA04_FUNC_CTL_JTAG_TDO",
+      "pass": true
+    },
+    {
+      "check": "SDK mux JTAG_TDI IOC_PA05_FUNC_CTL_JTAG_TDI",
+      "pass": true
+    },
+    {
+      "check": "SDK mux JTAG_TCK IOC_PA06_FUNC_CTL_JTAG_TCK",
+      "pass": true
+    },
+    {
+      "check": "SDK mux JTAG_TMS IOC_PA07_FUNC_CTL_JTAG_TMS",
+      "pass": true
+    },
+    {
+      "check": "SDK mux JTAG_TRST IOC_PA08_FUNC_CTL_JTAG_TRST",
+      "pass": true
+    },
+    {
+      "check": "SDK mux A_SCK_CPU IOC_PA10_FUNC_CTL_SPI0_SCLK",
+      "pass": true
+    },
+    {
+      "check": "SDK mux A_CS_N IOC_PA11_FUNC_CTL_SPI0_CS_0",
+      "pass": true
+    },
+    {
+      "check": "SDK mux A_MISO IOC_PA12_FUNC_CTL_SPI0_MISO",
+      "pass": true
+    },
+    {
+      "check": "SDK mux A_MOSI_CPU IOC_PA13_FUNC_CTL_SPI0_MOSI",
+      "pass": true
+    },
+    {
+      "check": "SDK mux A_RX IOC_PA14_FUNC_CTL_UART3_RXD",
+      "pass": true
+    },
+    {
+      "check": "SDK mux A_TX IOC_PA15_FUNC_CTL_UART3_TXD",
+      "pass": true
+    },
+    {
+      "check": "SDK mux A_SCL IOC_PA18_FUNC_CTL_I2C2_SCL",
+      "pass": true
+    },
+    {
+      "check": "SDK mux A_SDA IOC_PA19_FUNC_CTL_I2C2_SDA",
+      "pass": true
+    },
+    {
+      "check": "SDK mux B_SCK_CPU IOC_PD26_FUNC_CTL_SPI1_SCLK",
+      "pass": true
+    },
+    {
+      "check": "SDK mux B_CS_N IOC_PD27_FUNC_CTL_SPI1_CS_0",
+      "pass": true
+    },
+    {
+      "check": "SDK mux B_MISO IOC_PC12_FUNC_CTL_SPI1_MISO",
+      "pass": true
+    },
+    {
+      "check": "SDK mux B_MOSI_CPU IOC_PC13_FUNC_CTL_SPI1_MOSI",
+      "pass": true
+    },
+    {
+      "check": "SDK mux B_RX IOC_PB17_FUNC_CTL_UART4_RXD",
+      "pass": true
+    },
+    {
+      "check": "SDK mux B_TX IOC_PB16_FUNC_CTL_UART4_TXD",
+      "pass": true
+    },
+    {
+      "check": "SDK mux B_SDA IOC_PB12_FUNC_CTL_I2C1_SDA",
+      "pass": true
+    },
+    {
+      "check": "SDK mux B_SCL IOC_PB13_FUNC_CTL_I2C1_SCL",
+      "pass": true
+    },
+    {
+      "check": "SDK mux A_IRQ_N IOC_PC16_FUNC_CTL_GPIO_C_16",
+      "pass": true
+    },
+    {
+      "check": "SDK mux B_IRQ_N IOC_PC17_FUNC_CTL_GPIO_C_17",
+      "pass": true
+    },
+    {
+      "check": "SDK mux A_DET_N IOC_PC18_FUNC_CTL_GPIO_C_18",
+      "pass": true
+    },
+    {
+      "check": "SDK mux B_DET_N IOC_PC19_FUNC_CTL_GPIO_C_19",
+      "pass": true
+    },
+    {
+      "check": "SDK mux A_RESET_N IOC_PB18_FUNC_CTL_GPIO_B_18",
+      "pass": true
+    },
+    {
+      "check": "SDK mux B_RESET_N IOC_PB19_FUNC_CTL_GPIO_B_19",
+      "pass": true
+    },
+    {
+      "check": "SDK mux A_AUX IOC_PB20_FUNC_CTL_GPIO_B_20",
+      "pass": true
+    },
+    {
+      "check": "SDK mux B_AUX IOC_PC20_FUNC_CTL_GPIO_C_20",
+      "pass": true
+    },
+    {
+      "check": "SDK mux SLOT_FAULT_N IOC_PC21_FUNC_CTL_GPIO_C_21",
+      "pass": true
+    },
+    {
+      "check": "SDK mux UI_SCK_CPU IOC_PD16_FUNC_CTL_SPI3_SCLK",
+      "pass": true
+    },
+    {
+      "check": "SDK mux UI_MISO IOC_PD17_FUNC_CTL_SPI3_MISO",
+      "pass": true
+    },
+    {
+      "check": "SDK mux UI_MOSI_CPU IOC_PD18_FUNC_CTL_SPI3_MOSI",
+      "pass": true
+    },
+    {
+      "check": "SDK mux LCD_CS_N IOC_PD21_FUNC_CTL_SPI3_CS_0",
+      "pass": true
+    },
+    {
+      "check": "SDK mux LCD_DC IOC_PD19_FUNC_CTL_GPIO_D_19",
+      "pass": true
+    },
+    {
+      "check": "SDK mux LCD_RESET_N IOC_PD20_FUNC_CTL_GPIO_D_20",
+      "pass": true
+    },
+    {
+      "check": "SDK mux LCD_BL IOC_PD22_FUNC_CTL_GPIO_D_22",
+      "pass": true
+    },
+    {
+      "check": "SDK mux TOUCH_IRQ_N IOC_PD23_FUNC_CTL_GPIO_D_23",
+      "pass": true
+    },
+    {
+      "check": "SDK mux TOUCH_RESET_N IOC_PD24_FUNC_CTL_GPIO_D_24",
+      "pass": true
+    },
+    {
+      "check": "SDK mux SD_CS_N IOC_PD25_FUNC_CTL_GPIO_D_25",
+      "pass": true
+    },
+    {
+      "check": "SDK mux UI_SCL IOC_PD08_FUNC_CTL_I2C0_SCL",
+      "pass": true
+    },
+    {
+      "check": "SDK mux UI_SDA IOC_PD09_FUNC_CTL_I2C0_SDA",
+      "pass": true
+    },
+    {
+      "check": "SDK mux SD_DET_N IOC_PD10_FUNC_CTL_GPIO_D_10",
+      "pass": true
+    },
+    {
+      "check": "SDK mux KEY1_N IOC_PD03_FUNC_CTL_GPIO_D_03",
+      "pass": true
+    },
+    {
+      "check": "SDK mux KEY2_N IOC_PD04_FUNC_CTL_GPIO_D_04",
+      "pass": true
+    },
+    {
+      "check": "SDK mux KEY3_N IOC_PD05_FUNC_CTL_GPIO_D_05",
+      "pass": true
+    },
+    {
+      "check": "SDK mux PWR_STAT_N IOC_PD06_FUNC_CTL_GPIO_D_06",
+      "pass": true
+    },
+    {
+      "check": "SDK mux PWR_HOLD IOC_PD07_FUNC_CTL_GPIO_D_07",
+      "pass": true
+    },
+    {
+      "check": "SDK mux STATUS_LED IOC_PA09_FUNC_CTL_GPIO_A_09",
+      "pass": true
+    },
+    {
+      "check": "Independent slot UARTs",
+      "pass": true
+    },
+    {
+      "check": "EP 6x6 mm",
+      "pass": true
+    },
+    {
+      "check": "Actual 4 copper layers",
+      "pass": true
+    },
+    {
+      "check": "U1 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "U1 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "U1.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.3 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.4 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.5 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.6 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.7 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.8 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.9 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.10 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.11 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.12 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.13 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.14 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.15 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.16 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.17 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.18 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.19 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.20 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.21 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.22 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.23 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.24 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.25 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.26 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.27 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.28 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.29 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.30 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.31 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.32 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.33 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.34 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.35 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.36 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.37 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.38 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.39 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.40 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.41 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.42 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.43 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.44 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.45 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.46 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.47 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.48 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.49 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.50 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.51 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.52 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.53 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.54 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.55 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.56 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.57 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.58 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.59 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.60 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.61 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.62 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.63 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.64 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.65 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.66 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.67 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.68 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.69 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.70 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.71 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.72 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.73 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.74 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.75 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.76 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.77 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.78 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.79 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.80 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.81 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.82 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.83 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.84 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.85 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.86 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.87 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.88 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.89 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.90 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.91 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.92 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.93 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.94 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.95 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.96 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.97 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.98 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.99 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.100 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U1.101 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C1 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C1 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C1.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C1.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C2 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C2 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C2.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C2.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C3 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C3 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C3.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C3.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C4 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C4 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C4.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C4.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C5 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C5 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C5.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C5.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C6 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C6 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C6.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C6.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C7 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C7 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C7.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C7.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C8 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C8 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C8.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C8.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C9 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C9 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C9.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C9.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C10 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C10 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C10.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C10.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C11 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C11 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C11.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C11.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C12 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C12 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C12.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C12.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C13 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C13 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C13.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C13.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C14 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C14 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C14.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C14.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C15 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C15 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C15.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C15.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C16 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C16 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C16.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C16.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C17 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C17 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C17.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C17.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C18 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C18 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C18.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C18.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C19 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C19 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C19.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C19.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C20 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C20 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C20.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C20.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "L1 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "L1 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "L1.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "L1.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C21 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C21 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C21.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C21.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C22 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C22 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C22.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C22.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C23 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C23 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C23.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C23.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "Y1 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "Y1 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "Y1.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "Y1.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "Y1.3 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "Y1.4 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R1 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R1 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R1.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R1.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R2 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R2 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R2.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R2.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C24 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C24 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C24.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C24.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C25 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C25 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C25.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C25.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R3 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R3 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R3.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R3.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C26 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C26 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C26.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C26.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R4 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R4 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R4.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R4.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R5 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R5 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R5.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R5.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R6 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R6 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R6.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R6.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW1 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "SW1 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "SW1.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW1.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW1.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW1.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW2 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "SW2 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "SW2.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW2.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW2.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW2.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW3 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "SW3 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "SW3.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW3.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW3.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW3.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW4 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "SW4 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "SW4.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW4.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW4.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW4.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW5 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "SW5 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "SW5.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW5.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW5.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "SW5.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R7 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R7 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R7.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R7.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R8 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R8 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R8.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R8.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R9 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R9 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R9.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R9.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R10 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R10 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R10.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R10.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R11 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R11 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R11.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R11.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R12 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R12 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R12.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R12.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J6 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "J6 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "J6.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J6.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J6.3 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J6.4 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J6.5 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J6.6 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J6.7 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J6.8 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J6.9 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J6.10 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J7 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "J7 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "J7.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J7.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J7.3 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J7.4 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R13 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R13 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R13.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R13.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "D1 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "D1 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "D1.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "D1.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J3 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "J3 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "J3.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J3.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J3.3 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J3.4 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "F1 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "F1 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "F1.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "F1.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U2 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "U2 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "U2.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U2.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U2.3 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U2.4 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U2.5 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U2.6 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U2.7 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U2.8 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "L2 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "L2 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "L2.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "L2.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C27 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C27 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C27.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C27.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C28 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C28 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C28.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C28.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C29 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C29 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C29.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C29.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C30 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C30 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C30.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C30.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R14 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R14 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R14.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R14.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R15 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R15 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R15.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R15.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R16 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R16 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R16.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R16.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U3 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "U3 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "U3.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U3.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U3.3 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U3.4 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U3.5 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U3.6 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R17 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R17 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R17.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R17.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C31 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C31 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C31.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C31.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C32 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C32 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C32.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C32.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R18 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R18 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R18.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R18.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U4 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "U4 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "U4.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U4.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U4.3 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U4.4 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U4.5 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U4.6 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R19 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R19 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R19.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R19.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C33 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C33 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C33.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C33.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C34 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C34 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C34.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C34.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R20 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R20 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R20.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R20.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R21 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R21 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R21.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R21.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J4 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "J4 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "J4.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J4.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J4.3 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J4.4 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J4.5 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J4.6 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R22 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R22 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R22.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R22.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R23 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R23 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R23.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R23.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "J1 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "J1.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1.3 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1.4 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1.5 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1.6 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1.7 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1.8 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1.9 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1.10 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1.11 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1.12 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1.13 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1.14 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1.15 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1.16 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1.17 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1.18 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1.19 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J1.20 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R24 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R24 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R24.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R24.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R25 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R25 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R25.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R25.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R26 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R26 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R26.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R26.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R27 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R27 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R27.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R27.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R28 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R28 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R28.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R28.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R29 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R29 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R29.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R29.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "J2 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "J2.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2.3 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2.4 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2.5 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2.6 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2.7 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2.8 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2.9 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2.10 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2.11 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2.12 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2.13 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2.14 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2.15 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2.16 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2.17 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2.18 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2.19 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J2.20 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R30 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R30 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R30.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R30.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R31 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R31 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R31.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R31.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R32 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R32 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R32.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R32.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R33 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R33 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R33.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R33.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R34 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R34 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R34.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R34.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R35 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R35 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R35.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R35.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R36 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R36 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R36.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R36.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R37 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R37 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R37.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R37.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R38 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R38 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R38.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R38.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R39 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R39 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R39.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R39.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R40 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R40 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R40.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R40.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R41 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R41 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R41.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R41.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J5 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "J5 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "J5.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J5.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J5.3 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J5.4 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J5.5 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J5.6 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J5.7 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J5.8 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J5.9 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J5.10 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J5.11 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J5.12 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J5.13 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J5.14 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J5.15 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J5.16 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R42 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R42 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R42.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R42.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R43 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R43 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R43.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R43.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R44 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R44 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R44.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R44.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R45 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R45 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R45.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R45.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R46 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R46 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R46.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R46.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R47 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R47 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R47.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R47.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R48 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R48 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R48.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R48.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C35 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C35 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C35.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C35.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J9 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "J9 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "J9.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J9.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J9.3 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J9.4 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J9.5 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J9.6 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J9.7 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J9.8 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J9.9 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J9.10 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J9.SH schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J9.SH schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J9.SH schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J9.SH schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R49 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R49 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R49.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R49.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R50 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R50 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R50.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R50.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R51 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R51 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R51.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R51.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C36 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C36 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C36.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C36.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C37 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C37 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C37.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C37.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "J8 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "J8.A1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8.A4 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8.A5 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8.A6 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8.A7 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8.A8 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8.A9 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8.A12 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8.B1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8.B4 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8.B5 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8.B6 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8.B7 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8.B8 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8.B9 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8.B12 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8.SH schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8.SH schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8.SH schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "J8.SH schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R52 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R52 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R52.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R52.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R53 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "R53 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "R53.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "R53.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C38 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "C38 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "C38.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "C38.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U5 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "U5 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "U5.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U5.2 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U5.3 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U5.4 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U5.5 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "U5.6 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "TP1 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "TP1 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "TP1.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "TP2 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "TP2 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "TP2.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "TP3 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "TP3 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "TP3.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "TP4 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "TP4 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "TP4.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "TP5 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "TP5 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "TP5.1 schematic/PCB net",
+      "pass": true
+    },
+    {
+      "check": "TP6 footprint identifier",
+      "pass": true
+    },
+    {
+      "check": "TP6 footprint pad-number set",
+      "pass": true
+    },
+    {
+      "check": "TP6.1 schematic/PCB net",
+      "pass": true
+    }
+  ],
+  "total": 1019,
+  "passed": 1019
+}

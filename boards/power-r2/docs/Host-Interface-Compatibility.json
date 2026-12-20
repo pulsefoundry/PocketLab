@@ -1,0 +1,91 @@
+{
+  "mainboard_rows": [
+    {
+      "Reference": "J3",
+      "Pin": "1",
+      "Function": "5V",
+      "Net": "V5_IN",
+      "Logic_or_power": "5V power/detect"
+    },
+    {
+      "Reference": "J3",
+      "Pin": "2",
+      "Function": "GND",
+      "Net": "GND",
+      "Logic_or_power": "GND"
+    },
+    {
+      "Reference": "J3",
+      "Pin": "3",
+      "Function": "5V",
+      "Net": "V5_IN",
+      "Logic_or_power": "5V power/detect"
+    },
+    {
+      "Reference": "J3",
+      "Pin": "4",
+      "Function": "GND",
+      "Net": "GND",
+      "Logic_or_power": "GND"
+    },
+    {
+      "Reference": "J4",
+      "Pin": "1",
+      "Function": "3V3_SENSE",
+      "Net": "V3V3",
+      "Logic_or_power": "3.3V logic/reference (USB D+/D- are PHY)"
+    },
+    {
+      "Reference": "J4",
+      "Pin": "2",
+      "Function": "SCL",
+      "Net": "UI_SCL",
+      "Logic_or_power": "3.3V logic/reference (USB D+/D- are PHY)"
+    },
+    {
+      "Reference": "J4",
+      "Pin": "3",
+      "Function": "SDA",
+      "Net": "UI_SDA",
+      "Logic_or_power": "3.3V logic/reference (USB D+/D- are PHY)"
+    },
+    {
+      "Reference": "J4",
+      "Pin": "4",
+      "Function": "STAT_N",
+      "Net": "PWR_STAT_N",
+      "Logic_or_power": "3.3V logic/reference (USB D+/D- are PHY)"
+    },
+    {
+      "Reference": "J4",
+      "Pin": "5",
+      "Function": "HOLD",
+      "Net": "PWR_HOLD",
+      "Logic_or_power": "3.3V logic/reference (USB D+/D- are PHY)"
+    },
+    {
+      "Reference": "J4",
+      "Pin": "6",
+      "Function": "GND",
+      "Net": "GND",
+      "Logic_or_power": "GND"
+    }
+  ],
+  "powerboard_nets": {
+    "J3": {
+      "1": "V5_OUT",
+      "2": "GND",
+      "3": "V5_OUT",
+      "4": "GND"
+    },
+    "J4": {
+      "1": "V3V3_HOST",
+      "2": "SCL",
+      "3": "SDA",
+      "4": "PWR_STAT_N",
+      "5": "PWR_HOLD",
+      "6": "GND"
+    }
+  },
+  "pin_number_1_to_1": true
+}

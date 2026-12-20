@@ -1,0 +1,433 @@
+{
+  "spi_assumptions": "Ideal 3.3V 2ns source; driver resistance 5ohm, host series 33ohm; lumped cable/PCB inductance 50-150nH, total load 20-60pF. No rail-clamp model, transmission-line model or actual-card IBIS. Screening only, not a measured waveform.",
+  "spi": [
+    {
+      "id": 0,
+      "case": "baseline_host33",
+      "R_total_ohm": 38,
+      "L_nH": 50,
+      "C_pF": 20,
+      "peak_V": 4.06706,
+      "rise_s": 1.84705e-09,
+      "within_3V6": false
+    },
+    {
+      "id": 1,
+      "case": "baseline_host33",
+      "R_total_ohm": 38,
+      "L_nH": 50,
+      "C_pF": 35,
+      "peak_V": 3.78297,
+      "rise_s": 2.49908e-09,
+      "within_3V6": false
+    },
+    {
+      "id": 2,
+      "case": "baseline_host33",
+      "R_total_ohm": 38,
+      "L_nH": 50,
+      "C_pF": 60,
+      "peak_V": 3.5004,
+      "rise_s": 3.71097e-09,
+      "within_3V6": true
+    },
+    {
+      "id": 3,
+      "case": "baseline_host33",
+      "R_total_ohm": 38,
+      "L_nH": 100,
+      "C_pF": 20,
+      "peak_V": 4.56276,
+      "rise_s": 2.10422e-09,
+      "within_3V6": false
+    },
+    {
+      "id": 4,
+      "case": "baseline_host33",
+      "R_total_ohm": 38,
+      "L_nH": 100,
+      "C_pF": 35,
+      "peak_V": 4.25253,
+      "rise_s": 2.83081e-09,
+      "within_3V6": false
+    },
+    {
+      "id": 5,
+      "case": "baseline_host33",
+      "R_total_ohm": 38,
+      "L_nH": 100,
+      "C_pF": 60,
+      "peak_V": 3.91525,
+      "rise_s": 4.01232e-09,
+      "within_3V6": false
+    },
+    {
+      "id": 6,
+      "case": "baseline_host33",
+      "R_total_ohm": 38,
+      "L_nH": 150,
+      "C_pF": 20,
+      "peak_V": 4.83947,
+      "rise_s": 2.35282e-09,
+      "within_3V6": false
+    },
+    {
+      "id": 7,
+      "case": "baseline_host33",
+      "R_total_ohm": 38,
+      "L_nH": 150,
+      "C_pF": 35,
+      "peak_V": 4.53278,
+      "rise_s": 3.16772e-09,
+      "within_3V6": false
+    },
+    {
+      "id": 8,
+      "case": "baseline_host33",
+      "R_total_ohm": 38,
+      "L_nH": 150,
+      "C_pF": 60,
+      "peak_V": 4.19118,
+      "rise_s": 4.42361e-09,
+      "within_3V6": false
+    },
+    {
+      "id": 9,
+      "case": "host33_module82",
+      "R_total_ohm": 120,
+      "L_nH": 50,
+      "C_pF": 20,
+      "peak_V": 3.3,
+      "rise_s": 4.66266e-09,
+      "within_3V6": true
+    },
+    {
+      "id": 10,
+      "case": "host33_module82",
+      "R_total_ohm": 120,
+      "L_nH": 50,
+      "C_pF": 35,
+      "peak_V": 3.3,
+      "rise_s": 8.45094e-09,
+      "within_3V6": true
+    },
+    {
+      "id": 11,
+      "case": "host33_module82",
+      "R_total_ohm": 120,
+      "L_nH": 50,
+      "C_pF": 60,
+      "peak_V": 3.3,
+      "rise_s": 1.49354e-08,
+      "within_3V6": true
+    },
+    {
+      "id": 12,
+      "case": "host33_module82",
+      "R_total_ohm": 120,
+      "L_nH": 100,
+      "C_pF": 20,
+      "peak_V": 3.31977,
+      "rise_s": 4.03928e-09,
+      "within_3V6": true
+    },
+    {
+      "id": 13,
+      "case": "host33_module82",
+      "R_total_ohm": 120,
+      "L_nH": 100,
+      "C_pF": 35,
+      "peak_V": 3.3,
+      "rise_s": 7.58328e-09,
+      "within_3V6": true
+    },
+    {
+      "id": 14,
+      "case": "host33_module82",
+      "R_total_ohm": 120,
+      "L_nH": 100,
+      "C_pF": 60,
+      "peak_V": 3.3,
+      "rise_s": 1.40547e-08,
+      "within_3V6": true
+    },
+    {
+      "id": 15,
+      "case": "host33_module82",
+      "R_total_ohm": 120,
+      "L_nH": 150,
+      "C_pF": 20,
+      "peak_V": 3.45273,
+      "rise_s": 3.88185e-09,
+      "within_3V6": true
+    },
+    {
+      "id": 16,
+      "case": "host33_module82",
+      "R_total_ohm": 120,
+      "L_nH": 150,
+      "C_pF": 35,
+      "peak_V": 3.30239,
+      "rise_s": 6.92085e-09,
+      "within_3V6": true
+    },
+    {
+      "id": 17,
+      "case": "host33_module82",
+      "R_total_ohm": 120,
+      "L_nH": 150,
+      "C_pF": 60,
+      "peak_V": 3.3,
+      "rise_s": 1.31866e-08,
+      "within_3V6": true
+    },
+    {
+      "id": 18,
+      "case": "module_miso120",
+      "R_total_ohm": 125,
+      "L_nH": 50,
+      "C_pF": 20,
+      "peak_V": 3.3,
+      "rise_s": 4.90286e-09,
+      "within_3V6": true
+    },
+    {
+      "id": 19,
+      "case": "module_miso120",
+      "R_total_ohm": 125,
+      "L_nH": 50,
+      "C_pF": 35,
+      "peak_V": 3.3,
+      "rise_s": 8.86057e-09,
+      "within_3V6": true
+    },
+    {
+      "id": 20,
+      "case": "module_miso120",
+      "R_total_ohm": 125,
+      "L_nH": 50,
+      "C_pF": 60,
+      "peak_V": 3.3,
+      "rise_s": 1.56249e-08,
+      "within_3V6": true
+    },
+    {
+      "id": 21,
+      "case": "module_miso120",
+      "R_total_ohm": 125,
+      "L_nH": 100,
+      "C_pF": 20,
+      "peak_V": 3.30805,
+      "rise_s": 4.24513e-09,
+      "within_3V6": true
+    },
+    {
+      "id": 22,
+      "case": "module_miso120",
+      "R_total_ohm": 125,
+      "L_nH": 100,
+      "C_pF": 35,
+      "peak_V": 3.3,
+      "rise_s": 8.02094e-09,
+      "within_3V6": true
+    },
+    {
+      "id": 23,
+      "case": "module_miso120",
+      "R_total_ohm": 125,
+      "L_nH": 100,
+      "C_pF": 60,
+      "peak_V": 3.3,
+      "rise_s": 1.47777e-08,
+      "within_3V6": true
+    },
+    {
+      "id": 24,
+      "case": "module_miso120",
+      "R_total_ohm": 125,
+      "L_nH": 150,
+      "C_pF": 20,
+      "peak_V": 3.41813,
+      "rise_s": 4.03437e-09,
+      "within_3V6": true
+    },
+    {
+      "id": 25,
+      "case": "module_miso120",
+      "R_total_ohm": 125,
+      "L_nH": 150,
+      "C_pF": 35,
+      "peak_V": 3.30013,
+      "rise_s": 7.32512e-09,
+      "within_3V6": true
+    },
+    {
+      "id": 26,
+      "case": "module_miso120",
+      "R_total_ohm": 125,
+      "L_nH": 150,
+      "C_pF": 60,
+      "peak_V": 3.3,
+      "rise_s": 1.39398e-08,
+      "within_3V6": true
+    }
+  ],
+  "i2c": [
+    {
+      "C_pF": 100,
+      "rise_30_70_s": 4.02212e-07,
+      "analytic_s": 4.0221229414199995e-07,
+      "meets_100k_1us": true,
+      "meets_400k_300ns": false
+    },
+    {
+      "C_pF": 200,
+      "rise_30_70_s": 8.04425e-07,
+      "analytic_s": 8.044245882839999e-07,
+      "meets_100k_1us": true,
+      "meets_400k_300ns": false
+    },
+    {
+      "C_pF": 250,
+      "rise_30_70_s": 1.00553e-06,
+      "analytic_s": 1.005530735355e-06,
+      "meets_100k_1us": false,
+      "meets_400k_300ns": false
+    },
+    {
+      "C_pF": 400,
+      "rise_30_70_s": 1.60885e-06,
+      "analytic_s": 1.6088491765679998e-06,
+      "meets_100k_1us": false,
+      "meets_400k_300ns": false
+    }
+  ],
+  "thermal": "Steady arithmetic using AP2112 SO8 thetaJA=114C/W datasheet reference; actual PCB enclosure conditions must be measured. No LDO closed-loop/transient model was available or used.",
+  "ldo_thermal": [
+    {
+      "current_mA": 10,
+      "Vin_V": 5.25,
+      "Vout_min_V": 3.2504999999999997,
+      "ambient_C": 40,
+      "theta_JA_C_per_W": 114,
+      "power_W": 0.020415000000000003,
+      "estimated_Tj_C": 42.32731,
+      "below_125C": true
+    },
+    {
+      "current_mA": 100,
+      "Vin_V": 5.25,
+      "Vout_min_V": 3.2504999999999997,
+      "ambient_C": 40,
+      "theta_JA_C_per_W": 114,
+      "power_W": 0.20037000000000005,
+      "estimated_Tj_C": 62.842180000000006,
+      "below_125C": true
+    },
+    {
+      "current_mA": 200,
+      "Vin_V": 5.25,
+      "Vout_min_V": 3.2504999999999997,
+      "ambient_C": 40,
+      "theta_JA_C_per_W": 114,
+      "power_W": 0.40032000000000006,
+      "estimated_Tj_C": 85.63648,
+      "below_125C": true
+    },
+    {
+      "current_mA": 300,
+      "Vin_V": 5.25,
+      "Vout_min_V": 3.2504999999999997,
+      "ambient_C": 40,
+      "theta_JA_C_per_W": 114,
+      "power_W": 0.6002700000000001,
+      "estimated_Tj_C": 108.43078000000001,
+      "below_125C": true
+    },
+    {
+      "current_mA": 600,
+      "Vin_V": 5.25,
+      "Vout_min_V": 3.2504999999999997,
+      "ambient_C": 40,
+      "theta_JA_C_per_W": 114,
+      "power_W": 1.2001200000000003,
+      "estimated_Tj_C": 176.81368000000003,
+      "below_125C": false
+    }
+  ],
+  "uart": [
+    {
+      "id": 0,
+      "L_nH": 100,
+      "C_pF": 40,
+      "R_ohm": 125,
+      "peak_V": 3.3,
+      "rise_s": 9.35936e-09
+    },
+    {
+      "id": 1,
+      "L_nH": 100,
+      "C_pF": 80,
+      "R_ohm": 125,
+      "peak_V": 3.3,
+      "rise_s": 2.02311e-08
+    },
+    {
+      "id": 2,
+      "L_nH": 100,
+      "C_pF": 120,
+      "R_ohm": 125,
+      "peak_V": 3.3,
+      "rise_s": 3.11785e-08
+    },
+    {
+      "id": 3,
+      "L_nH": 200,
+      "C_pF": 40,
+      "R_ohm": 125,
+      "peak_V": 3.30854,
+      "rise_s": 8.06854e-09
+    },
+    {
+      "id": 4,
+      "L_nH": 200,
+      "C_pF": 80,
+      "R_ohm": 125,
+      "peak_V": 3.3,
+      "rise_s": 1.85455e-08
+    },
+    {
+      "id": 5,
+      "L_nH": 200,
+      "C_pF": 120,
+      "R_ohm": 125,
+      "peak_V": 3.3,
+      "rise_s": 2.94612e-08
+    },
+    {
+      "id": 6,
+      "L_nH": 300,
+      "C_pF": 40,
+      "R_ohm": 125,
+      "peak_V": 3.42308,
+      "rise_s": 7.70558e-09
+    },
+    {
+      "id": 7,
+      "L_nH": 300,
+      "C_pF": 80,
+      "R_ohm": 125,
+      "peak_V": 3.3,
+      "rise_s": 1.70078e-08
+    },
+    {
+      "id": 8,
+      "L_nH": 300,
+      "C_pF": 120,
+      "R_ohm": 125,
+      "peak_V": 3.3,
+      "rise_s": 2.77764e-08
+    }
+  ],
+  "uart_assumptions": "Ideal 3.3V, 2ns edge, 5ohm driver plus 120ohm resistor. Total 100-300nH, 40-120pF. Covers a wider lumped load range for two short internal cables. Not an RF or GNSS reception simulation."
+}

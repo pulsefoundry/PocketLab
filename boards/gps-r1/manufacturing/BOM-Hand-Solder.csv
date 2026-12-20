@@ -1,0 +1,3 @@
+﻿LCSC,MPN,Designators,Quantity_per_board,Value,Footprint,Assembly,Notes,Source
+,"Generic keyed IDC 2x10 2.54mm vertical male, no latches",J1,1,SLOT / IDC20,Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical,手焊/通孔,FC-20 straight-through cable <=100mm; continuity-check all 20 positions; power off before changing modules,
+,Generic 1x5 2.54mm male header,J2,1,GNSS BREAKOUT / 5V,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,手焊/通孔,"External finished GNSS board accepting 5V supply and 3.3V UART. Wiring is by function, not cable color. NOT a bare L76K socket.",

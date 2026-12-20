@@ -1,0 +1,215 @@
+{
+  "scope": "Electrical values/connectivity only. Layout and the AP2111 output stage differ.",
+  "checks": [
+    {
+      "ref": "U4",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "U4",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "L2",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "L2",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "C18",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "C18",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "C19",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "C19",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "C20",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "C20",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "C21",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "C21",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "C22",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "C22",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "C23",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "C23",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "C24",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "C24",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "C25",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "C25",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "C26",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "C26",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "C27",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "C27",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "C28",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "C28",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "C29",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "C29",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "C30",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "C30",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "C34",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "C34",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "R25",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "R25",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "R26",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "R26",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "R27",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "R27",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "R28",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "R28",
+      "field": "nets",
+      "unchanged": true
+    },
+    {
+      "ref": "R29",
+      "field": "value",
+      "unchanged": true
+    },
+    {
+      "ref": "R29",
+      "field": "nets",
+      "unchanged": true
+    }
+  ]
+}

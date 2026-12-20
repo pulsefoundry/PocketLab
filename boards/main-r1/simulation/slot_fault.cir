@@ -1,0 +1,31 @@
+PocketLab slot 5V current limit - TI TPS25221 transient model
+.include TPS25221_ngspice.lib
+.param EN_P=1 LATCH=0
+Vsrc source 0 PWL(0 0 1u 0 101u 5)
+Rsrc source vin 0.1
+Cin vin 0 100n
+XU3 vin fault 0 ilim vin out 0 TPS25221_TRANS
+R17 ilim 0 80.6k
+Vpull pu 0 3.3
+Rfault pu fault 10k
+Cout out 0 10u
+Rbleed out 0 10k
+Rload out 0 10
+Vshort ctl 0 PULSE(0 1 8m 1u 1u 14m 30m)
+Sshort out sc ctl 0 SWMOD
+Rshort sc 0 0.1
+.model SWMOD SW(Ron=.01 Roff=1e9 Vt=.5 Vh=.1)
+.options method=gear reltol=0.003 abstol=1n vntol=10u itl4=500
+.tran 1u 30m 0 2u uic
+.meas tran normal_v AVG v(out) FROM=6m TO=7m
+.meas tran fault_v AVG v(fault) FROM=18m TO=20m
+.meas tran short_i AVG i(Vsrc) FROM=12m TO=14m
+.meas tran recovered_v AVG v(out) FROM=28m TO=29m
+.control
+run
+set wr_singlescale
+set wr_vecnames
+wrdata slot_fault.dat v(vin) v(out) v(fault) i(Vsrc)
+quit
+.endc
+.end

@@ -1,0 +1,277 @@
+{
+  "DBG_TX": {
+    "pad": "PA00",
+    "pin": "25",
+    "func": "UART0_TXD"
+  },
+  "DBG_RX": {
+    "pad": "PA01",
+    "pin": "24",
+    "func": "UART0_RXD"
+  },
+  "BOOT0": {
+    "pad": "PA02",
+    "pin": "23",
+    "func": "GPIO_A_02"
+  },
+  "BOOT1": {
+    "pad": "PA03",
+    "pin": "22",
+    "func": "GPIO_A_03"
+  },
+  "JTAG_TDO": {
+    "pad": "PA04",
+    "pin": "15",
+    "func": "JTAG_TDO"
+  },
+  "JTAG_TDI": {
+    "pad": "PA05",
+    "pin": "14",
+    "func": "JTAG_TDI"
+  },
+  "JTAG_TCK": {
+    "pad": "PA06",
+    "pin": "13",
+    "func": "JTAG_TCK"
+  },
+  "JTAG_TMS": {
+    "pad": "PA07",
+    "pin": "12",
+    "func": "JTAG_TMS"
+  },
+  "JTAG_TRST": {
+    "pad": "PA08",
+    "pin": "9",
+    "func": "JTAG_TRST"
+  },
+  "A_SCK_CPU": {
+    "pad": "PA10",
+    "pin": "7",
+    "func": "SPI0_SCLK"
+  },
+  "A_CS_N": {
+    "pad": "PA11",
+    "pin": "6",
+    "func": "SPI0_CS_0"
+  },
+  "A_MISO": {
+    "pad": "PA12",
+    "pin": "4",
+    "func": "SPI0_MISO"
+  },
+  "A_MOSI_CPU": {
+    "pad": "PA13",
+    "pin": "3",
+    "func": "SPI0_MOSI"
+  },
+  "A_RX": {
+    "pad": "PA14",
+    "pin": "2",
+    "func": "UART3_RXD"
+  },
+  "A_TX": {
+    "pad": "PA15",
+    "pin": "1",
+    "func": "UART3_TXD"
+  },
+  "A_SCL": {
+    "pad": "PA18",
+    "pin": "19",
+    "func": "I2C2_SCL"
+  },
+  "A_SDA": {
+    "pad": "PA19",
+    "pin": "18",
+    "func": "I2C2_SDA"
+  },
+  "B_SCK_CPU": {
+    "pad": "PD26",
+    "pin": "43",
+    "func": "SPI1_SCLK"
+  },
+  "B_CS_N": {
+    "pad": "PD27",
+    "pin": "42",
+    "func": "SPI1_CS_0"
+  },
+  "B_MISO": {
+    "pad": "PC12",
+    "pin": "83",
+    "func": "SPI1_MISO"
+  },
+  "B_MOSI_CPU": {
+    "pad": "PC13",
+    "pin": "82",
+    "func": "SPI1_MOSI"
+  },
+  "B_RX": {
+    "pad": "PB17",
+    "pin": "88",
+    "func": "UART4_RXD"
+  },
+  "B_TX": {
+    "pad": "PB16",
+    "pin": "89",
+    "func": "UART4_TXD"
+  },
+  "B_SDA": {
+    "pad": "PB12",
+    "pin": "93",
+    "func": "I2C1_SDA"
+  },
+  "B_SCL": {
+    "pad": "PB13",
+    "pin": "92",
+    "func": "I2C1_SCL"
+  },
+  "A_IRQ_N": {
+    "pad": "PC16",
+    "pin": "78",
+    "func": "GPIO_C_16"
+  },
+  "B_IRQ_N": {
+    "pad": "PC17",
+    "pin": "77",
+    "func": "GPIO_C_17"
+  },
+  "A_DET_N": {
+    "pad": "PC18",
+    "pin": "76",
+    "func": "GPIO_C_18"
+  },
+  "B_DET_N": {
+    "pad": "PC19",
+    "pin": "75",
+    "func": "GPIO_C_19"
+  },
+  "A_RESET_N": {
+    "pad": "PB18",
+    "pin": "87",
+    "func": "GPIO_B_18"
+  },
+  "B_RESET_N": {
+    "pad": "PB19",
+    "pin": "86",
+    "func": "GPIO_B_19"
+  },
+  "A_AUX": {
+    "pad": "PB20",
+    "pin": "85",
+    "func": "GPIO_B_20"
+  },
+  "B_AUX": {
+    "pad": "PC20",
+    "pin": "74",
+    "func": "GPIO_C_20"
+  },
+  "SLOT_FAULT_N": {
+    "pad": "PC21",
+    "pin": "73",
+    "func": "GPIO_C_21"
+  },
+  "UI_SCK_CPU": {
+    "pad": "PD16",
+    "pin": "54",
+    "func": "SPI3_SCLK"
+  },
+  "UI_MISO": {
+    "pad": "PD17",
+    "pin": "53",
+    "func": "SPI3_MISO"
+  },
+  "UI_MOSI_CPU": {
+    "pad": "PD18",
+    "pin": "52",
+    "func": "SPI3_MOSI"
+  },
+  "LCD_CS_N": {
+    "pad": "PD21",
+    "pin": "48",
+    "func": "SPI3_CS_0"
+  },
+  "LCD_DC": {
+    "pad": "PD19",
+    "pin": "51",
+    "func": "GPIO_D_19"
+  },
+  "LCD_RESET_N": {
+    "pad": "PD20",
+    "pin": "49",
+    "func": "GPIO_D_20"
+  },
+  "LCD_BL": {
+    "pad": "PD22",
+    "pin": "47",
+    "func": "GPIO_D_22"
+  },
+  "TOUCH_IRQ_N": {
+    "pad": "PD23",
+    "pin": "46",
+    "func": "GPIO_D_23"
+  },
+  "TOUCH_RESET_N": {
+    "pad": "PD24",
+    "pin": "45",
+    "func": "GPIO_D_24"
+  },
+  "SD_CS_N": {
+    "pad": "PD25",
+    "pin": "44",
+    "func": "GPIO_D_25"
+  },
+  "UI_SCL": {
+    "pad": "PD08",
+    "pin": "58",
+    "func": "I2C0_SCL"
+  },
+  "UI_SDA": {
+    "pad": "PD09",
+    "pin": "57",
+    "func": "I2C0_SDA"
+  },
+  "SD_DET_N": {
+    "pad": "PD10",
+    "pin": "56",
+    "func": "GPIO_D_10"
+  },
+  "KEY1_N": {
+    "pad": "PD03",
+    "pin": "63",
+    "func": "GPIO_D_03"
+  },
+  "KEY2_N": {
+    "pad": "PD04",
+    "pin": "62",
+    "func": "GPIO_D_04"
+  },
+  "KEY3_N": {
+    "pad": "PD05",
+    "pin": "61",
+    "func": "GPIO_D_05"
+  },
+  "USB_DP": {
+    "pad": "PD00",
+    "pin": "66",
+    "func": "ANALOG"
+  },
+  "USB_DM": {
+    "pad": "PD01",
+    "pin": "65",
+    "func": "ANALOG"
+  },
+  "PWR_STAT_N": {
+    "pad": "PD06",
+    "pin": "60",
+    "func": "GPIO_D_06"
+  },
+  "PWR_HOLD": {
+    "pad": "PD07",
+    "pin": "59",
+    "func": "GPIO_D_07"
+  },
+  "STATUS_LED": {
+    "pad": "PA09",
+    "pin": "8",
+    "func": "GPIO_A_09"
+  }
+}

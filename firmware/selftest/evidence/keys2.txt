@@ -1,0 +1,24 @@
+TX ?1F5B3EFD
+PLR1/v1 ms=30477 cpu_MHz=500 xip_crc32=63CE4B23 xip=OK dlm16k_err=0 axi16k_err=0 core=OK keys=0 seen=3 K1,K2,K3,BOOT=1,1,0,0 chords=0 DETn_AB=11 FAULTn=1 SD_DETn=1 SCL_SDA_A,B,UI=11,11,11 skip=TF,slots,power,LCD usb_cfg=1 usb_err=0 q=14 echo=1F5B3EFD
+TX ?B50B12CC
+PLR1/v1 ms=30733 cpu_MHz=500 xip_crc32=63CE4B23 xip=OK dlm16k_err=0 axi16k_err=0 core=OK keys=0 seen=3 K1,K2,K3,BOOT=1,1,0,0 chords=0 DETn_AB=11 FAULTn=1 SD_DETn=1 SCL_SDA_A,B,UI=11,11,11 skip=TF,slots,power,LCD usb_cfg=1 usb_err=0 q=15 echo=B50B12CC
+TX ?04725633
+PLR1/v1 ms=30988 cpu_MHz=500 xip_crc32=63CE4B23 xip=OK dlm16k_err=0 axi16k_err=0 core=OK keys=0 seen=3 K1,K2,K3,BOOT=1,1,0,0 chords=0 DETn_AB=11 FAULTn=1 SD_DETn=1 SCL_SDA_A,B,UI=11,11,11 skip=TF,slots,power,LCD usb_cfg=1 usb_err=0 q=16 echo=04725633
+TX ?8C4F7C39
+PLR1/v1 ms=30997 cpu_MHz=500 xip_crc32=63CE4B23 xip=OK dlm16k_err=0 axi16k_err=0 core=OK keys=4 seen=3 K1,K2,K3,BOOT=1,1,0,0 chords=0 DETn_AB=11 FAULTn=1 SD_DETn=1 SCL_SDA_A,B,UI=11,11,11 skip=TF,slots,power,LCD usb_cfg=1 usb_err=0 q=16 echo=04725633
+PLR1/v1 ms=31000 cpu_MHz=500 xip_crc32=63CE4B23 xip=OK dlm16k_err=0 axi16k_err=0 core=OK keys=4 seen=3 K1,K2,K3,BOOT=1,1,0,0 chords=0 DETn_AB=11 FAULTn=1 SD_DETn=1 SCL_SDA_A,B,UI=11,11,11 skip=TF,slots,power,LCD usb_cfg=1 usb_err=0 q=16 echo=04725633
+PLR1/v1 ms=31174 cpu_MHz=500 xip_crc32=63CE4B23 xip=OK dlm16k_err=0 axi16k_err=0 core=OK keys=0 seen=7 K1,K2,K3,BOOT=1,1,1,0 chords=0 DETn_AB=11 FAULTn=1 SD_DETn=1 SCL_SDA_A,B,UI=11,11,11 skip=TF,slots,power,LCD usb_cfg=1 usb_err=0 q=16 echo=04725633
+PLR1/v1 ms=31244 cpu_MHz=500 xip_crc32=63CE4B23 xip=OK dlm16k_err=0 axi16k_err=0 core=OK keys=0 seen=7 K1,K2,K3,BOOT=1,1,1,0 chords=0 DETn_AB=11 FAULTn=1 SD_DETn=1 SCL_SDA_A,B,UI=11,11,11 skip=TF,slots,power,LCD usb_cfg=1 usb_err=0 q=17 echo=8C4F7C39
+TX ?BE13B0CD
+PLR1/v1 ms=31503 cpu_MHz=500 xip_crc32=63CE4B23 xip=OK dlm16k_err=0 axi16k_err=0 core=OK keys=0 seen=7 K1,K2,K3,BOOT=1,1,1,0 chords=0 DETn_AB=11 FAULTn=1 SD_DETn=1 SCL_SDA_A,B,UI=11,11,11 skip=TF,slots,power,LCD usb_cfg=1 usb_err=0 q=18 echo=BE13B0CD
+PASS 5/5 fresh USB queries, reported XIP CRC32 63CE4B23 matches local firmware
+PLR1/v1 ms=32000 cpu_MHz=500 xip_crc32=63CE4B23 xip=OK dlm16k_err=0 axi16k_err=0 core=OK keys=0 seen=7 K1,K2,K3,BOOT=1,1,1,0 chords=0 DETn_AB=11 FAULTn=1 SD_DETn=1 SCL_SDA_A,B,UI=11,11,11 skip=TF,slots,power,LCD usb_cfg=1 usb_err=0 q=18 echo=BE13B0CD
+PLR1/v1 ms=33000 cpu_MHz=500 xip_crc32=63CE4B23 xip=OK dlm16k_err=0 axi16k_err=0 core=OK keys=0 seen=7 K1,K2,K3,BOOT=1,1,1,0 chords=0 DETn_AB=11 FAULTn=1 SD_DETn=1 SCL_SDA_A,B,UI=11,11,11 skip=TF,slots,power,LCD usb_cfg=1 usb_err=0 q=18 echo=BE13B0CD
+PLR1/v1 ms=34000 cpu_MHz=500 xip_crc32=63CE4B23 xip=OK dlm16k_err=0 axi16k_err=0 core=OK keys=0 seen=7 K1,K2,K3,BOOT=1,1,1,0 chords=0 DETn_AB=11 FAULTn=1 SD_DETn=1 SCL_SDA_A,B,UI=11,11,11 skip=TF,slots,power,LCD usb_cfg=1 usb_err=0 q=18 echo=BE13B0CD
+PLR1/v1 ms=35000 cpu_MHz=500 xip_crc32=63CE4B23 xip=OK dlm16k_err=0 axi16k_err=0 core=OK keys=0 seen=7 K1,K2,K3,BOOT=1,1,1,0 chords=0 DETn_AB=11 FAULTn=1 SD_DETn=1 SCL_SDA_A,B,UI=11,11,11 skip=TF,slots,power,LCD usb_cfg=1 usb_err=0 q=18 echo=BE13B0CD
+PLR1/v1 ms=36000 cpu_MHz=500 xip_crc32=63CE4B23 xip=OK dlm16k_err=0 axi16k_err=0 core=OK keys=0 seen=7 K1,K2,K3,BOOT=1,1,1,0 chords=0 DETn_AB=11 FAULTn=1 SD_DETn=1 SCL_SDA_A,B,UI=11,11,11 skip=TF,slots,power,LCD usb_cfg=1 usb_err=0 q=18 echo=BE13B0CD
+PLR1/v1 ms=37000 cpu_MHz=500 xip_crc32=63CE4B23 xip=OK dlm16k_err=0 axi16k_err=0 core=OK keys=0 seen=7 K1,K2,K3,BOOT=1,1,1,0 chords=0 DETn_AB=11 FAULTn=1 SD_DETn=1 SCL_SDA_A,B,UI=11,11,11 skip=TF,slots,power,LCD usb_cfg=1 usb_err=0 q=18 echo=BE13B0CD
+PLR1/v1 ms=38000 cpu_MHz=500 xip_crc32=63CE4B23 xip=OK dlm16k_err=0 axi16k_err=0 core=OK keys=0 seen=7 K1,K2,K3,BOOT=1,1,1,0 chords=0 DETn_AB=11 FAULTn=1 SD_DETn=1 SCL_SDA_A,B,UI=11,11,11 skip=TF,slots,power,LCD usb_cfg=1 usb_err=0 q=18 echo=BE13B0CD
+PLR1/v1 ms=38397 cpu_MHz=500 xip_crc32=63CE4B23 xip=OK dlm16k_err=0 axi16k_err=0 core=OK keys=1 seen=7 K1,K2,K3,BOOT=1,1,1,0 chords=0 DETn_AB=11 FAULTn=1 SD_DETn=1 SCL_SDA_A,B,UI=11,11,11 skip=TF,slots,power,LCD usb_cfg=1 usb_err=0 q=18 echo=BE13B0CD
+PLR1/v1 ms=38661 cpu_MHz=500 xip_crc32=63CE4B23 xip=OK dlm16k_err=0 axi16k_err=0 core=OK keys=0 seen=7 K1,K2,K3,BOOT=2,1,1,0 chords=0 DETn_AB=11 FAULTn=1 SD_DETn=1 SCL_SDA_A,B,UI=11,11,11 skip=TF,slots,power,LCD usb_cfg=1 usb_err=0 q=18 echo=BE13B0CD
+PLR1/v1 ms=39000 cpu_MHz=500 xip_crc32=63CE4B23 xip=OK dlm16k_err=0 axi16k_err=0 core=OK keys=0 seen=7 K1,K2,K3,BOOT=2,1,1,0 chords=0 DETn_AB=11 FAULTn=1 SD_DETn=1 SCL_SDA_A,B,UI=11,11,11 skip=TF,slots,power,LCD usb_cfg=1 usb_err=0 q=18 echo=BE13B0CD

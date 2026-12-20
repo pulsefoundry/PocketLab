@@ -1,0 +1,3603 @@
+{
+  "date": "2026-12-10",
+  "parser": "gerbonara + shapely",
+  "checks": [
+    {
+      "check": "9 graphic layers",
+      "pass": true
+    },
+    {
+      "check": "Bottom paste empty",
+      "pass": true
+    },
+    {
+      "check": "All numbered copper pad flashes",
+      "pass": true
+    },
+    {
+      "check": "Copper R24.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R24.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R24.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R24.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C14.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C14.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C14.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C14.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R2.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R2.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R2.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R2.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R8.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R8.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R8.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R8.2",
+      "pass": true
+    },
+    {
+      "check": "Copper J2.1",
+      "pass": true
+    },
+    {
+      "check": "top mask J2.1",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J2.1",
+      "pass": true
+    },
+    {
+      "check": "Copper J2.2",
+      "pass": true
+    },
+    {
+      "check": "top mask J2.2",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J2.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R35.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R35.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R35.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R35.2",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.1",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.1",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.2",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.2",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.3",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.3",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.4",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.4",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.5",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.5",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.6",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.6",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.7",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.7",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.8",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.8",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.9",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.9",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.10",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.10",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.11",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.11",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.12",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.12",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.13",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.13",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.14",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.14",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.15",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.15",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.16",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.16",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.17",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.17",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.18",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.18",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.19",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.19",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.20",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.20",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.21",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.21",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.22",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.22",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.23",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.23",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.24",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.24",
+      "pass": true
+    },
+    {
+      "check": "Copper U1.25",
+      "pass": true
+    },
+    {
+      "check": "top mask U1.25",
+      "pass": true
+    },
+    {
+      "check": "Copper C8.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C8.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C8.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C8.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C19.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C19.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C19.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C19.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C36.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C36.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C36.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C36.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C35.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C35.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C35.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C35.2",
+      "pass": true
+    },
+    {
+      "check": "Copper TP6.1",
+      "pass": true
+    },
+    {
+      "check": "top mask TP6.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R26.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R26.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R26.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R26.2",
+      "pass": true
+    },
+    {
+      "check": "Copper D2.1",
+      "pass": true
+    },
+    {
+      "check": "top mask D2.1",
+      "pass": true
+    },
+    {
+      "check": "Copper D2.2",
+      "pass": true
+    },
+    {
+      "check": "top mask D2.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R16.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R16.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R16.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R16.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C33.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C33.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C33.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C33.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R14.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R14.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R14.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R14.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C13.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C13.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C13.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C13.2",
+      "pass": true
+    },
+    {
+      "check": "Copper Q6.1",
+      "pass": true
+    },
+    {
+      "check": "top mask Q6.1",
+      "pass": true
+    },
+    {
+      "check": "Copper Q6.2",
+      "pass": true
+    },
+    {
+      "check": "top mask Q6.2",
+      "pass": true
+    },
+    {
+      "check": "Copper Q6.3",
+      "pass": true
+    },
+    {
+      "check": "top mask Q6.3",
+      "pass": true
+    },
+    {
+      "check": "Copper Q6.4",
+      "pass": true
+    },
+    {
+      "check": "top mask Q6.4",
+      "pass": true
+    },
+    {
+      "check": "Copper Q6.5",
+      "pass": true
+    },
+    {
+      "check": "top mask Q6.5",
+      "pass": true
+    },
+    {
+      "check": "Copper Q6.6",
+      "pass": true
+    },
+    {
+      "check": "top mask Q6.6",
+      "pass": true
+    },
+    {
+      "check": "Copper Q6.7",
+      "pass": true
+    },
+    {
+      "check": "top mask Q6.7",
+      "pass": true
+    },
+    {
+      "check": "Copper Q6.8",
+      "pass": true
+    },
+    {
+      "check": "top mask Q6.8",
+      "pass": true
+    },
+    {
+      "check": "Copper C3.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C3.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C3.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C3.2",
+      "pass": true
+    },
+    {
+      "check": "Copper J3.1",
+      "pass": true
+    },
+    {
+      "check": "top mask J3.1",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J3.1",
+      "pass": true
+    },
+    {
+      "check": "Copper J3.2",
+      "pass": true
+    },
+    {
+      "check": "top mask J3.2",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J3.2",
+      "pass": true
+    },
+    {
+      "check": "Copper J3.3",
+      "pass": true
+    },
+    {
+      "check": "top mask J3.3",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J3.3",
+      "pass": true
+    },
+    {
+      "check": "Copper J3.4",
+      "pass": true
+    },
+    {
+      "check": "top mask J3.4",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J3.4",
+      "pass": true
+    },
+    {
+      "check": "Copper R27.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R27.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R27.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R27.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R32.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R32.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R32.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R32.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R23.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R23.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R23.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R23.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R3.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R3.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R3.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R3.2",
+      "pass": true
+    },
+    {
+      "check": "Copper Q10.1",
+      "pass": true
+    },
+    {
+      "check": "top mask Q10.1",
+      "pass": true
+    },
+    {
+      "check": "Copper Q10.2",
+      "pass": true
+    },
+    {
+      "check": "top mask Q10.2",
+      "pass": true
+    },
+    {
+      "check": "Copper Q10.3",
+      "pass": true
+    },
+    {
+      "check": "top mask Q10.3",
+      "pass": true
+    },
+    {
+      "check": "Copper Q9.1",
+      "pass": true
+    },
+    {
+      "check": "top mask Q9.1",
+      "pass": true
+    },
+    {
+      "check": "Copper Q9.2",
+      "pass": true
+    },
+    {
+      "check": "top mask Q9.2",
+      "pass": true
+    },
+    {
+      "check": "Copper Q9.3",
+      "pass": true
+    },
+    {
+      "check": "top mask Q9.3",
+      "pass": true
+    },
+    {
+      "check": "Copper Q8.1",
+      "pass": true
+    },
+    {
+      "check": "top mask Q8.1",
+      "pass": true
+    },
+    {
+      "check": "Copper Q8.2",
+      "pass": true
+    },
+    {
+      "check": "top mask Q8.2",
+      "pass": true
+    },
+    {
+      "check": "Copper Q8.3",
+      "pass": true
+    },
+    {
+      "check": "top mask Q8.3",
+      "pass": true
+    },
+    {
+      "check": "Copper C26.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C26.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C26.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C26.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R5.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R5.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R5.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R5.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C2.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C2.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C2.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C2.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C6.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C6.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C6.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C6.2",
+      "pass": true
+    },
+    {
+      "check": "Copper TP4.1",
+      "pass": true
+    },
+    {
+      "check": "top mask TP4.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C18.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C18.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C18.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C18.2",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.1",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.1",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.2",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.2",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.3",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.3",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.4",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.4",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.5",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.5",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.6",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.6",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.7",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.7",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.8",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.8",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.9",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.9",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.10",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.10",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.11",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.11",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.12",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.12",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.13",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.13",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.14",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.14",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.15",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.15",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.16",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.16",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.17",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.17",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.18",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.18",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.19",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.19",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.20",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.20",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.21",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.21",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.21",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.21",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.21",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.21",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.21",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.21",
+      "pass": true
+    },
+    {
+      "check": "Copper U4.21",
+      "pass": true
+    },
+    {
+      "check": "top mask U4.21",
+      "pass": true
+    },
+    {
+      "check": "Copper R20.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R20.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R20.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R20.2",
+      "pass": true
+    },
+    {
+      "check": "Copper SW1.1",
+      "pass": true
+    },
+    {
+      "check": "top mask SW1.1",
+      "pass": true
+    },
+    {
+      "check": "Copper SW1.1",
+      "pass": true
+    },
+    {
+      "check": "top mask SW1.1",
+      "pass": true
+    },
+    {
+      "check": "Copper SW1.2",
+      "pass": true
+    },
+    {
+      "check": "top mask SW1.2",
+      "pass": true
+    },
+    {
+      "check": "Copper SW1.2",
+      "pass": true
+    },
+    {
+      "check": "top mask SW1.2",
+      "pass": true
+    },
+    {
+      "check": "Copper TP3.1",
+      "pass": true
+    },
+    {
+      "check": "top mask TP3.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R15.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R15.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R15.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R15.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C23.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C23.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C23.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C23.2",
+      "pass": true
+    },
+    {
+      "check": "Copper Q3.1",
+      "pass": true
+    },
+    {
+      "check": "top mask Q3.1",
+      "pass": true
+    },
+    {
+      "check": "Copper Q3.2",
+      "pass": true
+    },
+    {
+      "check": "top mask Q3.2",
+      "pass": true
+    },
+    {
+      "check": "Copper Q3.3",
+      "pass": true
+    },
+    {
+      "check": "top mask Q3.3",
+      "pass": true
+    },
+    {
+      "check": "Copper D1.1",
+      "pass": true
+    },
+    {
+      "check": "top mask D1.1",
+      "pass": true
+    },
+    {
+      "check": "Copper D1.2",
+      "pass": true
+    },
+    {
+      "check": "top mask D1.2",
+      "pass": true
+    },
+    {
+      "check": "Copper D1.3",
+      "pass": true
+    },
+    {
+      "check": "top mask D1.3",
+      "pass": true
+    },
+    {
+      "check": "Copper D1.4",
+      "pass": true
+    },
+    {
+      "check": "top mask D1.4",
+      "pass": true
+    },
+    {
+      "check": "Copper D1.5",
+      "pass": true
+    },
+    {
+      "check": "top mask D1.5",
+      "pass": true
+    },
+    {
+      "check": "Copper D1.6",
+      "pass": true
+    },
+    {
+      "check": "top mask D1.6",
+      "pass": true
+    },
+    {
+      "check": "Copper TP5.1",
+      "pass": true
+    },
+    {
+      "check": "top mask TP5.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R25.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R25.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R25.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R25.2",
+      "pass": true
+    },
+    {
+      "check": "Copper JP1.1",
+      "pass": true
+    },
+    {
+      "check": "top mask JP1.1",
+      "pass": true
+    },
+    {
+      "check": "Copper JP1.2",
+      "pass": true
+    },
+    {
+      "check": "top mask JP1.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C30.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C30.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C30.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C30.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C24.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C24.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C24.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C24.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C21.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C21.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C21.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C21.2",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.A1",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.A1",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.A4",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.A4",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.A5",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.A5",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.A6",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.A6",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.A7",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.A7",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.A8",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.A8",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.A9",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.A9",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.A12",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.A12",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.B1",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.B1",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.B4",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.B4",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.B5",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.B5",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.B6",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.B6",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.B7",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.B7",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.B8",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.B8",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.B9",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.B9",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.B12",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.B12",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.SH",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.SH",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J1.SH",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.SH",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.SH",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J1.SH",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.SH",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.SH",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J1.SH",
+      "pass": true
+    },
+    {
+      "check": "Copper J1.SH",
+      "pass": true
+    },
+    {
+      "check": "top mask J1.SH",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J1.SH",
+      "pass": true
+    },
+    {
+      "check": "Copper R13.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R13.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R13.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R13.2",
+      "pass": true
+    },
+    {
+      "check": "Copper D3.1",
+      "pass": true
+    },
+    {
+      "check": "top mask D3.1",
+      "pass": true
+    },
+    {
+      "check": "Copper D3.2",
+      "pass": true
+    },
+    {
+      "check": "top mask D3.2",
+      "pass": true
+    },
+    {
+      "check": "Copper D3.3",
+      "pass": true
+    },
+    {
+      "check": "top mask D3.3",
+      "pass": true
+    },
+    {
+      "check": "Copper L1.1",
+      "pass": true
+    },
+    {
+      "check": "top mask L1.1",
+      "pass": true
+    },
+    {
+      "check": "Copper L1.2",
+      "pass": true
+    },
+    {
+      "check": "top mask L1.2",
+      "pass": true
+    },
+    {
+      "check": "Copper J5.1",
+      "pass": true
+    },
+    {
+      "check": "top mask J5.1",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J5.1",
+      "pass": true
+    },
+    {
+      "check": "Copper J5.2",
+      "pass": true
+    },
+    {
+      "check": "top mask J5.2",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J5.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R4.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R4.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R4.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R4.2",
+      "pass": true
+    },
+    {
+      "check": "Copper TP2.1",
+      "pass": true
+    },
+    {
+      "check": "top mask TP2.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C12.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C12.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C12.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C12.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C1.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C1.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C1.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C1.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C31.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C31.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C31.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C31.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C20.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C20.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C20.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C20.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R12.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R12.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R12.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R12.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C5.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C5.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C5.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C5.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C10.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C10.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C10.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C10.2",
+      "pass": true
+    },
+    {
+      "check": "Copper Q4.1",
+      "pass": true
+    },
+    {
+      "check": "top mask Q4.1",
+      "pass": true
+    },
+    {
+      "check": "Copper Q4.2",
+      "pass": true
+    },
+    {
+      "check": "top mask Q4.2",
+      "pass": true
+    },
+    {
+      "check": "Copper Q4.3",
+      "pass": true
+    },
+    {
+      "check": "top mask Q4.3",
+      "pass": true
+    },
+    {
+      "check": "Copper Q4.4",
+      "pass": true
+    },
+    {
+      "check": "top mask Q4.4",
+      "pass": true
+    },
+    {
+      "check": "Copper Q4.5",
+      "pass": true
+    },
+    {
+      "check": "top mask Q4.5",
+      "pass": true
+    },
+    {
+      "check": "Copper Q4.6",
+      "pass": true
+    },
+    {
+      "check": "top mask Q4.6",
+      "pass": true
+    },
+    {
+      "check": "Copper Q4.7",
+      "pass": true
+    },
+    {
+      "check": "top mask Q4.7",
+      "pass": true
+    },
+    {
+      "check": "Copper Q4.8",
+      "pass": true
+    },
+    {
+      "check": "top mask Q4.8",
+      "pass": true
+    },
+    {
+      "check": "Copper C28.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C28.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C28.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C28.2",
+      "pass": true
+    },
+    {
+      "check": "Copper Q1.1",
+      "pass": true
+    },
+    {
+      "check": "top mask Q1.1",
+      "pass": true
+    },
+    {
+      "check": "Copper Q1.2",
+      "pass": true
+    },
+    {
+      "check": "top mask Q1.2",
+      "pass": true
+    },
+    {
+      "check": "Copper Q1.3",
+      "pass": true
+    },
+    {
+      "check": "top mask Q1.3",
+      "pass": true
+    },
+    {
+      "check": "Copper Q1.4",
+      "pass": true
+    },
+    {
+      "check": "top mask Q1.4",
+      "pass": true
+    },
+    {
+      "check": "Copper Q1.5",
+      "pass": true
+    },
+    {
+      "check": "top mask Q1.5",
+      "pass": true
+    },
+    {
+      "check": "Copper Q1.6",
+      "pass": true
+    },
+    {
+      "check": "top mask Q1.6",
+      "pass": true
+    },
+    {
+      "check": "Copper Q1.7",
+      "pass": true
+    },
+    {
+      "check": "top mask Q1.7",
+      "pass": true
+    },
+    {
+      "check": "Copper Q1.8",
+      "pass": true
+    },
+    {
+      "check": "top mask Q1.8",
+      "pass": true
+    },
+    {
+      "check": "Copper C11.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C11.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C11.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C11.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R18.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R18.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R18.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R18.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C34.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C34.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C34.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C34.2",
+      "pass": true
+    },
+    {
+      "check": "Copper J6.1",
+      "pass": true
+    },
+    {
+      "check": "top mask J6.1",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J6.1",
+      "pass": true
+    },
+    {
+      "check": "Copper J6.2",
+      "pass": true
+    },
+    {
+      "check": "top mask J6.2",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J6.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C29.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C29.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C29.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C29.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C32.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C32.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C32.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C32.2",
+      "pass": true
+    },
+    {
+      "check": "Copper Q2.1",
+      "pass": true
+    },
+    {
+      "check": "top mask Q2.1",
+      "pass": true
+    },
+    {
+      "check": "Copper Q2.2",
+      "pass": true
+    },
+    {
+      "check": "top mask Q2.2",
+      "pass": true
+    },
+    {
+      "check": "Copper Q2.3",
+      "pass": true
+    },
+    {
+      "check": "top mask Q2.3",
+      "pass": true
+    },
+    {
+      "check": "Copper C9.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C9.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C9.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C9.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C25.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C25.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C25.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C25.2",
+      "pass": true
+    },
+    {
+      "check": "Copper D4.1",
+      "pass": true
+    },
+    {
+      "check": "top mask D4.1",
+      "pass": true
+    },
+    {
+      "check": "Copper D4.2",
+      "pass": true
+    },
+    {
+      "check": "top mask D4.2",
+      "pass": true
+    },
+    {
+      "check": "Copper D4.3",
+      "pass": true
+    },
+    {
+      "check": "top mask D4.3",
+      "pass": true
+    },
+    {
+      "check": "Copper TP10.1",
+      "pass": true
+    },
+    {
+      "check": "top mask TP10.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R21.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R21.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R21.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R21.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R19.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R19.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R19.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R19.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C4.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C4.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C4.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C4.2",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.1",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.1",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.2",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.2",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.3",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.3",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.4",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.4",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.5",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.5",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.6",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.6",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.7",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.7",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.8",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.8",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.9",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.9",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.10",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.10",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.11",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.11",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.12",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.12",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.13",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.13",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.14",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.14",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.15",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.15",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.16",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.16",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.17",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.17",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.18",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.18",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.19",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.19",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.20",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.20",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.21",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.21",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.22",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.22",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.23",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.23",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.24",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.24",
+      "pass": true
+    },
+    {
+      "check": "Copper U3.25",
+      "pass": true
+    },
+    {
+      "check": "top mask U3.25",
+      "pass": true
+    },
+    {
+      "check": "Copper R11.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R11.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R11.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R11.2",
+      "pass": true
+    },
+    {
+      "check": "Copper U7.1",
+      "pass": true
+    },
+    {
+      "check": "top mask U7.1",
+      "pass": true
+    },
+    {
+      "check": "Copper U7.2",
+      "pass": true
+    },
+    {
+      "check": "top mask U7.2",
+      "pass": true
+    },
+    {
+      "check": "Copper U7.3",
+      "pass": true
+    },
+    {
+      "check": "top mask U7.3",
+      "pass": true
+    },
+    {
+      "check": "Copper U7.4",
+      "pass": true
+    },
+    {
+      "check": "top mask U7.4",
+      "pass": true
+    },
+    {
+      "check": "Copper U7.5",
+      "pass": true
+    },
+    {
+      "check": "top mask U7.5",
+      "pass": true
+    },
+    {
+      "check": "Copper U7.6",
+      "pass": true
+    },
+    {
+      "check": "top mask U7.6",
+      "pass": true
+    },
+    {
+      "check": "Copper U7.7",
+      "pass": true
+    },
+    {
+      "check": "top mask U7.7",
+      "pass": true
+    },
+    {
+      "check": "Copper U7.8",
+      "pass": true
+    },
+    {
+      "check": "top mask U7.8",
+      "pass": true
+    },
+    {
+      "check": "Copper R9.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R9.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R9.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R9.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R6.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R6.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R6.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R6.2",
+      "pass": true
+    },
+    {
+      "check": "Copper F1.1",
+      "pass": true
+    },
+    {
+      "check": "top mask F1.1",
+      "pass": true
+    },
+    {
+      "check": "Copper F1.2",
+      "pass": true
+    },
+    {
+      "check": "top mask F1.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C7.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C7.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C7.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C7.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R28.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R28.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R28.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R28.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R29.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R29.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R29.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R29.2",
+      "pass": true
+    },
+    {
+      "check": "Copper TP1.1",
+      "pass": true
+    },
+    {
+      "check": "top mask TP1.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R10.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R10.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R10.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R10.2",
+      "pass": true
+    },
+    {
+      "check": "Copper TP8.1",
+      "pass": true
+    },
+    {
+      "check": "top mask TP8.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R22.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R22.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R22.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R22.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C17.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C17.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C17.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C17.2",
+      "pass": true
+    },
+    {
+      "check": "Copper TP12.1",
+      "pass": true
+    },
+    {
+      "check": "top mask TP12.1",
+      "pass": true
+    },
+    {
+      "check": "Copper TP11.1",
+      "pass": true
+    },
+    {
+      "check": "top mask TP11.1",
+      "pass": true
+    },
+    {
+      "check": "Copper TP9.1",
+      "pass": true
+    },
+    {
+      "check": "top mask TP9.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C16.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C16.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C16.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C16.2",
+      "pass": true
+    },
+    {
+      "check": "Copper U6.1",
+      "pass": true
+    },
+    {
+      "check": "top mask U6.1",
+      "pass": true
+    },
+    {
+      "check": "Copper U6.2",
+      "pass": true
+    },
+    {
+      "check": "top mask U6.2",
+      "pass": true
+    },
+    {
+      "check": "Copper U6.3",
+      "pass": true
+    },
+    {
+      "check": "top mask U6.3",
+      "pass": true
+    },
+    {
+      "check": "Copper U6.4",
+      "pass": true
+    },
+    {
+      "check": "top mask U6.4",
+      "pass": true
+    },
+    {
+      "check": "Copper U6.5",
+      "pass": true
+    },
+    {
+      "check": "top mask U6.5",
+      "pass": true
+    },
+    {
+      "check": "Copper U6.6",
+      "pass": true
+    },
+    {
+      "check": "top mask U6.6",
+      "pass": true
+    },
+    {
+      "check": "Copper C27.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C27.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C27.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C27.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R17.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R17.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R17.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R17.2",
+      "pass": true
+    },
+    {
+      "check": "Copper L2.1",
+      "pass": true
+    },
+    {
+      "check": "top mask L2.1",
+      "pass": true
+    },
+    {
+      "check": "Copper L2.2",
+      "pass": true
+    },
+    {
+      "check": "top mask L2.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R33.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R33.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R33.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R33.2",
+      "pass": true
+    },
+    {
+      "check": "Copper TP7.1",
+      "pass": true
+    },
+    {
+      "check": "top mask TP7.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R34.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R34.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R34.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R34.2",
+      "pass": true
+    },
+    {
+      "check": "Copper U5.1",
+      "pass": true
+    },
+    {
+      "check": "top mask U5.1",
+      "pass": true
+    },
+    {
+      "check": "Copper U5.2",
+      "pass": true
+    },
+    {
+      "check": "top mask U5.2",
+      "pass": true
+    },
+    {
+      "check": "Copper U5.3",
+      "pass": true
+    },
+    {
+      "check": "top mask U5.3",
+      "pass": true
+    },
+    {
+      "check": "Copper U5.4",
+      "pass": true
+    },
+    {
+      "check": "top mask U5.4",
+      "pass": true
+    },
+    {
+      "check": "Copper U5.5",
+      "pass": true
+    },
+    {
+      "check": "top mask U5.5",
+      "pass": true
+    },
+    {
+      "check": "Copper U5.6",
+      "pass": true
+    },
+    {
+      "check": "top mask U5.6",
+      "pass": true
+    },
+    {
+      "check": "Copper U5.7",
+      "pass": true
+    },
+    {
+      "check": "top mask U5.7",
+      "pass": true
+    },
+    {
+      "check": "Copper U5.8",
+      "pass": true
+    },
+    {
+      "check": "top mask U5.8",
+      "pass": true
+    },
+    {
+      "check": "Copper C22.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C22.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C22.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C22.2",
+      "pass": true
+    },
+    {
+      "check": "Copper C15.1",
+      "pass": true
+    },
+    {
+      "check": "top mask C15.1",
+      "pass": true
+    },
+    {
+      "check": "Copper C15.2",
+      "pass": true
+    },
+    {
+      "check": "top mask C15.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R1.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R1.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R1.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R1.2",
+      "pass": true
+    },
+    {
+      "check": "Copper R7.1",
+      "pass": true
+    },
+    {
+      "check": "top mask R7.1",
+      "pass": true
+    },
+    {
+      "check": "Copper R7.2",
+      "pass": true
+    },
+    {
+      "check": "top mask R7.2",
+      "pass": true
+    },
+    {
+      "check": "Copper J4.1",
+      "pass": true
+    },
+    {
+      "check": "top mask J4.1",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J4.1",
+      "pass": true
+    },
+    {
+      "check": "Copper J4.2",
+      "pass": true
+    },
+    {
+      "check": "top mask J4.2",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J4.2",
+      "pass": true
+    },
+    {
+      "check": "Copper J4.3",
+      "pass": true
+    },
+    {
+      "check": "top mask J4.3",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J4.3",
+      "pass": true
+    },
+    {
+      "check": "Copper J4.4",
+      "pass": true
+    },
+    {
+      "check": "top mask J4.4",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J4.4",
+      "pass": true
+    },
+    {
+      "check": "Copper J4.5",
+      "pass": true
+    },
+    {
+      "check": "top mask J4.5",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J4.5",
+      "pass": true
+    },
+    {
+      "check": "Copper J4.6",
+      "pass": true
+    },
+    {
+      "check": "top mask J4.6",
+      "pass": true
+    },
+    {
+      "check": "bottom mask J4.6",
+      "pass": true
+    },
+    {
+      "check": "Drill 36.000 29.000 0.750 x 0.750",
+      "pass": true
+    },
+    {
+      "check": "Drill 38.000 29.000 0.750 x 0.750",
+      "pass": true
+    },
+    {
+      "check": "Drill 77.000 3.000 2.700 x 2.700",
+      "pass": true
+    },
+    {
+      "check": "Drill 65.300 5.000 0.750 x 0.750",
+      "pass": true
+    },
+    {
+      "check": "Drill 67.300 5.000 0.750 x 0.750",
+      "pass": true
+    },
+    {
+      "check": "Drill 69.300 5.000 0.750 x 0.750",
+      "pass": true
+    },
+    {
+      "check": "Drill 71.300 5.000 0.750 x 0.750",
+      "pass": true
+    },
+    {
+      "check": "Drill 14.390 57.750 0.650 x 0.650",
+      "pass": true
+    },
+    {
+      "check": "Drill 8.610 57.750 0.650 x 0.650",
+      "pass": true
+    },
+    {
+      "check": "Drill 15.820 57.220 0.600 x 1.700",
+      "pass": true
+    },
+    {
+      "check": "Drill 15.820 61.400 0.600 x 1.200",
+      "pass": true
+    },
+    {
+      "check": "Drill 7.180 57.220 0.600 x 1.700",
+      "pass": true
+    },
+    {
+      "check": "Drill 7.180 61.400 0.600 x 1.200",
+      "pass": true
+    },
+    {
+      "check": "Drill 8.500 6.000 1.700 x 1.700",
+      "pass": true
+    },
+    {
+      "check": "Drill 12.460 6.000 1.700 x 1.700",
+      "pass": true
+    },
+    {
+      "check": "Drill 3.000 3.000 2.700 x 2.700",
+      "pass": true
+    },
+    {
+      "check": "Drill 19.000 5.000 0.750 x 0.750",
+      "pass": true
+    },
+    {
+      "check": "Drill 21.000 5.000 0.750 x 0.750",
+      "pass": true
+    },
+    {
+      "check": "Drill 3.000 61.000 2.700 x 2.700",
+      "pass": true
+    },
+    {
+      "check": "Drill 77.000 61.000 2.700 x 2.700",
+      "pass": true
+    },
+    {
+      "check": "Drill 50.000 4.000 0.750 x 0.750",
+      "pass": true
+    },
+    {
+      "check": "Drill 52.000 4.000 0.750 x 0.750",
+      "pass": true
+    },
+    {
+      "check": "Drill 54.000 4.000 0.750 x 0.750",
+      "pass": true
+    },
+    {
+      "check": "Drill 56.000 4.000 0.750 x 0.750",
+      "pass": true
+    },
+    {
+      "check": "Drill 58.000 4.000 0.750 x 0.750",
+      "pass": true
+    },
+    {
+      "check": "Drill 60.000 4.000 0.750 x 0.750",
+      "pass": true
+    },
+    {
+      "check": "Drill 55.568 11.151 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 27.930 32.843 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 64.160 10.160 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 63.108 27.499 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 44.000 41.600 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 42.850 36.377 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 47.500 45.200 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 55.155 13.963 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 27.200 9.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 62.800 34.500 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 72.000 47.225 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 70.500 35.700 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 58.500 53.600 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 62.800 35.500 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 43.154 4.260 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 30.000 53.250 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 29.250 54.750 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 14.000 44.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 8.600 45.600 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 26.400 8.600 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 26.500 62.300 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 72.800 47.225 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 51.700 47.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 74.000 19.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 68.300 54.775 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 35.800 45.525 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 57.700 52.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 57.000 15.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 57.000 61.200 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 26.700 51.700 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 66.000 47.225 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 20.000 37.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 36.000 48.025 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 56.200 49.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 30.000 54.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 63.000 47.225 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 27.200 8.200 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 47.700 59.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 29.250 53.250 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 30.750 54.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 29.500 61.600 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 50.000 22.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 38.999 11.252 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 58.500 52.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 39.000 18.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 58.500 52.800 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 46.000 13.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 8.600 44.400 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 30.750 53.250 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 74.600 24.500 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 23.200 50.500 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 27.000 37.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 4.000 53.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 40.000 46.700 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 66.800 47.225 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 57.700 53.600 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 4.000 47.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 30.000 54.750 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 6.520 32.685 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 63.800 47.225 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 62.000 22.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 30.750 54.750 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 57.700 54.400 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 63.000 7.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 36.000 33.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 57.700 52.800 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 9.766 35.853 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 29.250 54.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 69.000 47.225 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 7.400 45.600 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 58.500 54.400 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 7.400 44.400 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 72.000 40.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 69.800 47.225 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 5.325 47.725 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 8.692 29.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 3.972 34.115 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 25.797 59.428 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 28.762 45.174 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 36.036 42.948 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 14.858 40.945 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 19.945 59.725 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 3.379 47.905 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 12.750 57.463 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 10.239 51.303 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 9.750 57.463 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 9.062 30.784 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 10.811 44.250 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 8.750 47.786 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 17.053 36.744 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 7.035 39.913 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 7.742 47.798 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 6.590 47.974 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 8.000 39.296 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 4.600 9.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 5.000 24.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 10.000 18.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 5.400 9.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 5.000 18.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 26.500 56.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 27.300 53.750 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 34.500 10.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 34.500 18.500 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 9.228 21.399 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 7.990 25.499 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 8.462 19.283 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 6.907 19.296 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 24.500 22.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 22.500 20.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 22.500 22.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 24.500 20.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 77.200 30.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 71.000 26.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 76.800 29.200 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 76.400 30.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 71.000 25.200 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 75.400 45.500 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 55.600 34.600 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 55.600 35.400 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 74.600 45.500 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 10.938 31.749 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 17.241 45.154 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 17.959 30.539 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 25.186 37.760 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 19.888 30.242 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 56.350 55.307 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 54.896 30.211 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 42.270 13.250 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 45.941 27.623 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 60.706 54.691 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 63.640 59.723 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 51.044 7.154 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 13.000 13.200 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 12.600 14.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 33.600 48.475 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 34.000 49.275 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 13.400 14.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 34.400 48.475 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 28.700 30.800 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 7.860 22.783 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 7.420 27.930 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 2.196 25.109 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 63.534 15.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 62.565 32.873 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 28.052 51.454 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 32.748 50.125 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 28.171 52.193 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 59.000 10.140 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 29.775 51.184 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "Drill 29.858 32.000 0.300 x 0.300",
+      "pass": true
+    },
+    {
+      "check": "No extra drills",
+      "pass": true
+    },
+    {
+      "check": "80 x 64 continuous outline",
+      "pass": true
+    },
+    {
+      "check": "Paste apertures all flashes",
+      "pass": true
+    }
+  ],
+  "passed": 898,
+  "total": 898,
+  "copper_pad_flashes": 348,
+  "drills": 176,
+  "paste_apertures": 327
+}

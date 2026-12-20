@@ -1,0 +1,1 @@
+(sym_lib_table (version 7)(lib (name "PocketLabKB") (type "KiCad") (uri "${KIPRJMOD}/PocketLabKB.kicad_sym") (options "") (descr "Module source symbols"))(lib (name "PocketLabGPS") (type "KiCad") (uri "${KIPRJMOD}/PocketLabGPS.kicad_sym") (options "") (descr "Module source symbols")))

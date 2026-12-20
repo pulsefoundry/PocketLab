@@ -1,0 +1,12 @@
+* -text
+*.zip binary
+*.bin binary
+*.pdf binary
+*.png binary
+*.kicad_mod linguist-vendored
+*.kicad_pcb linguist-generated
+*.kicad_sch linguist-generated
+*.svg linguist-generated
+*.gbrjob linguist-generated
+*.csv linguist-generated
+*.xml linguist-generated

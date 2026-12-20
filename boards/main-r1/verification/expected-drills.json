@@ -1,0 +1,3593 @@
+[
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      31.9967,
+      70.0648
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      27.0,
+      19.675
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      18.1207,
+      70.8151
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      25.2629,
+      41.8821
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      31.9956,
+      65.8418
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      38.7,
+      40.825
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      36.0124,
+      61.825
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      19.175,
+      39.5772
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      34.8,
+      18.525
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      33.525,
+      53.5
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      29.625,
+      44.25
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      21.463,
+      47.9798
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      22.263,
+      55.2798
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      10.85,
+      40.331
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      21.463,
+      55.2768
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      44.3661,
+      50.4902
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      18.3646,
+      44.8931
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      29.163,
+      57.6798
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      23.8625,
+      75.2
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      32.824999,
+      81.9
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      17.15,
+      41.2
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      23.274999,
+      16.0
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      40.8,
+      39.845578
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      78.325,
+      43.075
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      42.6,
+      49.4
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      30.174999,
+      37.039231
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      38.0,
+      34.225001
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      23.4375,
+      18.245578
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      63.95,
+      82.2
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      23.8875,
+      22.775
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      11.449999,
+      29.139231
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      29.0,
+      78.725001
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      17.75,
+      27.06077
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      70.275,
+      11.1
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      42.6,
+      54.6
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      58.8625,
+      78.8
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      23.775,
+      73.1
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      37.4,
+      54.6
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      32.775,
+      37.4
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      17.15,
+      36.0
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      35.0,
+      34.225001
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      29.85,
+      81.0
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      19.825,
+      51.1
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      56.075,
+      51.748334
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      69.174999,
+      57.533846
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      20.85,
+      23.275
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      58.775,
+      72.5
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      37.03923,
+      17.375
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      34.825,
+      28.15
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      39.95,
+      38.445578
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      17.0625,
+      60.0
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      77.025961,
+      56.375
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      43.15,
+      27.0
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      36.0,
+      20.575
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      76.649999,
+      47.675
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      69.2,
+      5.155
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      40.5,
+      46.525
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      60.825,
+      10.4
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      64.85,
+      47.0
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      45.1,
+      40.625
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      68.604422,
+      81.45
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      29.674999,
+      47.594745
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      71.825,
+      10.4
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      63.775,
+      50.9
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      48.86423,
+      9.4
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      11.449999,
+      34.06077
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      34.7,
+      45.675001
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      52.325,
+      52.5
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      18.8,
+      9.75
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      61.500961,
+      8.105
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      29.199999,
+      46.799039
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      61.7,
+      5.449745
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      32.604422,
+      29.45
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      36.55,
+      64.154423
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      65.744744,
+      56.675
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      66.0,
+      14.8375
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      19.3,
+      19.95
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      14.35,
+      50.0
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      63.55,
+      78.604423
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      36.85,
+      27.0
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      40.0,
+      42.825
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      28.725,
+      42.6
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      37.4,
+      49.4
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      42.1,
+      40.625
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      68.1,
+      5.449745
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      70.275,
+      44.804423
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      52.204422,
+      60.2
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      52.725,
+      50.251667
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      10.85,
+      43.0
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      40.700961,
+      64.125
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      54.725,
+      54.8
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      42.554422,
+      34.55
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      27.799038,
+      49.2
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      51.425,
+      53.35
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      24.825,
+      58.2
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      51.860769,
+      58.45
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      54.775,
+      61.1
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      19.3044,
+      65.8575
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      49.1335,
+      36.1871
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      36.0518,
+      57.5217
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      35.8929,
+      51.9744
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      43.2592,
+      13.162
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      46.0396,
+      47.677
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      46.9203,
+      9.2547
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      46.1641,
+      49.8597
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      16.0215,
+      54.1184
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      44.1123,
+      46.018
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      33.8041,
+      85.418
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      31.2144,
+      78.6196
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      34.9079,
+      85.1111
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      49.731,
+      66.8069
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      27.3581,
+      56.7468
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      25.75,
+      39.2598
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      52.7847,
+      65.9895
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      38.4816,
+      39.5931
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      45.0044,
+      41.8867
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      39.7239,
+      62.799
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      36.5,
+      46.4
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      42.7856,
+      62.6106
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      29.3961,
+      56.809
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      23.6213,
+      68.9068
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      27.3581,
+      51.4229
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      49.22,
+      68.4699
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      13.7718,
+      71.6092
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      34.3966,
+      58.0267
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      29.6808,
+      63.3176
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      35.245,
+      57.7341
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      34.4051,
+      55.1543
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      21.9156,
+      60.7406
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      23.275,
+      44.75
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      25.475,
+      51.45
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      31.125,
+      54.0
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      23.275,
+      41.15
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      26.325,
+      51.45
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      24.775,
+      55.8
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      34.325,
+      53.2
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      22.375,
+      57.05
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      17.375,
+      37.85
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      34.625,
+      48.05
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      33.725,
+      49.95
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      30.4584,
+      48.4949
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      24.8835,
+      47.2628
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      17.2208,
+      77.3623
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      34.0454,
+      48.6684
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      19.0,
+      82.3491
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      35.2555,
+      54.0627
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      30.6074,
+      58.0635
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      24.6719,
+      80.8991
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      35.9228,
+      47.8164
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      32.2464,
+      27.006
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      31.2526,
+      43.7231
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      25.8997,
+      35.1949
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      49.9933,
+      13.6354
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      30.175,
+      27.6658
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      46.0067,
+      13.6354
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      15.0,
+      22.9844
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      33.432,
+      45.3846
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      32.325,
+      43.7718
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      15.914,
+      23.9858
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      35.5,
+      42.7855
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      36.5,
+      34.5826
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      35.5257,
+      45.6435
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      27.9266,
+      37.4694
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      30.65,
+      39.0
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      39.0,
+      45.675001
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      40.0471,
+      57.3769
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      47.8242,
+      72.0021
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      44.0075,
+      36.8954
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      42.145,
+      46.011
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      41.337,
+      46.4437
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      46.9124,
+      35.9685
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      58.4067,
+      54.3159
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      76.9358,
+      54.3159
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      39.5667,
+      48.1866
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      51.317,
+      34.3815
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      44.0086,
+      43.0152
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      44.0086,
+      41.1302
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      54.2548,
+      30.4388
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      54.3707,
+      31.9165
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      56.5928,
+      30.1462
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      59.8323,
+      55.3825
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      43.3358,
+      55.5028
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      59.8323,
+      31.0795
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      10.0584,
+      64.8258
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      45.3389,
+      49.4094
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      15.5256,
+      55.9431
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      47.675,
+      45.2719
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      24.7069,
+      66.8161
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      76.0968,
+      45.2314
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      46.229,
+      46.4254
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      24.7069,
+      62.2933
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      56.6203,
+      42.5789
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      53.951,
+      48.6255
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      54.3667,
+      45.5652
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      68.2126,
+      43.2111
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      49.4663,
+      49.199
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      57.7722,
+      41.9714
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      44.3329,
+      8.187
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      52.8565,
+      42.5535
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      21.8676,
+      26.9018
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      42.8793,
+      12.2419
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      54.3872,
+      32.825
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      8.5069,
+      50.6573
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      49.0117,
+      49.9495
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      52.8565,
+      46.6901
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      43.7174,
+      9.2329
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      44.4598,
+      48.9782
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      13.7895,
+      55.1637
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      45.0246,
+      50.984
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      20.2895,
+      55.9637
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      31.7895,
+      41.9637
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      22.489499,
+      56.0637
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      22.5895,
+      46.6637
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      28.7895,
+      38.9637
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      26.8895,
+      42.3637
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      14.6633,
+      55.026
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      10.2917,
+      50.5009
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      18.7161,
+      55.3357
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      18.7161,
+      64.2191
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      44.5407,
+      53.9164
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      13.2586,
+      51.2673
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      46.0,
+      52.8
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      65.05,
+      15.0
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      66.95,
+      15.0
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      46.0,
+      53.7
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      60.5591,
+      56.4304
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      66.0,
+      9.5174
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      63.6012,
+      9.5174
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      45.6736,
+      56.4304
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      60.5591,
+      29.4742
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      26.1375,
+      73.5762
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      48.975,
+      58.3
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      55.5743,
+      73.5762
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      46.3523,
+      57.1481
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      47.675,
+      59.9504
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      21.2824,
+      68.7462
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      18.0,
+      68.7462
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      45.4092,
+      61.0899
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      49.7377,
+      64.7285
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      55.6397,
+      67.4405
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      15.0,
+      78.9192
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      45.0,
+      57.1563
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      14.9751,
+      68.7683
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      43.9662,
+      47.7622
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      47.2504,
+      37.4254
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      47.7977,
+      44.4189
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      47.7977,
+      40.7487
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      56.2572,
+      68.5678
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      41.0,
+      58.3439
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      21.9965,
+      66.4867
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      37.1646,
+      56.984
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      40.1251,
+      61.1671
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      48.4309,
+      69.4456
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      39.3183,
+      61.2182
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      38.0,
+      60.9848
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      51.0079,
+      71.8642
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      38.8038,
+      58.2351
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      55.75,
+      71.075
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      26.1375,
+      80.0875
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      24.1334,
+      81.5288
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      23.578,
+      80.8964
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      61.1375,
+      80.0875
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      23.8625,
+      9.7728
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      21.8949,
+      77.9982
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      10.5247,
+      49.6896
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      57.225,
+      77.8058
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      73.8104,
+      54.9465
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      53.5516,
+      44.6906
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      56.0157,
+      35.9617
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      56.0071,
+      37.6213
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      76.9358,
+      48.5031
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      56.0135,
+      41.1333
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      54.3702,
+      40.2833
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      78.9627,
+      54.0469
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      66.74,
+      41.5651
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      62.957,
+      43.992
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      77.066,
+      44.8973
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      64.6362,
+      8.8384
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      59.9332,
+      8.7418
+    ],
+    "diameter": 0.3
+  },
+  {
+    "kind": "round",
+    "plated": false,
+    "xy": [
+      3.5,
+      3.5
+    ],
+    "diameter": 2.7,
+    "length": 2.7,
+    "ref": "H3",
+    "pad": ""
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      10.0,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "1"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      10.0,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "2"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      12.54,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "3"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      12.54,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "4"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      15.08,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "5"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      15.08,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "6"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      17.62,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "7"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      17.62,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "8"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      20.16,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "9"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      20.16,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "10"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      22.7,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "11"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      22.7,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "12"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      25.24,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "13"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      25.24,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "14"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      27.78,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "15"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      27.78,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "16"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      30.32,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "17"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      30.32,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "18"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      32.86,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "19"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      32.86,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J1",
+    "pad": "20"
+  },
+  {
+    "kind": "round",
+    "plated": false,
+    "xy": [
+      76.5,
+      80.0
+    ],
+    "diameter": 2.7,
+    "length": 2.7,
+    "ref": "H2",
+    "pad": ""
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      29.0,
+      6.0
+    ],
+    "diameter": 0.75,
+    "length": 0.75,
+    "ref": "J3",
+    "pad": "1"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      31.0,
+      6.0
+    ],
+    "diameter": 0.75,
+    "length": 0.75,
+    "ref": "J3",
+    "pad": "2"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      33.0,
+      6.0
+    ],
+    "diameter": 0.75,
+    "length": 0.75,
+    "ref": "J3",
+    "pad": "3"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      35.0,
+      6.0
+    ],
+    "diameter": 0.75,
+    "length": 0.75,
+    "ref": "J3",
+    "pad": "4"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      43.0,
+      6.0
+    ],
+    "diameter": 0.75,
+    "length": 0.75,
+    "ref": "J4",
+    "pad": "1"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      45.0,
+      6.0
+    ],
+    "diameter": 0.75,
+    "length": 0.75,
+    "ref": "J4",
+    "pad": "2"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      47.0,
+      6.0
+    ],
+    "diameter": 0.75,
+    "length": 0.75,
+    "ref": "J4",
+    "pad": "3"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      49.0,
+      6.0
+    ],
+    "diameter": 0.75,
+    "length": 0.75,
+    "ref": "J4",
+    "pad": "4"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      51.0,
+      6.0
+    ],
+    "diameter": 0.75,
+    "length": 0.75,
+    "ref": "J4",
+    "pad": "5"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      53.0,
+      6.0
+    ],
+    "diameter": 0.75,
+    "length": 0.75,
+    "ref": "J4",
+    "pad": "6"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      46.0,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "1"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      46.0,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "2"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      48.54,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "3"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      48.54,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "4"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      51.08,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "5"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      51.08,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "6"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      53.62,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "7"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      53.62,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "8"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      56.16,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "9"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      56.16,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "10"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      58.7,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "11"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      58.7,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "12"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      61.24,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "13"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      61.24,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "14"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      63.78,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "15"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      63.78,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "16"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      66.32,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "17"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      66.32,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "18"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      68.86,
+      86.4
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "19"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      68.86,
+      88.94
+    ],
+    "diameter": 1.1,
+    "length": 1.1,
+    "ref": "J2",
+    "pad": "20"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      7.0,
+      66.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J5",
+    "pad": "1"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      9.0,
+      66.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J5",
+    "pad": "2"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      7.0,
+      64.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J5",
+    "pad": "3"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      9.0,
+      64.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J5",
+    "pad": "4"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      7.0,
+      62.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J5",
+    "pad": "5"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      9.0,
+      62.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J5",
+    "pad": "6"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      7.0,
+      60.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J5",
+    "pad": "7"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      9.0,
+      60.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J5",
+    "pad": "8"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      7.0,
+      58.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J5",
+    "pad": "9"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      9.0,
+      58.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J5",
+    "pad": "10"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      7.0,
+      56.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J5",
+    "pad": "11"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      9.0,
+      56.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J5",
+    "pad": "12"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      7.0,
+      54.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J5",
+    "pad": "13"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      9.0,
+      54.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J5",
+    "pad": "14"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      7.0,
+      52.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J5",
+    "pad": "15"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      9.0,
+      52.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J5",
+    "pad": "16"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      7.0,
+      23.0
+    ],
+    "diameter": 1.0,
+    "length": 1.0,
+    "ref": "J6",
+    "pad": "1"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      9.54,
+      23.0
+    ],
+    "diameter": 1.0,
+    "length": 1.0,
+    "ref": "J6",
+    "pad": "2"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      7.0,
+      20.46
+    ],
+    "diameter": 1.0,
+    "length": 1.0,
+    "ref": "J6",
+    "pad": "3"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      9.54,
+      20.46
+    ],
+    "diameter": 1.0,
+    "length": 1.0,
+    "ref": "J6",
+    "pad": "4"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      7.0,
+      17.92
+    ],
+    "diameter": 1.0,
+    "length": 1.0,
+    "ref": "J6",
+    "pad": "5"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      9.54,
+      17.92
+    ],
+    "diameter": 1.0,
+    "length": 1.0,
+    "ref": "J6",
+    "pad": "6"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      7.0,
+      15.38
+    ],
+    "diameter": 1.0,
+    "length": 1.0,
+    "ref": "J6",
+    "pad": "7"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      9.54,
+      15.38
+    ],
+    "diameter": 1.0,
+    "length": 1.0,
+    "ref": "J6",
+    "pad": "8"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      7.0,
+      12.84
+    ],
+    "diameter": 1.0,
+    "length": 1.0,
+    "ref": "J6",
+    "pad": "9"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      9.54,
+      12.84
+    ],
+    "diameter": 1.0,
+    "length": 1.0,
+    "ref": "J6",
+    "pad": "10"
+  },
+  {
+    "kind": "round",
+    "plated": false,
+    "xy": [
+      76.5,
+      3.5
+    ],
+    "diameter": 2.7,
+    "length": 2.7,
+    "ref": "H4",
+    "pad": ""
+  },
+  {
+    "kind": "round",
+    "plated": false,
+    "xy": [
+      63.11,
+      6.28
+    ],
+    "diameter": 0.65,
+    "length": 0.65,
+    "ref": "J8",
+    "pad": ""
+  },
+  {
+    "kind": "round",
+    "plated": false,
+    "xy": [
+      68.89,
+      6.28
+    ],
+    "diameter": 0.65,
+    "length": 0.65,
+    "ref": "J8",
+    "pad": ""
+  },
+  {
+    "kind": "slot",
+    "plated": true,
+    "xy": [
+      61.68,
+      6.78
+    ],
+    "diameter": 0.6,
+    "length": 1.7,
+    "ref": "J8",
+    "pad": "SH"
+  },
+  {
+    "kind": "slot",
+    "plated": true,
+    "xy": [
+      61.68,
+      2.6
+    ],
+    "diameter": 0.6,
+    "length": 1.4,
+    "ref": "J8",
+    "pad": "SH"
+  },
+  {
+    "kind": "slot",
+    "plated": true,
+    "xy": [
+      70.32,
+      6.78
+    ],
+    "diameter": 0.6,
+    "length": 1.7,
+    "ref": "J8",
+    "pad": "SH"
+  },
+  {
+    "kind": "slot",
+    "plated": true,
+    "xy": [
+      70.32,
+      2.6
+    ],
+    "diameter": 0.6,
+    "length": 1.4,
+    "ref": "J8",
+    "pad": "SH"
+  },
+  {
+    "kind": "round",
+    "plated": false,
+    "xy": [
+      3.5,
+      80.0
+    ],
+    "diameter": 2.7,
+    "length": 2.7,
+    "ref": "H1",
+    "pad": ""
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      11.0,
+      6.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J7",
+    "pad": "1"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      13.0,
+      6.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J7",
+    "pad": "2"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      15.0,
+      6.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J7",
+    "pad": "3"
+  },
+  {
+    "kind": "round",
+    "plated": true,
+    "xy": [
+      17.0,
+      6.0
+    ],
+    "diameter": 0.8,
+    "length": 0.8,
+    "ref": "J7",
+    "pad": "4"
+  }
+]

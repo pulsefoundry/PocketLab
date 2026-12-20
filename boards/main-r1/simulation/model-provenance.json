@@ -1,0 +1,14 @@
+{
+  "TPS62160": {
+    "official_zip_url": "https://www.ti.com/lit/zip/slvm428",
+    "zip_sha256": "362c3341b245ee2bd531c269c700a5c7989ba5ad6be3f927298ab554d37231f4",
+    "original_model_sha256": "1b8d8b1883d445100823e3bbf9373b1f72035bc294cb9f612e7baff1117b4391",
+    "compatibility_model_sha256": "1db903eee631c769e4f01b53b7a701f9a61e2c565521b986e649ff423dce7e8c"
+  },
+  "TPS25221": {
+    "official_zip_url": "https://www.ti.com/lit/zip/slvmco6",
+    "zip_sha256": "c7617fbd35110dec88ac750703e2b9e0a8398fe70370883d2ec18fbe0255df70",
+    "original_model_sha256": "0e56e95a712cdb876dc582e3845c1e6d2c92b18790c58fc61266a9b86b56bc54",
+    "compatibility_model_sha256": "6b29b24a22685df103222d843718b8993615dd68c562d2dfee74f50bd74d701c"
+  }
+}

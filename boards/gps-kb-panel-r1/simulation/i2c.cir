@@ -1,0 +1,28 @@
+* I2C 100kHz host pullups, worst value +1%; lumped capacitance sweep
+Vcc pwr 0 3.3
+Vctl ctl 0 PULSE(1 0 5u 1n 1n 5u 10u)
+.model sw SW(Ron=20 Roff=1e12 Vt=0.5 Vh=0.1)
+R0 pwr s0 4747
+C0 s0 0 100p
+S0 s0 0 ctl 0 sw
+R1 pwr s1 4747
+C1 s1 0 200p
+S1 s1 0 ctl 0 sw
+R2 pwr s2 4747
+C2 s2 0 250p
+S2 s2 0 ctl 0 sw
+R3 pwr s3 4747
+C3 s3 0 400p
+S3 s3 0 ctl 0 sw
+.control
+set wr_singlescale
+set wr_vecnames
+tran 1n 10u
+meas tran rise_0 TRIG v(s0) VAL=0.99 RISE=1 TARG v(s0) VAL=2.31 RISE=1
+meas tran rise_1 TRIG v(s1) VAL=0.99 RISE=1 TARG v(s1) VAL=2.31 RISE=1
+meas tran rise_2 TRIG v(s2) VAL=0.99 RISE=1 TARG v(s2) VAL=2.31 RISE=1
+meas tran rise_3 TRIG v(s3) VAL=0.99 RISE=1 TARG v(s3) VAL=2.31 RISE=1
+wrdata i2c.dat v(s0) v(s1) v(s2) v(s3)
+quit
+.endc
+.end

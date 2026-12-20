@@ -1,0 +1,13 @@
+{
+  "kind": "gps",
+  "hw_major": 1,
+  "hw_minor": 0,
+  "flags": 6,
+  "max_input_mA": 200,
+  "i2c_kHz": 100,
+  "uart_baud": 9600,
+  "spi_default_Hz": 0,
+  "name": "PocketLab-GPS",
+  "serial": "",
+  "crc32": "ffc243ec"
+}

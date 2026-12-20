@@ -1,0 +1,34 @@
+﻿Connector,Pin,Function,Net,Notes
+J1,A1,A1,GND,C-C only; source must advertise 1.5A or3A at5V. No PD request or USB power-bank output.
+J1,A4,A4,VBUS,C-C only; source must advertise 1.5A or3A at5V. No PD request or USB power-bank output.
+J1,A5,A5,CC1,C-C only; source must advertise 1.5A or3A at5V. No PD request or USB power-bank output.
+J1,A6,A6,NC,C-C only; source must advertise 1.5A or3A at5V. No PD request or USB power-bank output.
+J1,A7,A7,NC,C-C only; source must advertise 1.5A or3A at5V. No PD request or USB power-bank output.
+J1,A8,A8,NC,C-C only; source must advertise 1.5A or3A at5V. No PD request or USB power-bank output.
+J1,A9,A9,VBUS,C-C only; source must advertise 1.5A or3A at5V. No PD request or USB power-bank output.
+J1,A12,A12,GND,C-C only; source must advertise 1.5A or3A at5V. No PD request or USB power-bank output.
+J1,B1,B1,GND,C-C only; source must advertise 1.5A or3A at5V. No PD request or USB power-bank output.
+J1,B4,B4,VBUS,C-C only; source must advertise 1.5A or3A at5V. No PD request or USB power-bank output.
+J1,B5,B5,CC2,C-C only; source must advertise 1.5A or3A at5V. No PD request or USB power-bank output.
+J1,B6,B6,NC,C-C only; source must advertise 1.5A or3A at5V. No PD request or USB power-bank output.
+J1,B7,B7,NC,C-C only; source must advertise 1.5A or3A at5V. No PD request or USB power-bank output.
+J1,B8,B8,NC,C-C only; source must advertise 1.5A or3A at5V. No PD request or USB power-bank output.
+J1,B9,B9,VBUS,C-C only; source must advertise 1.5A or3A at5V. No PD request or USB power-bank output.
+J1,B12,B12,GND,C-C only; source must advertise 1.5A or3A at5V. No PD request or USB power-bank output.
+J1,SH,SH,GND,C-C only; source must advertise 1.5A or3A at5V. No PD request or USB power-bank output.
+J2,1,NTC,NTC,Generic PH2.0 matching drawing permitted. Isolated 2-wire Semitec 103AT-2 bonded to both cells; no thermistor means no charge.
+J2,2,GND,GND,Generic PH2.0 matching drawing permitted. Isolated 2-wire Semitec 103AT-2 bonded to both cells; no thermistor means no charge.
+J3,1,5V,V5_OUT,Straight 1:1 keyed PH2.0 4P to MAIN J3; both V5 and both GND contacts populated.
+J3,2,GND,GND,Straight 1:1 keyed PH2.0 4P to MAIN J3; both V5 and both GND contacts populated.
+J3,3,5V,V5_OUT,Straight 1:1 keyed PH2.0 4P to MAIN J3; both V5 and both GND contacts populated.
+J3,4,GND,GND,Straight 1:1 keyed PH2.0 4P to MAIN J3; both V5 and both GND contacts populated.
+J4,1,3V3_IN,V3V3_HOST,Straight 1:1 to MAIN J4. 3V3 is FROM mainboard. No module-side I2C pullups.
+J4,2,SCL,SCL,Straight 1:1 to MAIN J4. 3V3 is FROM mainboard. No module-side I2C pullups.
+J4,3,SDA,SDA,Straight 1:1 to MAIN J4. 3V3 is FROM mainboard. No module-side I2C pullups.
+J4,4,STAT_N,PWR_STAT_N,Straight 1:1 to MAIN J4. 3V3 is FROM mainboard. No module-side I2C pullups.
+J4,5,HOLD,PWR_HOLD,Straight 1:1 to MAIN J4. 3V3 is FROM mainboard. No module-side I2C pullups.
+J4,6,GND,GND,Straight 1:1 to MAIN J4. 3V3 is FROM mainboard. No module-side I2C pullups.
+J5,1,CELL+,CELL_P,"Keyed VH3.96; qualified compatible generic >=6A, AWG20; fixed matched 4.2V 1S2P pack ONLY. Not 2S. Not polarity reversal tolerant."
+J5,2,CELL-,CELL_N,"Keyed VH3.96; qualified compatible generic >=6A, AWG20; fixed matched 4.2V 1S2P pack ONLY. Not 2S. Not polarity reversal tolerant."
+J6,1,PB,PB_N,"Optional normally-open case pushbutton, parallel with SW1"
+J6,2,GND,GND,"Optional normally-open case pushbutton, parallel with SW1"

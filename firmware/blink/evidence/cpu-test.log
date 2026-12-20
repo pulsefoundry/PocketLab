@@ -1,0 +1,2 @@
+PASS: UART ready = True 10 PA09 toggles, 12000000 ticks apart, including timer rollover.
+PASS: UART ready = False 10 PA09 toggles, 12000000 ticks apart, including timer rollover.

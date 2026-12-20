@@ -1,0 +1,63 @@
+* GPS UART/PPS lumped interconnect screening; 120R series + assumed 5R driver.
+V0 a0 0 PULSE(0 3.3 5n 2n 2n 10u 20u)
+R0 a0 b0 125
+L0 b0 c0 100n
+C0 c0 0 40p
+V1 a1 0 PULSE(0 3.3 5n 2n 2n 10u 20u)
+R1 a1 b1 125
+L1 b1 c1 100n
+C1 c1 0 80p
+V2 a2 0 PULSE(0 3.3 5n 2n 2n 10u 20u)
+R2 a2 b2 125
+L2 b2 c2 100n
+C2 c2 0 120p
+V3 a3 0 PULSE(0 3.3 5n 2n 2n 10u 20u)
+R3 a3 b3 125
+L3 b3 c3 200n
+C3 c3 0 40p
+V4 a4 0 PULSE(0 3.3 5n 2n 2n 10u 20u)
+R4 a4 b4 125
+L4 b4 c4 200n
+C4 c4 0 80p
+V5 a5 0 PULSE(0 3.3 5n 2n 2n 10u 20u)
+R5 a5 b5 125
+L5 b5 c5 200n
+C5 c5 0 120p
+V6 a6 0 PULSE(0 3.3 5n 2n 2n 10u 20u)
+R6 a6 b6 125
+L6 b6 c6 300n
+C6 c6 0 40p
+V7 a7 0 PULSE(0 3.3 5n 2n 2n 10u 20u)
+R7 a7 b7 125
+L7 b7 c7 300n
+C7 c7 0 80p
+V8 a8 0 PULSE(0 3.3 5n 2n 2n 10u 20u)
+R8 a8 b8 125
+L8 b8 c8 300n
+C8 c8 0 120p
+.control
+set wr_singlescale
+set wr_vecnames
+tran 0.1n 200n
+meas tran peak_0 MAX v(c0)
+meas tran rise_0 TRIG v(c0) VAL=0.33 RISE=1 TARG v(c0) VAL=2.97 RISE=1
+meas tran peak_1 MAX v(c1)
+meas tran rise_1 TRIG v(c1) VAL=0.33 RISE=1 TARG v(c1) VAL=2.97 RISE=1
+meas tran peak_2 MAX v(c2)
+meas tran rise_2 TRIG v(c2) VAL=0.33 RISE=1 TARG v(c2) VAL=2.97 RISE=1
+meas tran peak_3 MAX v(c3)
+meas tran rise_3 TRIG v(c3) VAL=0.33 RISE=1 TARG v(c3) VAL=2.97 RISE=1
+meas tran peak_4 MAX v(c4)
+meas tran rise_4 TRIG v(c4) VAL=0.33 RISE=1 TARG v(c4) VAL=2.97 RISE=1
+meas tran peak_5 MAX v(c5)
+meas tran rise_5 TRIG v(c5) VAL=0.33 RISE=1 TARG v(c5) VAL=2.97 RISE=1
+meas tran peak_6 MAX v(c6)
+meas tran rise_6 TRIG v(c6) VAL=0.33 RISE=1 TARG v(c6) VAL=2.97 RISE=1
+meas tran peak_7 MAX v(c7)
+meas tran rise_7 TRIG v(c7) VAL=0.33 RISE=1 TARG v(c7) VAL=2.97 RISE=1
+meas tran peak_8 MAX v(c8)
+meas tran rise_8 TRIG v(c8) VAL=0.33 RISE=1 TARG v(c8) VAL=2.97 RISE=1
+wrdata uart.dat v(c0) v(c6) v(c8)
+quit
+.endc
+.end

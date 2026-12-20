@@ -1,0 +1,41 @@
+﻿Host_connector,Pin,Host_function,Host_net,Module_net,Logic_or_power
+J1,1,5V,A_5V,V5,5V power/detect
+J1,2,GND,GND,GND,GND
+J1,3,5V,A_5V,V5,5V power/detect
+J1,4,GND,GND,GND,GND
+J1,5,SCK,A_SCK,SCK_HOST,3.3V logic/reference (USB D+/D- are PHY)
+J1,6,GND,GND,GND,GND
+J1,7,MOSI,A_MOSI,MOSI_HOST,3.3V logic/reference (USB D+/D- are PHY)
+J1,8,MISO,A_MISO,MISO_HOST,3.3V logic/reference (USB D+/D- are PHY)
+J1,9,CS_N,A_CS_N,CS_HOST,3.3V logic/reference (USB D+/D- are PHY)
+J1,10,GND,GND,GND,GND
+J1,11,SCL,A_SCL,SCL,3.3V logic/reference (USB D+/D- are PHY)
+J1,12,SDA,A_SDA,SDA,3.3V logic/reference (USB D+/D- are PHY)
+J1,13,TX,A_TX,unconnected-(J1-HOST_TX-Pad13),3.3V logic/reference (USB D+/D- are PHY)
+J1,14,RX,A_RX,unconnected-(J1-HOST_RX-Pad14),3.3V logic/reference (USB D+/D- are PHY)
+J1,15,IRQ_N,A_IRQ_N,SD_CD_N,3.3V logic/reference (USB D+/D- are PHY)
+J1,16,RESET_N,A_RESET_N,unconnected-(J1-RESET_N-Pad16),3.3V logic/reference (USB D+/D- are PHY)
+J1,17,DET_N,A_DET_N,GND,3.3V logic/reference (USB D+/D- are PHY)
+J1,18,AUX,A_AUX,unconnected-(J1-AUX-Pad18),3.3V logic/reference (USB D+/D- are PHY)
+J1,19,GND,GND,GND,GND
+J1,20,GND,GND,GND,GND
+J2,1,5V,B_5V,V5,5V power/detect
+J2,2,GND,GND,GND,GND
+J2,3,5V,B_5V,V5,5V power/detect
+J2,4,GND,GND,GND,GND
+J2,5,SCK,B_SCK,SCK_HOST,3.3V logic/reference (USB D+/D- are PHY)
+J2,6,GND,GND,GND,GND
+J2,7,MOSI,B_MOSI,MOSI_HOST,3.3V logic/reference (USB D+/D- are PHY)
+J2,8,MISO,B_MISO,MISO_HOST,3.3V logic/reference (USB D+/D- are PHY)
+J2,9,CS_N,B_CS_N,CS_HOST,3.3V logic/reference (USB D+/D- are PHY)
+J2,10,GND,GND,GND,GND
+J2,11,SCL,B_SCL,SCL,3.3V logic/reference (USB D+/D- are PHY)
+J2,12,SDA,B_SDA,SDA,3.3V logic/reference (USB D+/D- are PHY)
+J2,13,TX,B_TX,unconnected-(J1-HOST_TX-Pad13),3.3V logic/reference (USB D+/D- are PHY)
+J2,14,RX,B_RX,unconnected-(J1-HOST_RX-Pad14),3.3V logic/reference (USB D+/D- are PHY)
+J2,15,IRQ_N,B_IRQ_N,SD_CD_N,3.3V logic/reference (USB D+/D- are PHY)
+J2,16,RESET_N,B_RESET_N,unconnected-(J1-RESET_N-Pad16),3.3V logic/reference (USB D+/D- are PHY)
+J2,17,DET_N,B_DET_N,GND,3.3V logic/reference (USB D+/D- are PHY)
+J2,18,AUX,B_AUX,unconnected-(J1-AUX-Pad18),3.3V logic/reference (USB D+/D- are PHY)
+J2,19,GND,GND,GND,GND
+J2,20,GND,GND,GND,GND

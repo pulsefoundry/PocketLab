@@ -1,0 +1,1561 @@
+{
+  "tool": "gerbonara independent readback",
+  "total": 386,
+  "passed": 386,
+  "drills": {
+    "PTH": 363,
+    "NPTH": 6,
+    "PTH_slots": 4
+  },
+  "board_size_mm": [
+    80,
+    100
+  ],
+  "checks": [
+    {
+      "check": "Drill object count",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 1",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 2",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 3",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 4",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 5",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 6",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 7",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 8",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 9",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 10",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 11",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 12",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 13",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 14",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 15",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 16",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 17",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 18",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 19",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 20",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 21",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 22",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 23",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 24",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 25",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 26",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 27",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 28",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 29",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 30",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 31",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 32",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 33",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 34",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 35",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 36",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 37",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 38",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 39",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 40",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 41",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 42",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 43",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 44",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 45",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 46",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 47",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 48",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 49",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 50",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 51",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 52",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 53",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 54",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 55",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 56",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 57",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 58",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 59",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 60",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 61",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 62",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 63",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 64",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 65",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 66",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 67",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 68",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 69",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 70",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 71",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 72",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 73",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 74",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 75",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 76",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 77",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 78",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 79",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 80",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 81",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 82",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 83",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 84",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 85",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 86",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 87",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 88",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 89",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 90",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 91",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 92",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 93",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 94",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 95",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 96",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 97",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 98",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 99",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 100",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 101",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 102",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 103",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 104",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 105",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 106",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 107",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 108",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 109",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 110",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 111",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 112",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 113",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 114",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 115",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 116",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 117",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 118",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 119",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 120",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 121",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 122",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 123",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 124",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 125",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 126",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 127",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 128",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 129",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 130",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 131",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 132",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 133",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 134",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 135",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 136",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 137",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 138",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 139",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 140",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 141",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 142",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 143",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 144",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 145",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 146",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 147",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 148",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 149",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 150",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 151",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 152",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 153",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 154",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 155",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 156",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 157",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 158",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 159",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 160",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 161",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 162",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 163",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 164",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 165",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 166",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 167",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 168",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 169",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 170",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 171",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 172",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 173",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 174",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 175",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 176",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 177",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 178",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 179",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 180",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 181",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 182",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 183",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 184",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 185",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 186",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 187",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 188",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 189",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 190",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 191",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 192",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 193",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 194",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 195",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 196",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 197",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 198",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 199",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 200",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 201",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 202",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 203",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 204",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 205",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 206",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 207",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 208",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 209",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 210",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 211",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 212",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 213",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 214",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 215",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 216",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 217",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 218",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 219",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 220",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 221",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 222",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 223",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 224",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 225",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 226",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 227",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 228",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 229",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 230",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 231",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 232",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 233",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 234",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 235",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 236",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 237",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 238",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 239",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 240",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 241",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 242",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 243",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 244",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 245",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 246",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 247",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 248",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 249",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 250",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 251",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 252",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 253",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 254",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 255",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 256",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 257",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 258",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 259",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 260",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 261",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 262",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 263",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 264",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 265",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 266",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 267",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 268",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 269",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 270",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 271",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 272",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 273",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 274",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 275",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 276",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 277",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 278",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 279",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 280",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 281",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 282",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 283",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 284",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 285",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 286",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 287",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 288",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 289",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 290",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 291",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 292",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 293",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 294",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 295",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 296",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 297",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 298",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 299",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 300",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 301",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 302",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 303",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 304",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 305",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 306",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 307",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 308",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 309",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 310",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 311",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 312",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 313",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 314",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 315",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 316",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 317",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 318",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 319",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 320",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 321",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 322",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 323",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 324",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 325",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 326",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 327",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 328",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 329",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 330",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 331",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 332",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 333",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 334",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 335",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 336",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 337",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 338",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 339",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 340",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 341",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 342",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 343",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 344",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 345",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 346",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 347",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 348",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 349",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 350",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 351",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 352",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 353",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 354",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 355",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 356",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 357",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 358",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 359",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 360",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 361",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 362",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 363",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 364",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 365",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 366",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 367",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 368",
+      "pass_": true
+    },
+    {
+      "check": "PCB/excellon hole 369",
+      "pass_": true
+    },
+    {
+      "check": "No extra drill hits",
+      "pass_": true
+    },
+    {
+      "check": "11 Gerber layers",
+      "pass_": true
+    },
+    {
+      "check": "Closed 80x100 mm outline at fabrication origin",
+      "pass_": true
+    },
+    {
+      "check": "Nine EP stencil windows",
+      "pass_": true
+    },
+    {
+      "check": "EP stencil area 20.25 mm2",
+      "pass_": true
+    },
+    {
+      "check": "EP stencil avoids thermal hole",
+      "pass_": true
+    },
+    {
+      "check": "EP stencil avoids thermal hole",
+      "pass_": true
+    },
+    {
+      "check": "EP stencil avoids thermal hole",
+      "pass_": true
+    },
+    {
+      "check": "EP stencil avoids thermal hole",
+      "pass_": true
+    },
+    {
+      "check": "EP stencil avoids thermal hole",
+      "pass_": true
+    },
+    {
+      "check": "EP stencil avoids thermal hole",
+      "pass_": true
+    },
+    {
+      "check": "EP stencil avoids thermal hole",
+      "pass_": true
+    },
+    {
+      "check": "EP stencil avoids thermal hole",
+      "pass_": true
+    },
+    {
+      "check": "EP stencil avoids thermal hole",
+      "pass_": true
+    },
+    {
+      "check": "101 numbered MCU pads in actual copper Gerber",
+      "pass_": true
+    },
+    {
+      "check": "B.Paste is intentionally empty",
+      "pass_": true
+    }
+  ],
+  "parser_note": "KiCad Excellon places G90 after M95; gerbonara emits a header-placement warning. All coordinates, diameters and slot lengths were independently matched to the PCB."
+}

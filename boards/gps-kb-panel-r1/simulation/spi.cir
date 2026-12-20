@@ -1,0 +1,171 @@
+* PocketLab modules: lumped SPI interconnect sweep; NOT a vendor/IBIS model.
+V0 a0 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R0 a0 b0 38
+L0 b0 c0 50n
+C0 c0 0 20p
+V1 a1 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R1 a1 b1 38
+L1 b1 c1 50n
+C1 c1 0 35p
+V2 a2 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R2 a2 b2 38
+L2 b2 c2 50n
+C2 c2 0 60p
+V3 a3 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R3 a3 b3 38
+L3 b3 c3 100n
+C3 c3 0 20p
+V4 a4 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R4 a4 b4 38
+L4 b4 c4 100n
+C4 c4 0 35p
+V5 a5 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R5 a5 b5 38
+L5 b5 c5 100n
+C5 c5 0 60p
+V6 a6 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R6 a6 b6 38
+L6 b6 c6 150n
+C6 c6 0 20p
+V7 a7 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R7 a7 b7 38
+L7 b7 c7 150n
+C7 c7 0 35p
+V8 a8 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R8 a8 b8 38
+L8 b8 c8 150n
+C8 c8 0 60p
+V9 a9 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R9 a9 b9 120
+L9 b9 c9 50n
+C9 c9 0 20p
+V10 a10 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R10 a10 b10 120
+L10 b10 c10 50n
+C10 c10 0 35p
+V11 a11 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R11 a11 b11 120
+L11 b11 c11 50n
+C11 c11 0 60p
+V12 a12 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R12 a12 b12 120
+L12 b12 c12 100n
+C12 c12 0 20p
+V13 a13 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R13 a13 b13 120
+L13 b13 c13 100n
+C13 c13 0 35p
+V14 a14 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R14 a14 b14 120
+L14 b14 c14 100n
+C14 c14 0 60p
+V15 a15 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R15 a15 b15 120
+L15 b15 c15 150n
+C15 c15 0 20p
+V16 a16 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R16 a16 b16 120
+L16 b16 c16 150n
+C16 c16 0 35p
+V17 a17 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R17 a17 b17 120
+L17 b17 c17 150n
+C17 c17 0 60p
+V18 a18 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R18 a18 b18 125
+L18 b18 c18 50n
+C18 c18 0 20p
+V19 a19 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R19 a19 b19 125
+L19 b19 c19 50n
+C19 c19 0 35p
+V20 a20 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R20 a20 b20 125
+L20 b20 c20 50n
+C20 c20 0 60p
+V21 a21 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R21 a21 b21 125
+L21 b21 c21 100n
+C21 c21 0 20p
+V22 a22 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R22 a22 b22 125
+L22 b22 c22 100n
+C22 c22 0 35p
+V23 a23 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R23 a23 b23 125
+L23 b23 c23 100n
+C23 c23 0 60p
+V24 a24 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R24 a24 b24 125
+L24 b24 c24 150n
+C24 c24 0 20p
+V25 a25 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R25 a25 b25 125
+L25 b25 c25 150n
+C25 c25 0 35p
+V26 a26 0 PULSE(0 3.3 5n 2n 2n 200n 400n)
+R26 a26 b26 125
+L26 b26 c26 150n
+C26 c26 0 60p
+.control
+set wr_singlescale
+set wr_vecnames
+tran 0.05n 120n
+meas tran peak_0 MAX v(c0)
+meas tran rise_0 TRIG v(c0) VAL=0.33 RISE=1 TARG v(c0) VAL=2.97 RISE=1
+meas tran peak_1 MAX v(c1)
+meas tran rise_1 TRIG v(c1) VAL=0.33 RISE=1 TARG v(c1) VAL=2.97 RISE=1
+meas tran peak_2 MAX v(c2)
+meas tran rise_2 TRIG v(c2) VAL=0.33 RISE=1 TARG v(c2) VAL=2.97 RISE=1
+meas tran peak_3 MAX v(c3)
+meas tran rise_3 TRIG v(c3) VAL=0.33 RISE=1 TARG v(c3) VAL=2.97 RISE=1
+meas tran peak_4 MAX v(c4)
+meas tran rise_4 TRIG v(c4) VAL=0.33 RISE=1 TARG v(c4) VAL=2.97 RISE=1
+meas tran peak_5 MAX v(c5)
+meas tran rise_5 TRIG v(c5) VAL=0.33 RISE=1 TARG v(c5) VAL=2.97 RISE=1
+meas tran peak_6 MAX v(c6)
+meas tran rise_6 TRIG v(c6) VAL=0.33 RISE=1 TARG v(c6) VAL=2.97 RISE=1
+meas tran peak_7 MAX v(c7)
+meas tran rise_7 TRIG v(c7) VAL=0.33 RISE=1 TARG v(c7) VAL=2.97 RISE=1
+meas tran peak_8 MAX v(c8)
+meas tran rise_8 TRIG v(c8) VAL=0.33 RISE=1 TARG v(c8) VAL=2.97 RISE=1
+meas tran peak_9 MAX v(c9)
+meas tran rise_9 TRIG v(c9) VAL=0.33 RISE=1 TARG v(c9) VAL=2.97 RISE=1
+meas tran peak_10 MAX v(c10)
+meas tran rise_10 TRIG v(c10) VAL=0.33 RISE=1 TARG v(c10) VAL=2.97 RISE=1
+meas tran peak_11 MAX v(c11)
+meas tran rise_11 TRIG v(c11) VAL=0.33 RISE=1 TARG v(c11) VAL=2.97 RISE=1
+meas tran peak_12 MAX v(c12)
+meas tran rise_12 TRIG v(c12) VAL=0.33 RISE=1 TARG v(c12) VAL=2.97 RISE=1
+meas tran peak_13 MAX v(c13)
+meas tran rise_13 TRIG v(c13) VAL=0.33 RISE=1 TARG v(c13) VAL=2.97 RISE=1
+meas tran peak_14 MAX v(c14)
+meas tran rise_14 TRIG v(c14) VAL=0.33 RISE=1 TARG v(c14) VAL=2.97 RISE=1
+meas tran peak_15 MAX v(c15)
+meas tran rise_15 TRIG v(c15) VAL=0.33 RISE=1 TARG v(c15) VAL=2.97 RISE=1
+meas tran peak_16 MAX v(c16)
+meas tran rise_16 TRIG v(c16) VAL=0.33 RISE=1 TARG v(c16) VAL=2.97 RISE=1
+meas tran peak_17 MAX v(c17)
+meas tran rise_17 TRIG v(c17) VAL=0.33 RISE=1 TARG v(c17) VAL=2.97 RISE=1
+meas tran peak_18 MAX v(c18)
+meas tran rise_18 TRIG v(c18) VAL=0.33 RISE=1 TARG v(c18) VAL=2.97 RISE=1
+meas tran peak_19 MAX v(c19)
+meas tran rise_19 TRIG v(c19) VAL=0.33 RISE=1 TARG v(c19) VAL=2.97 RISE=1
+meas tran peak_20 MAX v(c20)
+meas tran rise_20 TRIG v(c20) VAL=0.33 RISE=1 TARG v(c20) VAL=2.97 RISE=1
+meas tran peak_21 MAX v(c21)
+meas tran rise_21 TRIG v(c21) VAL=0.33 RISE=1 TARG v(c21) VAL=2.97 RISE=1
+meas tran peak_22 MAX v(c22)
+meas tran rise_22 TRIG v(c22) VAL=0.33 RISE=1 TARG v(c22) VAL=2.97 RISE=1
+meas tran peak_23 MAX v(c23)
+meas tran rise_23 TRIG v(c23) VAL=0.33 RISE=1 TARG v(c23) VAL=2.97 RISE=1
+meas tran peak_24 MAX v(c24)
+meas tran rise_24 TRIG v(c24) VAL=0.33 RISE=1 TARG v(c24) VAL=2.97 RISE=1
+meas tran peak_25 MAX v(c25)
+meas tran rise_25 TRIG v(c25) VAL=0.33 RISE=1 TARG v(c25) VAL=2.97 RISE=1
+meas tran peak_26 MAX v(c26)
+meas tran rise_26 TRIG v(c26) VAL=0.33 RISE=1 TARG v(c26) VAL=2.97 RISE=1
+wrdata spi.dat v(c0) v(c8) v(c9) v(c17) v(c18) v(c26)
+quit
+.endc
+.end

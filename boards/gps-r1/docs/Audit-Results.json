@@ -1,0 +1,2175 @@
+{
+  "date": "2026-12-09",
+  "checks": [
+    {
+      "check": "DRC empty violations",
+      "pass": true
+    },
+    {
+      "check": "DRC empty unconnected_items",
+      "pass": true
+    },
+    {
+      "check": "DRC empty schematic_parity",
+      "pass": true
+    },
+    {
+      "check": "ERC no violations",
+      "pass": true
+    },
+    {
+      "check": "independent pin U1.1 -> V3V3",
+      "pass": true
+    },
+    {
+      "check": "independent pin U1.2 -> NC",
+      "pass": true
+    },
+    {
+      "check": "independent pin U1.3 -> NC",
+      "pass": true
+    },
+    {
+      "check": "independent pin U1.4 -> NC",
+      "pass": true
+    },
+    {
+      "check": "independent pin U1.5 -> V5",
+      "pass": true
+    },
+    {
+      "check": "independent pin U1.6 -> GND",
+      "pass": true
+    },
+    {
+      "check": "independent pin U1.7 -> GND",
+      "pass": true
+    },
+    {
+      "check": "independent pin U1.8 -> V5",
+      "pass": true
+    },
+    {
+      "check": "independent pin U2.1 -> GND",
+      "pass": true
+    },
+    {
+      "check": "independent pin U2.2 -> GND",
+      "pass": true
+    },
+    {
+      "check": "independent pin U2.3 -> GND",
+      "pass": true
+    },
+    {
+      "check": "independent pin U2.4 -> GND",
+      "pass": true
+    },
+    {
+      "check": "independent pin U2.5 -> SDA",
+      "pass": true
+    },
+    {
+      "check": "independent pin U2.6 -> SCL",
+      "pass": true
+    },
+    {
+      "check": "independent pin U2.7 -> ID_WP",
+      "pass": true
+    },
+    {
+      "check": "independent pin U2.8 -> V3V3",
+      "pass": true
+    },
+    {
+      "check": "independent pin J2.1 -> V5",
+      "pass": true
+    },
+    {
+      "check": "independent pin J2.2 -> GND",
+      "pass": true
+    },
+    {
+      "check": "independent pin J2.3 -> GPS_TX",
+      "pass": true
+    },
+    {
+      "check": "independent pin J2.4 -> GPS_RX",
+      "pass": true
+    },
+    {
+      "check": "independent pin J2.5 -> GPS_PPS",
+      "pass": true
+    },
+    {
+      "check": "independent pin R2.1 -> GPS_TX",
+      "pass": true
+    },
+    {
+      "check": "independent pin R2.2 -> HOST_RX",
+      "pass": true
+    },
+    {
+      "check": "independent pin R3.1 -> HOST_TX",
+      "pass": true
+    },
+    {
+      "check": "independent pin R3.2 -> GPS_RX",
+      "pass": true
+    },
+    {
+      "check": "independent pin R4.1 -> GPS_PPS",
+      "pass": true
+    },
+    {
+      "check": "independent pin R4.2 -> PPS_IN",
+      "pass": true
+    },
+    {
+      "check": "independent pin JP2.1 -> PPS_IN",
+      "pass": true
+    },
+    {
+      "check": "independent pin JP2.2 -> AUX_PPS",
+      "pass": true
+    },
+    {
+      "check": "host J1.1 5V",
+      "pass": true
+    },
+    {
+      "check": "host J1.2 GND",
+      "pass": true
+    },
+    {
+      "check": "host J1.3 5V",
+      "pass": true
+    },
+    {
+      "check": "host J1.4 GND",
+      "pass": true
+    },
+    {
+      "check": "host J1.5 SCK",
+      "pass": true
+    },
+    {
+      "check": "host J1.6 GND",
+      "pass": true
+    },
+    {
+      "check": "host J1.7 MOSI",
+      "pass": true
+    },
+    {
+      "check": "host J1.8 MISO",
+      "pass": true
+    },
+    {
+      "check": "host J1.9 CS_N",
+      "pass": true
+    },
+    {
+      "check": "host J1.10 GND",
+      "pass": true
+    },
+    {
+      "check": "host J1.11 SCL",
+      "pass": true
+    },
+    {
+      "check": "host J1.12 SDA",
+      "pass": true
+    },
+    {
+      "check": "host J1.13 TX",
+      "pass": true
+    },
+    {
+      "check": "host J1.14 RX",
+      "pass": true
+    },
+    {
+      "check": "host J1.15 IRQ_N",
+      "pass": true
+    },
+    {
+      "check": "host J1.16 RESET_N",
+      "pass": true
+    },
+    {
+      "check": "host J1.17 DET_N",
+      "pass": true
+    },
+    {
+      "check": "host J1.18 AUX",
+      "pass": true
+    },
+    {
+      "check": "host J1.19 GND",
+      "pass": true
+    },
+    {
+      "check": "host J1.20 GND",
+      "pass": true
+    },
+    {
+      "check": "host J2.1 5V",
+      "pass": true
+    },
+    {
+      "check": "host J2.2 GND",
+      "pass": true
+    },
+    {
+      "check": "host J2.3 5V",
+      "pass": true
+    },
+    {
+      "check": "host J2.4 GND",
+      "pass": true
+    },
+    {
+      "check": "host J2.5 SCK",
+      "pass": true
+    },
+    {
+      "check": "host J2.6 GND",
+      "pass": true
+    },
+    {
+      "check": "host J2.7 MOSI",
+      "pass": true
+    },
+    {
+      "check": "host J2.8 MISO",
+      "pass": true
+    },
+    {
+      "check": "host J2.9 CS_N",
+      "pass": true
+    },
+    {
+      "check": "host J2.10 GND",
+      "pass": true
+    },
+    {
+      "check": "host J2.11 SCL",
+      "pass": true
+    },
+    {
+      "check": "host J2.12 SDA",
+      "pass": true
+    },
+    {
+      "check": "host J2.13 TX",
+      "pass": true
+    },
+    {
+      "check": "host J2.14 RX",
+      "pass": true
+    },
+    {
+      "check": "host J2.15 IRQ_N",
+      "pass": true
+    },
+    {
+      "check": "host J2.16 RESET_N",
+      "pass": true
+    },
+    {
+      "check": "host J2.17 DET_N",
+      "pass": true
+    },
+    {
+      "check": "host J2.18 AUX",
+      "pass": true
+    },
+    {
+      "check": "host J2.19 GND",
+      "pass": true
+    },
+    {
+      "check": "host J2.20 GND",
+      "pass": true
+    },
+    {
+      "check": "IDC physical corner 1",
+      "pass": true
+    },
+    {
+      "check": "IDC physical corner 2",
+      "pass": true
+    },
+    {
+      "check": "IDC physical corner 19",
+      "pass": true
+    },
+    {
+      "check": "IDC physical corner 20",
+      "pass": true
+    },
+    {
+      "check": "U1 rotation matches pin-one assembly drawing",
+      "pass": true
+    },
+    {
+      "check": "U1 pin1 and pin8 face opposite sides",
+      "pass": true
+    },
+    {
+      "check": "U2 rotation matches pin-one assembly drawing",
+      "pass": true
+    },
+    {
+      "check": "U2 pin1 and pin8 face opposite sides",
+      "pass": true
+    },
+    {
+      "check": "GNSS connector pin 1",
+      "pass": true
+    },
+    {
+      "check": "GNSS connector pin 2",
+      "pass": true
+    },
+    {
+      "check": "GNSS connector pin 3",
+      "pass": true
+    },
+    {
+      "check": "GNSS connector pin 4",
+      "pass": true
+    },
+    {
+      "check": "GNSS connector pin 5",
+      "pass": true
+    },
+    {
+      "check": "Exactly two copper layers",
+      "pass": true
+    },
+    {
+      "check": "Board thickness 1.6mm",
+      "pass": true
+    },
+    {
+      "check": "JP1.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "JP1.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "JP1.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "JP1.2 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "JP1.2 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "JP1.2 copper within board",
+      "pass": true
+    },
+    {
+      "check": "R4.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "R4.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "R4.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "R4.2 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "R4.2 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "R4.2 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.1 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.2 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.2 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.2 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.2 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.3 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.3 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.3 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.3 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.4 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.4 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.4 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.4 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.5 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.5 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.5 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.5 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.6 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.6 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.6 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.6 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.7 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.7 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.7 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.7 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.8 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.8 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.8 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.8 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.9 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.9 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.9 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.9 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.10 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.10 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.10 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.10 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.11 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.11 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.11 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.11 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.12 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.12 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.12 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.12 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.13 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.13 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.13 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.13 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.14 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.14 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.14 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.14 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.15 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.15 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.15 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.15 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.16 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.16 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.16 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.16 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.17 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.17 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.17 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.17 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.18 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.18 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.18 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.18 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.19 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.19 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.19 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.19 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J1.20 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.20 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J1.20 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J1.20 copper within board",
+      "pass": true
+    },
+    {
+      "check": "C5.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "C5.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "C5.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "C5.2 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "C5.2 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "C5.2 copper within board",
+      "pass": true
+    },
+    {
+      "check": "R2.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "R2.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "R2.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "R2.2 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "R2.2 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "R2.2 copper within board",
+      "pass": true
+    },
+    {
+      "check": "C3.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "C3.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "C3.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "C3.2 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "C3.2 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "C3.2 copper within board",
+      "pass": true
+    },
+    {
+      "check": "C2.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "C2.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "C2.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "C2.2 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "C2.2 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "C2.2 copper within board",
+      "pass": true
+    },
+    {
+      "check": "TP6.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "TP6.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "TP6.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "TP1.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "TP1.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "TP1.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "TP5.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "TP5.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "TP5.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "C6.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "C6.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "C6.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "C6.2 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "C6.2 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "C6.2 copper within board",
+      "pass": true
+    },
+    {
+      "check": "U1.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "U1.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "U1.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "U1.2 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "U1.2 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "U1.2 copper within board",
+      "pass": true
+    },
+    {
+      "check": "U1.3 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "U1.3 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "U1.3 copper within board",
+      "pass": true
+    },
+    {
+      "check": "U1.4 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "U1.4 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "U1.4 copper within board",
+      "pass": true
+    },
+    {
+      "check": "U1.5 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "U1.5 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "U1.5 copper within board",
+      "pass": true
+    },
+    {
+      "check": "U1.6 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "U1.6 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "U1.6 copper within board",
+      "pass": true
+    },
+    {
+      "check": "U1.7 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "U1.7 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "U1.7 copper within board",
+      "pass": true
+    },
+    {
+      "check": "U1.8 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "U1.8 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "U1.8 copper within board",
+      "pass": true
+    },
+    {
+      "check": "TP4.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "TP4.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "TP4.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "C1.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "C1.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "C1.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "C1.2 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "C1.2 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "C1.2 copper within board",
+      "pass": true
+    },
+    {
+      "check": "C4.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "C4.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "C4.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "C4.2 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "C4.2 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "C4.2 copper within board",
+      "pass": true
+    },
+    {
+      "check": "R1.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "R1.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "R1.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "R1.2 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "R1.2 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "R1.2 copper within board",
+      "pass": true
+    },
+    {
+      "check": "JP2.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "JP2.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "JP2.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "JP2.2 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "JP2.2 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "JP2.2 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J2.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J2.1 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J2.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J2.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J2.2 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J2.2 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J2.2 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J2.2 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J2.3 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J2.3 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J2.3 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J2.3 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J2.4 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J2.4 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J2.4 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J2.4 copper within board",
+      "pass": true
+    },
+    {
+      "check": "J2.5 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J2.5 bottom solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "J2.5 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "J2.5 copper within board",
+      "pass": true
+    },
+    {
+      "check": "R3.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "R3.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "R3.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "R3.2 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "R3.2 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "R3.2 copper within board",
+      "pass": true
+    },
+    {
+      "check": "TP3.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "TP3.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "TP3.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "TP2.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "TP2.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "TP2.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "U2.1 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "U2.1 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "U2.1 copper within board",
+      "pass": true
+    },
+    {
+      "check": "U2.2 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "U2.2 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "U2.2 copper within board",
+      "pass": true
+    },
+    {
+      "check": "U2.3 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "U2.3 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "U2.3 copper within board",
+      "pass": true
+    },
+    {
+      "check": "U2.4 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "U2.4 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "U2.4 copper within board",
+      "pass": true
+    },
+    {
+      "check": "U2.5 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "U2.5 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "U2.5 copper within board",
+      "pass": true
+    },
+    {
+      "check": "U2.6 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "U2.6 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "U2.6 copper within board",
+      "pass": true
+    },
+    {
+      "check": "U2.7 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "U2.7 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "U2.7 copper within board",
+      "pass": true
+    },
+    {
+      "check": "U2.8 top solder mask opening in PCB",
+      "pass": true
+    },
+    {
+      "check": "U2.8 PCB versus exported netlist",
+      "pass": true
+    },
+    {
+      "check": "U2.8 copper within board",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash JP1.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash JP1.2 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash R4.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash R4.2 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.2 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.3 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.4 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.5 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.6 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.7 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.8 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.9 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.10 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.11 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.12 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.13 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.14 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.15 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.16 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.17 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.18 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.19 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J1.20 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash C5.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash C5.2 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash R2.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash R2.2 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash C3.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash C3.2 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash C2.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash C2.2 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash TP6.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash TP1.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash TP5.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash C6.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash C6.2 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash U1.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash U1.2 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash U1.3 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash U1.4 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash U1.5 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash U1.6 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash U1.7 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash U1.8 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash TP4.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash C1.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash C1.2 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash C4.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash C4.2 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash R1.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash R1.2 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash JP2.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash JP2.2 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J2.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J2.2 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J2.3 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J2.4 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash J2.5 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash R3.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash R3.2 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash TP3.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash TP2.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash U2.1 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash U2.2 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash U2.3 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash U2.4 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash U2.5 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash U2.6 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash U2.7 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber flash U2.8 net and position",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening JP1.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening JP1.2",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening R4.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening R4.2",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.2",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.3",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.4",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.5",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.6",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.7",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.8",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.9",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.10",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.11",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.12",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.13",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.14",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.15",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.16",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.17",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.18",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.19",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J1.20",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening C5.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening C5.2",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening R2.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening R2.2",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening C3.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening C3.2",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening C2.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening C2.2",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening TP6.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening TP1.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening TP5.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening C6.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening C6.2",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening U1.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening U1.2",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening U1.3",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening U1.4",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening U1.5",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening U1.6",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening U1.7",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening U1.8",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening TP4.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening C1.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening C1.2",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening C4.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening C4.2",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening R1.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening R1.2",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening JP2.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening JP2.2",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J2.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J2.2",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J2.3",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J2.4",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening J2.5",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening R3.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening R3.2",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening TP3.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening TP2.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening U2.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening U2.2",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening U2.3",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening U2.4",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening U2.5",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening U2.6",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening U2.7",
+      "pass": true
+    },
+    {
+      "check": "Gerber front solder mask opening U2.8",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.2",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.3",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.4",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.5",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.6",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.7",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.8",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.9",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.10",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.11",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.12",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.13",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.14",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.15",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.16",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.17",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.18",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.19",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J1.20",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J2.1",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J2.2",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J2.3",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J2.4",
+      "pass": true
+    },
+    {
+      "check": "Gerber back solder mask opening J2.5",
+      "pass": true
+    },
+    {
+      "check": "Drill at 6.570,36.230 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 6.570,38.770 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 9.110,36.230 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 9.110,38.770 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 11.650,36.230 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 11.650,38.770 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 14.190,36.230 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 14.190,38.770 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 16.730,36.230 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 16.730,38.770 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 19.270,36.230 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 19.270,38.770 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 21.810,36.230 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 21.810,38.770 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 24.350,36.230 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 24.350,38.770 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 26.890,36.230 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 26.890,38.770 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 29.430,36.230 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 29.430,38.770 dia 1.100 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 33.000,5.000 dia 2.700 NPTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 12.920,8.000 dia 1.000 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 15.460,8.000 dia 1.000 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 18.000,8.000 dia 1.000 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 20.540,8.000 dia 1.000 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 23.080,8.000 dia 1.000 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 3.000,5.000 dia 2.700 NPTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 3.900,14.100 dia 0.300 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 6.225,16.021 dia 0.300 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 30.899,25.050 dia 0.300 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 30.795,23.764 dia 0.300 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 32.763,20.438 dia 0.300 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 29.475,27.741 dia 0.300 PTH",
+      "pass": true
+    },
+    {
+      "check": "Drill at 12.015,20.438 dia 0.300 PTH",
+      "pass": true
+    },
+    {
+      "check": "No extra drill hits in export",
+      "pass": true
+    },
+    {
+      "check": "Gerber outline is 36 by 44mm rectangle",
+      "pass": true
+    },
+    {
+      "check": "CPL C1 position/angle/side",
+      "pass": true
+    },
+    {
+      "check": "CPL C2 position/angle/side",
+      "pass": true
+    },
+    {
+      "check": "CPL C3 position/angle/side",
+      "pass": true
+    },
+    {
+      "check": "CPL C4 position/angle/side",
+      "pass": true
+    },
+    {
+      "check": "CPL C5 position/angle/side",
+      "pass": true
+    },
+    {
+      "check": "CPL C6 position/angle/side",
+      "pass": true
+    },
+    {
+      "check": "CPL R1 position/angle/side",
+      "pass": true
+    },
+    {
+      "check": "CPL R2 position/angle/side",
+      "pass": true
+    },
+    {
+      "check": "CPL R3 position/angle/side",
+      "pass": true
+    },
+    {
+      "check": "CPL R4 position/angle/side",
+      "pass": true
+    },
+    {
+      "check": "CPL U1 position/angle/side",
+      "pass": true
+    },
+    {
+      "check": "CPL U2 position/angle/side",
+      "pass": true
+    }
+  ],
+  "total": 541,
+  "passed": 541,
+  "gerber_pad_flashes": 71,
+  "drill_hits": 34,
+  "host_pinout_sha256": "64659d677455d8ad64b832d906978a1c285429e456efe4026c2189d6cfdd8f53",
+  "pcb_sha256": "d430f65617bb2f1298bb2b3d23ce989df274f4fde3803d58300b481e0b3a6008"
+}

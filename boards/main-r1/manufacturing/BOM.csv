@@ -1,0 +1,41 @@
+﻿Manufacturer_PN_or_spec,References,Qty_per_board,Value_and_requirements,Footprint,Supplier_PN,Procurement_note
+HPM6P81IPB1,U1,1,HPM6P81IPB1,PocketLab:LQFP100_EP6,,Verify exact suffix and footprint before ordering
+100nF 16V X7R,"C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14,C15,C16,C18,C20,C26,C28,C30,C31,C33,C37,C38",25,100nF 16V X7R 10%,Capacitor_SMD:C_0603_1608Metric,,"Match dielectric, voltage, tolerance, package and DC-bias capacitance; supplier PN not selected"
+4.7uF 10V X7R,"C17,C19,C23",3,4.7uF 10V X7R 10%,Capacitor_SMD:C_0805_2012Metric,,"Match dielectric, voltage, tolerance, package and DC-bias capacitance; supplier PN not selected"
+SRN4018-4R7M,L1,1,4.7uH 1.9A,Inductor_SMD:L_Bourns-SRN4018,,Verify exact suffix and footprint before ordering
+GRM31CR71A226KE15L,"C21,C22,C29",3,22uF 10V X7R,Capacitor_SMD:C_1206_3216Metric,,Verify exact suffix and footprint before ordering
+X322524MOB4SI,Y1,1,24MHz CL12pF,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,,Verify exact suffix and footprint before ordering
+10R,R1,1,10R 1% 0.1W,Resistor_SMD:R_0603_1608Metric,,"Match dielectric, voltage, tolerance, package and DC-bias capacitance; supplier PN not selected"
+1M,R2,1,1M 1% 0.1W,Resistor_SMD:R_0603_1608Metric,,"Match dielectric, voltage, tolerance, package and DC-bias capacitance; supplier PN not selected"
+12pF 50V C0G,"C24,C25",2,12pF 50V C0G 5%,Capacitor_SMD:C_0603_1608Metric,,"Match dielectric, voltage, tolerance, package and DC-bias capacitance; supplier PN not selected"
+10k,"R3,R4,R5,R7,R8,R9,R10,R11,R12,R18,R20,R21,R22,R26,R27,R28,R29,R32,R33,R34,R35,R44,R45,R46,R47",25,10k 1% 0.1W,Resistor_SMD:R_0603_1608Metric,,"Match dielectric, voltage, tolerance, package and DC-bias capacitance; supplier PN not selected"
+100k,"R6,R16,R23,R48",4,100k 1% 0.1W,Resistor_SMD:R_0603_1608Metric,,"Match dielectric, voltage, tolerance, package and DC-bias capacitance; supplier PN not selected"
+TL3342F160QG,SW1,1,RESET,Button_Switch_SMD:SW_SPST_TL3342,,Verify exact suffix and footprint before ordering
+TL3342F160QG,SW2,1,BOOT,Button_Switch_SMD:SW_SPST_TL3342,,Verify exact suffix and footprint before ordering
+TL3342F160QG,SW3,1,KEY1,Button_Switch_SMD:SW_SPST_TL3342,,Verify exact suffix and footprint before ordering
+TL3342F160QG,SW4,1,KEY2,Button_Switch_SMD:SW_SPST_TL3342,,Verify exact suffix and footprint before ordering
+TL3342F160QG,SW5,1,KEY3,Button_Switch_SMD:SW_SPST_TL3342,,Verify exact suffix and footprint before ordering
+Generic 2x5 2.54mm vertical header,J6,1,JTAG 3V3,Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical,,Verify exact suffix and footprint before ordering
+Generic 1x4 2.00mm vertical header,J7,1,UART0 3V3,Connector_PinHeader_2.00mm:PinHeader_1x04_P2.00mm_Vertical,,Verify exact suffix and footprint before ordering
+1k,R13,1,1k 1% 0.1W,Resistor_SMD:R_0603_1608Metric,,"Match dielectric, voltage, tolerance, package and DC-bias capacitance; supplier PN not selected"
+LTST-C190KGKT,D1,1,GREEN,LED_SMD:LED_0603_1608Metric,,Verify exact suffix and footprint before ordering
+B4B-PH-K-S(LF)(SN),J3,1,5V INPUT 2A,Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,,Verify exact suffix and footprint before ordering
+MF-MSMF200-2,F1,1,2A PTC,Fuse:Fuse_1812_4532Metric,,Verify exact suffix and footprint before ordering
+TPS62160DGKR,U2,1,TPS62160DGKR,Package_SO:MSOP-8_3x3mm_P0.65mm,,Verify exact suffix and footprint before ordering
+SRN4018-2R2M,L2,1,2.2uH 2.5A,Inductor_SMD:L_Bourns-SRN4018,,Verify exact suffix and footprint before ordering
+10uF 16V X7R,"C27,C32,C34,C35,C36",5,10uF 16V X7R 10%,Capacitor_SMD:C_0805_2012Metric,,"Match dielectric, voltage, tolerance, package and DC-bias capacitance; supplier PN not selected"
+470k,R14,1,470k 1% 0.1W,Resistor_SMD:R_0603_1608Metric,,"Match dielectric, voltage, tolerance, package and DC-bias capacitance; supplier PN not selected"
+150k,R15,1,150k 1% 0.1W,Resistor_SMD:R_0603_1608Metric,,"Match dielectric, voltage, tolerance, package and DC-bias capacitance; supplier PN not selected"
+TPS25221DBVR,"U3,U4",2,TPS25221DBVR,Package_TO_SOT_SMD:SOT-23-6,,Verify exact suffix and footprint before ordering
+80.6k,"R17,R19",2,80.6k 1% 0.1W,Resistor_SMD:R_0603_1608Metric,,"Match dielectric, voltage, tolerance, package and DC-bias capacitance; supplier PN not selected"
+B6B-PH-K-S(LF)(SN),J4,1,POWER CONTROL,Connector_JST:JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical,,Verify exact suffix and footprint before ordering
+61202021721,J1,1,SLOT A,Connector_IDC:IDC-Header_2x10_P2.54mm_Horizontal,,Verify exact suffix and footprint before ordering
+4.7k,"R24,R25,R30,R31,R42,R43",6,4.7k 1% 0.1W,Resistor_SMD:R_0603_1608Metric,,"Match dielectric, voltage, tolerance, package and DC-bias capacitance; supplier PN not selected"
+61202021721,J2,1,SLOT B,Connector_IDC:IDC-Header_2x10_P2.54mm_Horizontal,,Verify exact suffix and footprint before ordering
+33R,"R36,R37,R38,R39,R40,R41",6,33R 1% 0.1W,Resistor_SMD:R_0603_1608Metric,,"Match dielectric, voltage, tolerance, package and DC-bias capacitance; supplier PN not selected"
+Generic 2x8 2.00mm vertical header,J5,1,LCD / TOUCH,Connector_PinHeader_2.00mm:PinHeader_2x08_P2.00mm_Vertical,,Verify exact suffix and footprint before ordering
+DM3D-SF,J9,1,microSD SPI,Connector_Card:microSD_HC_Hirose_DM3D-SF,,Verify exact suffix and footprint before ordering
+47k,"R49,R50,R51",3,47k 1% 0.1W,Resistor_SMD:R_0603_1608Metric,,"Match dielectric, voltage, tolerance, package and DC-bias capacitance; supplier PN not selected"
+USB4105-GF-A,J8,1,USB-C DATA,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,,Verify exact suffix and footprint before ordering
+5.1k,"R52,R53",2,5.1k 1% 0.1W,Resistor_SMD:R_0603_1608Metric,,"Match dielectric, voltage, tolerance, package and DC-bias capacitance; supplier PN not selected"
+USBLC6-2SC6,U5,1,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,,Verify exact suffix and footprint before ordering

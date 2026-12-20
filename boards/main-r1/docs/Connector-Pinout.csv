@@ -1,0 +1,109 @@
+﻿Reference,Pin,Function,Net,Logic_or_power
+J6,1,VTREF,V3V3,3.3V logic/reference (USB D+/D- are PHY)
+J6,2,TMS,JTAG_TMS,3.3V logic/reference (USB D+/D- are PHY)
+J6,3,GND,GND,GND
+J6,4,TCK,JTAG_TCK,3.3V logic/reference (USB D+/D- are PHY)
+J6,5,GND,GND,GND
+J6,6,TDO,JTAG_TDO,3.3V logic/reference (USB D+/D- are PHY)
+J6,7,TDI,JTAG_TDI,3.3V logic/reference (USB D+/D- are PHY)
+J6,8,nTRST,JTAG_TRST,3.3V logic/reference (USB D+/D- are PHY)
+J6,9,nRESET,RESET_N,3.3V logic/reference (USB D+/D- are PHY)
+J6,10,GND,GND,GND
+J7,1,3V3_OUT,V3V3,3.3V logic/reference (USB D+/D- are PHY)
+J7,2,TX,DBG_TX,3.3V logic/reference (USB D+/D- are PHY)
+J7,3,RX,DBG_RX,3.3V logic/reference (USB D+/D- are PHY)
+J7,4,GND,GND,GND
+J3,1,5V,V5_IN,5V power/detect
+J3,2,GND,GND,GND
+J3,3,5V,V5_IN,5V power/detect
+J3,4,GND,GND,GND
+J4,1,3V3_SENSE,V3V3,3.3V logic/reference (USB D+/D- are PHY)
+J4,2,SCL,UI_SCL,3.3V logic/reference (USB D+/D- are PHY)
+J4,3,SDA,UI_SDA,3.3V logic/reference (USB D+/D- are PHY)
+J4,4,STAT_N,PWR_STAT_N,3.3V logic/reference (USB D+/D- are PHY)
+J4,5,HOLD,PWR_HOLD,3.3V logic/reference (USB D+/D- are PHY)
+J4,6,GND,GND,GND
+J1,1,5V,A_5V,5V power/detect
+J1,2,GND,GND,GND
+J1,3,5V,A_5V,5V power/detect
+J1,4,GND,GND,GND
+J1,5,SCK,A_SCK,3.3V logic/reference (USB D+/D- are PHY)
+J1,6,GND,GND,GND
+J1,7,MOSI,A_MOSI,3.3V logic/reference (USB D+/D- are PHY)
+J1,8,MISO,A_MISO,3.3V logic/reference (USB D+/D- are PHY)
+J1,9,CS_N,A_CS_N,3.3V logic/reference (USB D+/D- are PHY)
+J1,10,GND,GND,GND
+J1,11,SCL,A_SCL,3.3V logic/reference (USB D+/D- are PHY)
+J1,12,SDA,A_SDA,3.3V logic/reference (USB D+/D- are PHY)
+J1,13,TX,A_TX,3.3V logic/reference (USB D+/D- are PHY)
+J1,14,RX,A_RX,3.3V logic/reference (USB D+/D- are PHY)
+J1,15,IRQ_N,A_IRQ_N,3.3V logic/reference (USB D+/D- are PHY)
+J1,16,RESET_N,A_RESET_N,3.3V logic/reference (USB D+/D- are PHY)
+J1,17,DET_N,A_DET_N,3.3V logic/reference (USB D+/D- are PHY)
+J1,18,AUX,A_AUX,3.3V logic/reference (USB D+/D- are PHY)
+J1,19,GND,GND,GND
+J1,20,GND,GND,GND
+J2,1,5V,B_5V,5V power/detect
+J2,2,GND,GND,GND
+J2,3,5V,B_5V,5V power/detect
+J2,4,GND,GND,GND
+J2,5,SCK,B_SCK,3.3V logic/reference (USB D+/D- are PHY)
+J2,6,GND,GND,GND
+J2,7,MOSI,B_MOSI,3.3V logic/reference (USB D+/D- are PHY)
+J2,8,MISO,B_MISO,3.3V logic/reference (USB D+/D- are PHY)
+J2,9,CS_N,B_CS_N,3.3V logic/reference (USB D+/D- are PHY)
+J2,10,GND,GND,GND
+J2,11,SCL,B_SCL,3.3V logic/reference (USB D+/D- are PHY)
+J2,12,SDA,B_SDA,3.3V logic/reference (USB D+/D- are PHY)
+J2,13,TX,B_TX,3.3V logic/reference (USB D+/D- are PHY)
+J2,14,RX,B_RX,3.3V logic/reference (USB D+/D- are PHY)
+J2,15,IRQ_N,B_IRQ_N,3.3V logic/reference (USB D+/D- are PHY)
+J2,16,RESET_N,B_RESET_N,3.3V logic/reference (USB D+/D- are PHY)
+J2,17,DET_N,B_DET_N,3.3V logic/reference (USB D+/D- are PHY)
+J2,18,AUX,B_AUX,3.3V logic/reference (USB D+/D- are PHY)
+J2,19,GND,GND,GND
+J2,20,GND,GND,GND
+J5,1,V5,V5,5V power/detect
+J5,2,GND,GND,GND
+J5,3,UI_SCK,UI_SCK,3.3V logic/reference (USB D+/D- are PHY)
+J5,4,UI_MOSI,UI_MOSI,3.3V logic/reference (USB D+/D- are PHY)
+J5,5,UI_MISO,UI_MISO,3.3V logic/reference (USB D+/D- are PHY)
+J5,6,LCD_CS_N,LCD_CS_N,3.3V logic/reference (USB D+/D- are PHY)
+J5,7,LCD_DC,LCD_DC,3.3V logic/reference (USB D+/D- are PHY)
+J5,8,LCD_RESET_N,LCD_RESET_N,3.3V logic/reference (USB D+/D- are PHY)
+J5,9,LCD_BL,LCD_BL,3.3V logic/reference (USB D+/D- are PHY)
+J5,10,UI_SCL,UI_SCL,3.3V logic/reference (USB D+/D- are PHY)
+J5,11,UI_SDA,UI_SDA,3.3V logic/reference (USB D+/D- are PHY)
+J5,12,TOUCH_IRQ_N,TOUCH_IRQ_N,3.3V logic/reference (USB D+/D- are PHY)
+J5,13,V3V3,V3V3,3.3V logic/reference (USB D+/D- are PHY)
+J5,14,TOUCH_RESET_N,TOUCH_RESET_N,3.3V logic/reference (USB D+/D- are PHY)
+J5,15,GND,GND,GND
+J5,16,GND,GND,GND
+J9,1,DAT2,SD_DAT2,3.3V logic/reference (USB D+/D- are PHY)
+J9,2,CS,SD_CS_N,3.3V logic/reference (USB D+/D- are PHY)
+J9,3,MOSI,UI_MOSI,3.3V logic/reference (USB D+/D- are PHY)
+J9,4,VDD,V3V3,3.3V logic/reference (USB D+/D- are PHY)
+J9,5,SCK,UI_SCK,3.3V logic/reference (USB D+/D- are PHY)
+J9,6,GND,GND,GND
+J9,7,MISO,UI_MISO,3.3V logic/reference (USB D+/D- are PHY)
+J9,8,DAT1,SD_DAT1,3.3V logic/reference (USB D+/D- are PHY)
+J9,9,CD_A,SD_DET_N,3.3V logic/reference (USB D+/D- are PHY)
+J9,10,CD_B,GND,GND
+J9,SH,SHIELD,GND,GND
+J8,A1,A1,GND,GND
+J8,A4,A4,USB_VBUS,5V power/detect
+J8,A5,A5,CC1,3.3V logic/reference (USB D+/D- are PHY)
+J8,A6,A6,USB_DP,3.3V logic/reference (USB D+/D- are PHY)
+J8,A7,A7,USB_DM,3.3V logic/reference (USB D+/D- are PHY)
+J8,A8,A8,NC,Do not connect
+J8,A9,A9,USB_VBUS,5V power/detect
+J8,A12,A12,GND,GND
+J8,B1,B1,GND,GND
+J8,B4,B4,USB_VBUS,5V power/detect
+J8,B5,B5,CC2,3.3V logic/reference (USB D+/D- are PHY)
+J8,B6,B6,USB_DP,3.3V logic/reference (USB D+/D- are PHY)
+J8,B7,B7,USB_DM,3.3V logic/reference (USB D+/D- are PHY)
+J8,B8,B8,NC,Do not connect
+J8,B9,B9,USB_VBUS,5V power/detect
+J8,B12,B12,GND,GND
+J8,SH,SH,GND,GND

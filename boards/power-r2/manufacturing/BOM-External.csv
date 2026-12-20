@@ -1,0 +1,9 @@
+﻿Item,Specification,Qty_for_1unit,Notes
+1S2P pack,Matched 4.2V Li-ion 18650 x2 welded pack,1,"Each cell >=5A continuous, >=1.1A charge; equal model/age/state; individual cell fusible links; keyed VH3.96 lead. Not 2S, not a loose parallel holder."
+Battery harness,"VH3.96 2P, >=6A contacts, AWG20",1,"Pin1 CELL+, Pin2 CELL-. Check polarity by meter; no reverse-input protection."
+Thermistor,"Semitec 103AT-2, 10k at25C",1,Insulated two-wire probe between cells with electrically insulating thermal attachment; wire to J2 PH2.0 2P.
+Main power cable,"PH2.0 4P pin-number 1:1, AWG22 or thicker, <=10cm",1,All four conductors; two +5V and two GND in parallel. Verify voltage drop under2A.
+Main control cable,"PH2.0 6P pin-number 1:1, <=10cm",1,J4 pin1 is 3.3V FROM mainboard; no external supply here.
+Remote button,Normally-open momentary switch + PH2.0 2P cable,1,"Optional, parallel to on-board SW1 at J6. No latching rocker required."
+USB supply,USB-C source advertising5V3A + C-C cable,1,5V1.5A also accepted with reduced input current. A-C/default-current ports intentionally blocked.
+Mounting,M2.5 hardware + insulating spacers,4,Four2.7mm holes; check enclosure and connector clearance physically.

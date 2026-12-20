@@ -1,0 +1,13 @@
+{
+  "kind": "kb",
+  "hw_major": 1,
+  "hw_minor": 0,
+  "flags": 9,
+  "max_input_mA": 200,
+  "i2c_kHz": 100,
+  "uart_baud": 0,
+  "spi_default_Hz": 1000000,
+  "name": "PocketLab-KB",
+  "serial": "",
+  "crc32": "8bef3dec"
+}

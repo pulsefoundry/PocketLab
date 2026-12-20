@@ -1,0 +1,37 @@
+{
+  "buck_nominal": {
+    "vout_avg": 3.30594,
+    "vout_min": 3.29575,
+    "vout_max": 3.31648,
+    "ripple_pp": 0.00256776,
+    "peak_il": 0.847548
+  },
+  "reset_i2c": {
+    "reset_release": 0.00125439,
+    "i2c_rise": 8.00315e-07,
+    "reset_after_button": 0.011204
+  },
+  "slot_fault": {
+    "normal_v": 4.91653,
+    "fault_v": 0.0196819,
+    "short_i": -0.701013,
+    "recovered_v": 4.91653,
+    "peak_short_source_A": 9.95019705,
+    "peak_time_s": 0.00800133734,
+    "span_samples_over_2A_s": 2.207739999999375e-06
+  },
+  "buck_lowvin_derated": {
+    "vout_avg": 3.30594,
+    "vout_min": 3.29546,
+    "vout_max": 3.31688,
+    "ripple_pp": 0.00308994,
+    "peak_il": 0.841027
+  },
+  "buck_highvin_derated": {
+    "vout_avg": 3.30594,
+    "vout_min": 3.29557,
+    "vout_max": 3.31672,
+    "ripple_pp": 0.00280841,
+    "peak_il": 0.843133
+  }
+}

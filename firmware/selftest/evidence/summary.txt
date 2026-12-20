@@ -1,0 +1,8 @@
+PASS 85 reports, 24 unique requests echoed, last ms=65000, CPU0 ~500 MHz, XIP CRC32 63CE4B23
+PASS 16 KiB DLM + 16 KiB AXI scratch tests, USB errors 0, idle DETn_AB=11 FAULTn=1 SD_DETn=1 SCL/SDA=11,11,11
+K1   down at 22309 ms, released by 22514 ms
+K2   down at 25056 ms, released by 25220 ms
+K3   down at 30997 ms, released by 31174 ms
+K1   down at 38397 ms, released by 38661 ms
+BOOT down at 59164 ms, released by 59377 ms
+PASS keys=0 seen=F. Skipped TF data, modules, power board and LCD.

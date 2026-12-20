@@ -1,0 +1,46 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-09T23:19:49",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.5",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/e991b27b-90c4-569e-a145-56291187f2ed",
+            "violations": []
+        },
+        {
+            "path": "/KB/",
+            "uuid_path": "/e991b27b-90c4-569e-a145-56291187f2ed/7162eef9-b155-5958-85a7-ad03e0d5c91a",
+            "violations": []
+        },
+        {
+            "path": "/GPS/",
+            "uuid_path": "/e991b27b-90c4-569e-a145-56291187f2ed/46415b3d-4909-50d1-8075-5c49d2d95884",
+            "violations": []
+        }
+    ],
+    "source": "PocketLab-GPS-KB-Panel-R1.kicad_sch"
+}

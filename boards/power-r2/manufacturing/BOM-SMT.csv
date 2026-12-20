@@ -1,0 +1,54 @@
+﻿LCSC,MPN_or_spec,Designators,Qty_per_board,Value,Footprint_source,Assembly,Requirement,Datasheet
+,C_0805_2012Metric 100nF 16V X7R,"C1, C13, C14, C17, C20, C22, C30, C33",8,100nF,Capacitor_SMD:C_0805_2012Metric,SMT,"X7R, 16V minimum; effective capacitance audit required",
+,C_0805_2012Metric 10nF 16V X7R,"C12, C24",2,10nF,Capacitor_SMD:C_0805_2012Metric,SMT,"X7R, 16V minimum; effective capacitance audit required",
+,C_0805_2012Metric 33nF 16V X7R,C15,1,33nF,Capacitor_SMD:C_0805_2012Metric,SMT,"X7R, 16V minimum; effective capacitance audit required",
+,C_0805_2012Metric 220nF 16V X7R,C16,1,220nF,Capacitor_SMD:C_0805_2012Metric,SMT,"X7R, 16V minimum; effective capacitance audit required",
+,C_0805_2012Metric 1uF 16V X7R,"C2, C4, C5, C31",4,1uF,Capacitor_SMD:C_0805_2012Metric,SMT,"X7R, 16V minimum; effective capacitance audit required",
+,C_0805_2012Metric 2.2uF 16V X7R,C21,1,2.2uF,Capacitor_SMD:C_0805_2012Metric,SMT,"X7R, 16V minimum; effective capacitance audit required",
+,C_0805_2012Metric 100pF 16V C0G,C25,1,100pF,Capacitor_SMD:C_0805_2012Metric,SMT,"C0G, 50V",
+,0805 10nF 16V X7R,C3,1,10nF,Capacitor_SMD:C_0805_2012Metric,SMT,"16V minimum, X7R",
+C2162098,6SVPC220M,C34,1,220uF polymer,Capacitor_SMD:CP_Elec_6.3x5.9,SMT,"220uF +/-20%, 6.3V polymer, ESR27mOhm max at100kHz; polarity marked, 6.3mm dia x5.9mm high",https://industrial.panasonic.com/ww/products/pt/os-con/models/6SVPC220M
+,0805 1uF 16V X7R,"C35, C36",2,1uF,Capacitor_SMD:C_0805_2012Metric,SMT,"16V minimum, X7R",
+C90146,CL31A226KOHNNNE,"C6, C9, C10, C11, C18, C19, C26, C27, C28, C29, C32",11,22uF,Capacitor_SMD:C_1206_3216Metric,SMT,22uF 16V X5R 1206; qualify effective capacitance >=9uF at 5.15V and operating temperature,https://product.samsungsem.com/mlcc/CL31A226KOHNNN.do
+,C_0805_2012Metric 4.7uF 16V X7R,C7,1,4.7uF,Capacitor_SMD:C_0805_2012Metric,SMT,"X7R, 16V minimum; effective capacitance audit required",
+,C_0805_2012Metric 47nF 16V X7R,"C8, C23",2,47nF,Capacitor_SMD:C_0805_2012Metric,SMT,"X7R, 16V minimum; effective capacitance audit required",
+C7519,USBLC6-2SC6,D1,1,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,SMT,,https://www.st.com/resource/en/datasheet/usblc6-2.pdf
+,0805 amber LED,D2,1,CHARGE,LED_SMD:LED_0805_2012Metric,SMT,"Amber; lit charging, blinking fault. Viewing hole/lightpipe required.",
+,BAT54LT1G,D3,1,BAT54LT1G,Package_TO_SOT_SMD:SOT-23,SMT,,https://www.onsemi.com/download/data-sheet/pdf/bat54lt1-d.pdf
+,BZX84-C3V3,D4,1,BZX84-C3V3,Package_TO_SOT_SMD:SOT-23,SMT,Base clamp; not the regulator for ST internal supplies,https://assets.nexperia.com/documents/data-sheet/BZX84_SER.pdf
+C178982,045106.3MRL,F1,1,6.3A fuse,Fuse:Fuse_Littelfuse-NANO2-451_453,SMT,"Littelfuse 451 2410 very-fast, 300A interrupt at32VDC; backup protection",https://www.littelfuse.com/products/fuses/surface-mount-fuses/nano-2-fuses/451/045106-3mrl
+C165948,TYPE-C-31-M-12,J1,1,USB-C CHARGE,Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12,SMT,C-C only; source must advertise 1.5A or3A at5V. No PD request or USB power-bank output.,https://www.hestore.hu/prod_getfile.php?id=21618
+C2045644,SRP5030T-1R0M,L1,1,1uH 7A,Inductor_SMD:L_Bourns_SRP5030T,SMT,"7A RMS, 11A saturation, DCR max 14mOhm",https://www.bourns.com/docs/Product-Datasheets/SRP5030T.pdf
+C1329579,SRP7028A-2R2M,L2,1,2.2uH 8A,Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm,SMT,"8A RMS, 14A saturation, 20mOhm maximum DCR",https://www.bourns.com/docs/Product-Datasheets/SRP7028A.pdf
+,Si4477DY-T1-GE3,Q1,1,Si4477DY-T1-GE3,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,SMT,"P-channel input switch, Rds <=10.5mOhm at -2.5V gate, SO-8 with exposed gull-wing leads",https://www.vishay.com/docs/64829/si4477dy.pdf
+,BSS84,Q2,1,BSS84,Package_TO_SOT_SMD:SOT-23,SMT,,https://assets.nexperia.com/documents/data-sheet/BSS84.pdf
+,2N7002,"Q3, Q9",2,2N7002,Package_TO_SOT_SMD:SOT-23,SMT,,https://assets.nexperia.com/documents/data-sheet/2N7002.pdf
+C3289725,Si4838BDY-T1-GE3,"Q4, Q6",2,Si4838BDY-T1-GE3,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,SMT,"N-channel SO-8; max3.2mOhm at2.5V, max4mOhm at1.8V. Two devices total, common drains.",https://www.vishay.com/docs/68964/si4838bd.pdf
+,MMBT3904,"Q8, Q10",2,MMBT3904,Package_TO_SOT_SMD:SOT-23,SMT,,https://assets.nexperia.com/documents/data-sheet/MMBT3904.pdf
+,0805 820R 1%,R1,1,820R,Resistor_SMD:R_0805_2012Metric,SMT,1%; >=0.125W,
+,0805 2.2k 1%,"R11, R13",2,2.2k,Resistor_SMD:R_0805_2012Metric,SMT,1%; 0.1W,
+,0805 330R 1%,R12,1,330R,Resistor_SMD:R_0805_2012Metric,SMT,1%; 0.1W,
+,0805 5.1M 1%,"R14, R15",2,5.1M,Resistor_SMD:R_0805_2012Metric,SMT,1%; 0.1W,
+,WSL2512R0030FEA,R16,1,3m,Resistor_SMD:R_2512_6332Metric,SMT,"3mOhm, 1%, 1W shunt; changed for S8261ABM threshold and SO8 MOS resistance",
+,0805 40.2k 0.1%,R17,1,40.2k,Resistor_SMD:R_0805_2012Metric,SMT,0.1%; 0.1W,
+,0805 10k 0.1%,R18,1,10k,Resistor_SMD:R_0805_2012Metric,SMT,0.1%; 0.1W,
+,0805 47k 1%,R2,1,47k,Resistor_SMD:R_0805_2012Metric,SMT,1%; >=0.125W,
+,0805 324k 1%,R25,1,324k,Resistor_SMD:R_0805_2012Metric,SMT,1%; 0.1W,
+,0805 137k 1%,R26,1,137k,Resistor_SMD:R_0805_2012Metric,SMT,1%; 0.1W,
+,0805 184k 0.1%,R27,1,184k,Resistor_SMD:R_0805_2012Metric,SMT,0.1%; 0.1W,
+,0805 56.2k 0.1%,R28,1,56.2k,Resistor_SMD:R_0805_2012Metric,SMT,0.1%; 0.1W,
+,0805 27k 1%,R29,1,27k,Resistor_SMD:R_0805_2012Metric,SMT,1%; 0.1W,
+,0805 10k 1%,"R3, R10, R19, R20, R24, R32, R34",7,10k,Resistor_SMD:R_0805_2012Metric,SMT,1%; 0.1W,
+,0805 1k 1%,R35,1,1k,Resistor_SMD:R_0805_2012Metric,SMT,1%; >=0.125W,
+,0805 33k 1%,R4,1,33k,Resistor_SMD:R_0805_2012Metric,SMT,1%; >=0.125W,
+,0805 100k 1%,"R5, R21, R22, R23, R33",5,100k,Resistor_SMD:R_0805_2012Metric,SMT,1%; 0.1W,
+,0805 274R 1%,"R6, R7",2,274R,Resistor_SMD:R_0805_2012Metric,SMT,1%; 0.1W,
+,0805 5.23k 0.1%,R8,1,5.23k,Resistor_SMD:R_0805_2012Metric,SMT,0.1%; 0.1W,
+,0805 30.1k 0.1%,R9,1,30.1k,Resistor_SMD:R_0805_2012Metric,SMT,0.1%; 0.1W,
+,TL3305AF160QG,SW1,1,POWER,Button_Switch_SMD:SW_SPST_TL3305A,SMT,Tactile switch; footprint-specific qualified generic permitted,
+C506650,STUSB4500LQTR,U1,1,STUSB4500LQTR,Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm,SMT,"Use LQTR, not STUSB4500QTR. Default NVM current flags used; no firmware programming required. RP_1A5 must stay below 4.5V.",https://www.st.com/resource/en/datasheet/stusb4500l.pdf
+C80200,BQ25895RTWR,U3,1,BQ25895RTWR,Package_DFN_QFN:Texas_RTW_WQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm,SMT,,https://www.ti.com/lit/ds/symlink/bq25895.pdf
+C87357,TPS61088RHLR,U4,1,TPS61088RHLR,Package_DFN_QFN:Texas_VQFN-RHL-20,SMT,,https://www.ti.com/lit/ds/symlink/tps61088.pdf
+C151559,AP2111SG-13,U5,1,AP2111SG-13,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,SMT,SO8 without bottom pad. Active high EN; fixed2.45A typ current limit; pin8 NC tied to OUT as recommended. Thermal verification remains necessary.,https://www.diodes.com/datasheet/download/AP2101.pdf
+,S-8261ABMMD-G3MT2G,U6,1,S-8261ABMMD-G3MT2G,Package_TO_SOT_SMD:SOT-23-6,SMT,ABM thresholds: OVP4.28V UVP2.8V OCD100mV; DP unconnected. Do not substitute a different S-8261 suffix.,https://www.ablic.com/en/doc/datasheet/battery_protection/S8261_E.pdf
+C683744,LTC2950ITS8-1#TRPBF,U7,1,LTC2950ITS8-1,Package_TO_SOT_SMD:TSOT-23-8,SMT,,https://www.analog.com/media/en/technical-documentation/data-sheets/295012fd.pdf

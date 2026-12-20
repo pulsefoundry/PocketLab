@@ -1,0 +1,24 @@
+PocketLab reset RC and I2C rise time envelope
+V33 rail 0 PWL(0 0 100u 3.3)
+Rreset rail rst 10k
+Creset rst 0 100n
+Vkey key 0 PULSE(0 1 8m 1n 1n 2m 20m)
+Sreset rst 0 key 0 SWKEY
+.model SWKEY SW(Ron=.2 Roff=1e12 Vt=.5 Vh=.1)
+* Open-drain bus release at 1 ms, maximum supported 200 pF.
+Rpu rail sda 4.7k
+Cbus sda 0 200p
+Vdrive drv 0 PWL(0 1 1m 1 1.000001m 0)
+Sbus sda 0 drv 0 SWKEY
+.tran 20n 13m 0 1u
+.meas tran reset_release WHEN v(rst)=2.31 RISE=1
+.meas tran i2c_rise TRIG v(sda) VAL=.99 RISE=1 TARG v(sda) VAL=2.31 RISE=1
+.meas tran reset_after_button WHEN v(rst)=2.31 RISE=2
+.control
+run
+set wr_singlescale
+set wr_vecnames
+wrdata reset_i2c.dat v(rail) v(rst) v(sda)
+quit
+.endc
+.end

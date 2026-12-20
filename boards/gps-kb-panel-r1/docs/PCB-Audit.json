@@ -1,0 +1,3402 @@
+{
+  "date": "2026-12-09",
+  "total": 848,
+  "passed": 848,
+  "critical_pin_checks": 75,
+  "pad_flashes": 174,
+  "drills": 85,
+  "checks": [
+    {
+      "check": "Source unchanged PocketLab-KB-R1.kicad_pcb",
+      "pass": true
+    },
+    {
+      "check": "Source unchanged PocketLab-KB-R1.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "Source unchanged PocketLab-KB-R1.kicad_pro",
+      "pass": true
+    },
+    {
+      "check": "Source unchanged PocketLab-GPS-R1.kicad_pcb",
+      "pass": true
+    },
+    {
+      "check": "Source unchanged PocketLab-GPS-R1.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "Source unchanged PocketLab-GPS-R1.kicad_pro",
+      "pass": true
+    },
+    {
+      "check": "C1 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "C1 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "C1.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C1.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U4 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "U4 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "U4.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U4.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U4.3 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U4.4 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U4.5 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U4.6 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C3 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "C3 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "C3.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C3.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C2 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "C2 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "C2.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C2.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "JP1 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "JP1 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "JP1.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "JP1.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U2 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "U2 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "U2.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U2.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U2.3 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U2.4 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U2.5 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U2.6 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U2.7 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U2.8 net preserved",
+      "pass": true
+    },
+    {
+      "check": "TP3 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "TP3 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "TP3.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C4 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "C4 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "C4.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C4.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "TP2 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "TP2 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "TP2.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R10 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "R10 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "R10.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R10.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R8 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "R8 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "R8.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R8.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "TP5 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "TP5 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "TP5.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R9 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "R9 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "R9.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R9.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "TP4 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "TP4 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "TP4.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C5 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "C5 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "C5.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C5.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J2 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "J2 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "J2. net preserved",
+      "pass": true
+    },
+    {
+      "check": "J2. net preserved",
+      "pass": true
+    },
+    {
+      "check": "J2.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J2.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J2.3 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J2.4 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J2.5 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J2.6 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J2.7 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J2.8 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J2.9 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J2.SH net preserved",
+      "pass": true
+    },
+    {
+      "check": "J2.SH net preserved",
+      "pass": true
+    },
+    {
+      "check": "J2.SH net preserved",
+      "pass": true
+    },
+    {
+      "check": "J2.SH net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "J1 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "J1.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1.3 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1.4 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1.5 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1.6 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1.7 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1.8 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1.9 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1.10 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1.11 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1.12 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1.13 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1.14 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1.15 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1.16 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1.17 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1.18 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1.19 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J1.20 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R3 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "R3 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "R3.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R3.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C6 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "C6 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "C6.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C6.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "TP1 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "TP1 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "TP1.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U1 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "U1 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "U1.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U1.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U1.3 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U1.4 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U1.5 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U1.6 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U1.7 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U1.8 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R6 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "R6 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "R6.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R6.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "H2 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "H2 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "H2. net preserved",
+      "pass": true
+    },
+    {
+      "check": "H1 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "H1 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "H1. net preserved",
+      "pass": true
+    },
+    {
+      "check": "R2 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "R2 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "R2.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R2.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R4 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "R4 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "R4.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R4.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "TP6 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "TP6 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "TP6.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R5 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "R5 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "R5.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R5.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U3 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "U3 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "U3.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U3.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U3.3 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U3.4 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U3.5 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U3.6 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R1 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "R1 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "R1.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R1.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R11 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "R11 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "R11.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R11.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R7 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "R7 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "R7.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R7.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U1.1",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U1.2",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U1.3",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U1.4",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U1.5",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U1.6",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U1.7",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U1.8",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U2.1",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U2.2",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U2.3",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U2.4",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U2.5",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U2.6",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U2.7",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U2.8",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U3.1",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U3.2",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U3.3",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U3.4",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U3.5",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U3.6",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U4.1",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U4.2",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U4.3",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U4.4",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U4.5",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U4.6",
+      "pass": true
+    },
+    {
+      "check": "Critical pin J2.1",
+      "pass": true
+    },
+    {
+      "check": "Critical pin J2.2",
+      "pass": true
+    },
+    {
+      "check": "Critical pin J2.3",
+      "pass": true
+    },
+    {
+      "check": "Critical pin J2.4",
+      "pass": true
+    },
+    {
+      "check": "Critical pin J2.5",
+      "pass": true
+    },
+    {
+      "check": "Critical pin J2.6",
+      "pass": true
+    },
+    {
+      "check": "Critical pin J2.7",
+      "pass": true
+    },
+    {
+      "check": "Critical pin J2.8",
+      "pass": true
+    },
+    {
+      "check": "Critical pin J2.9",
+      "pass": true
+    },
+    {
+      "check": "Critical pin J2.SH",
+      "pass": true
+    },
+    {
+      "check": "Critical pin R8.1",
+      "pass": true
+    },
+    {
+      "check": "Critical pin R8.2",
+      "pass": true
+    },
+    {
+      "check": "Critical pin R9.1",
+      "pass": true
+    },
+    {
+      "check": "Critical pin R9.2",
+      "pass": true
+    },
+    {
+      "check": "Critical pin R10.1",
+      "pass": true
+    },
+    {
+      "check": "Critical pin R10.2",
+      "pass": true
+    },
+    {
+      "check": "Critical pin R11.1",
+      "pass": true
+    },
+    {
+      "check": "Critical pin R11.2",
+      "pass": true
+    },
+    {
+      "check": "JP101 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "JP101 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "JP101.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "JP101.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R104 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "R104 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "R104.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R104.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "J101 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "J101.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101.3 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101.4 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101.5 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101.6 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101.7 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101.8 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101.9 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101.10 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101.11 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101.12 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101.13 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101.14 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101.15 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101.16 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101.17 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101.18 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101.19 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J101.20 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C105 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "C105 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "C105.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C105.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R102 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "R102 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "R102.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R102.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C103 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "C103 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "C103.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C103.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C102 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "C102 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "C102.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C102.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "TP106 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "TP106 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "TP106.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "TP101 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "TP101 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "TP101.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "TP105 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "TP105 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "TP105.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C106 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "C106 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "C106.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C106.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U101 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "U101 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "U101.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U101.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U101.3 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U101.4 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U101.5 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U101.6 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U101.7 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U101.8 net preserved",
+      "pass": true
+    },
+    {
+      "check": "TP104 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "TP104 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "TP104.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C101 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "C101 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "C101.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C101.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "H102 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "H102 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "H102. net preserved",
+      "pass": true
+    },
+    {
+      "check": "C104 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "C104 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "C104.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "C104.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R101 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "R101 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "R101.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R101.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "JP102 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "JP102 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "JP102.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "JP102.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J102 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "J102 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "J102.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J102.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J102.3 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J102.4 net preserved",
+      "pass": true
+    },
+    {
+      "check": "J102.5 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R103 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "R103 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "R103.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "R103.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "TP103 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "TP103 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "TP103.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "H101 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "H101 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "H101. net preserved",
+      "pass": true
+    },
+    {
+      "check": "TP102 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "TP102 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "TP102.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U102 footprint value/library/rotation",
+      "pass": true
+    },
+    {
+      "check": "U102 exact pad geometry/functions/layers",
+      "pass": true
+    },
+    {
+      "check": "U102.1 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U102.2 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U102.3 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U102.4 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U102.5 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U102.6 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U102.7 net preserved",
+      "pass": true
+    },
+    {
+      "check": "U102.8 net preserved",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U101.1",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U101.2",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U101.3",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U101.4",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U101.5",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U101.6",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U101.7",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U101.8",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U102.1",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U102.2",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U102.3",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U102.4",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U102.5",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U102.6",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U102.7",
+      "pass": true
+    },
+    {
+      "check": "Critical pin U102.8",
+      "pass": true
+    },
+    {
+      "check": "Critical pin J102.1",
+      "pass": true
+    },
+    {
+      "check": "Critical pin J102.2",
+      "pass": true
+    },
+    {
+      "check": "Critical pin J102.3",
+      "pass": true
+    },
+    {
+      "check": "Critical pin J102.4",
+      "pass": true
+    },
+    {
+      "check": "Critical pin J102.5",
+      "pass": true
+    },
+    {
+      "check": "Critical pin R102.1",
+      "pass": true
+    },
+    {
+      "check": "Critical pin R102.2",
+      "pass": true
+    },
+    {
+      "check": "Critical pin R103.1",
+      "pass": true
+    },
+    {
+      "check": "Critical pin R103.2",
+      "pass": true
+    },
+    {
+      "check": "Critical pin R104.1",
+      "pass": true
+    },
+    {
+      "check": "Critical pin R104.2",
+      "pass": true
+    },
+    {
+      "check": "Critical pin JP102.1",
+      "pass": true
+    },
+    {
+      "check": "Critical pin JP102.2",
+      "pass": true
+    },
+    {
+      "check": "Only GND shared across section pads",
+      "pass": true
+    },
+    {
+      "check": "Footprint references complete unique",
+      "pass": true
+    },
+    {
+      "check": "Exactly three added ground traces",
+      "pass": true
+    },
+    {
+      "check": "All original tracks/vias preserved with net isolation",
+      "pass": true
+    },
+    {
+      "check": "Bridge positions and endpoints",
+      "pass": true
+    },
+    {
+      "check": "Two layers 1.6mm",
+      "pass": true
+    },
+    {
+      "check": "Panel DRC violations",
+      "pass": true
+    },
+    {
+      "check": "Panel DRC unconnected_items",
+      "pass": true
+    },
+    {
+      "check": "Panel DRC schematic_parity",
+      "pass": true
+    },
+    {
+      "check": "Panel ERC clear",
+      "pass": true
+    },
+    {
+      "check": "C4.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "C4.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C4.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "C4.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "TP102.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "TP102.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J2.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "J2.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J2.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "J2.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J2.3 front mask",
+      "pass": true
+    },
+    {
+      "check": "J2.3 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J2.4 front mask",
+      "pass": true
+    },
+    {
+      "check": "J2.4 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J2.5 front mask",
+      "pass": true
+    },
+    {
+      "check": "J2.5 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J2.6 front mask",
+      "pass": true
+    },
+    {
+      "check": "J2.6 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J2.7 front mask",
+      "pass": true
+    },
+    {
+      "check": "J2.7 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J2.8 front mask",
+      "pass": true
+    },
+    {
+      "check": "J2.8 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J2.9 front mask",
+      "pass": true
+    },
+    {
+      "check": "J2.9 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J2.SH front mask",
+      "pass": true
+    },
+    {
+      "check": "J2.SH netlist match",
+      "pass": true
+    },
+    {
+      "check": "J2.SH front mask",
+      "pass": true
+    },
+    {
+      "check": "J2.SH netlist match",
+      "pass": true
+    },
+    {
+      "check": "J2.SH front mask",
+      "pass": true
+    },
+    {
+      "check": "J2.SH netlist match",
+      "pass": true
+    },
+    {
+      "check": "J2.SH front mask",
+      "pass": true
+    },
+    {
+      "check": "J2.SH netlist match",
+      "pass": true
+    },
+    {
+      "check": "C102.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "C102.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C102.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "C102.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.1 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.2 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.3 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.3 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.3 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.4 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.4 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.4 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.5 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.5 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.5 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.6 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.6 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.6 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.7 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.7 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.7 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.8 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.8 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.8 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.9 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.9 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.9 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.10 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.10 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.10 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.11 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.11 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.11 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.12 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.12 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.12 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.13 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.13 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.13 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.14 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.14 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.14 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.15 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.15 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.15 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.16 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.16 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.16 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.17 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.17 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.17 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.18 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.18 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.18 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.19 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.19 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.19 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J101.20 front mask",
+      "pass": true
+    },
+    {
+      "check": "J101.20 back mask",
+      "pass": true
+    },
+    {
+      "check": "J101.20 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R1.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "R1.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R1.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "R1.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R102.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "R102.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R102.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "R102.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "TP5.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "TP5.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "TP1.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "TP1.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U3.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "U3.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U3.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "U3.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U3.3 front mask",
+      "pass": true
+    },
+    {
+      "check": "U3.3 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U3.4 front mask",
+      "pass": true
+    },
+    {
+      "check": "U3.4 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U3.5 front mask",
+      "pass": true
+    },
+    {
+      "check": "U3.5 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U3.6 front mask",
+      "pass": true
+    },
+    {
+      "check": "U3.6 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R9.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "R9.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R9.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "R9.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R2.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "R2.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R2.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "R2.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "TP4.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "TP4.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "TP2.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "TP2.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U101.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "U101.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U101.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "U101.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U101.3 front mask",
+      "pass": true
+    },
+    {
+      "check": "U101.3 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U101.4 front mask",
+      "pass": true
+    },
+    {
+      "check": "U101.4 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U101.5 front mask",
+      "pass": true
+    },
+    {
+      "check": "U101.5 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U101.6 front mask",
+      "pass": true
+    },
+    {
+      "check": "U101.6 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U101.7 front mask",
+      "pass": true
+    },
+    {
+      "check": "U101.7 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U101.8 front mask",
+      "pass": true
+    },
+    {
+      "check": "U101.8 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C106.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "C106.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C106.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "C106.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "JP101.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "JP101.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "JP101.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "JP101.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "TP104.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "TP104.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C3.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "C3.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C3.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "C3.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R6.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "R6.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R6.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "R6.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C2.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "C2.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C2.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "C2.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "TP103.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "TP103.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C105.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "C105.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C105.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "C105.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U2.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "U2.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U2.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "U2.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U2.3 front mask",
+      "pass": true
+    },
+    {
+      "check": "U2.3 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U2.4 front mask",
+      "pass": true
+    },
+    {
+      "check": "U2.4 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U2.5 front mask",
+      "pass": true
+    },
+    {
+      "check": "U2.5 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U2.6 front mask",
+      "pass": true
+    },
+    {
+      "check": "U2.6 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U2.7 front mask",
+      "pass": true
+    },
+    {
+      "check": "U2.7 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U2.8 front mask",
+      "pass": true
+    },
+    {
+      "check": "U2.8 netlist match",
+      "pass": true
+    },
+    {
+      "check": "TP105.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "TP105.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C104.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "C104.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C104.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "C104.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R101.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "R101.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R101.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "R101.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R10.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "R10.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R10.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "R10.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R4.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "R4.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R4.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "R4.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R8.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "R8.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R8.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "R8.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C103.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "C103.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C103.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "C103.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "TP101.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "TP101.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C5.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "C5.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C5.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "C5.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R3.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "R3.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R3.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "R3.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "TP6.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "TP6.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C1.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "C1.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C1.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "C1.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C6.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "C6.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C6.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "C6.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U102.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "U102.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U102.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "U102.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U102.3 front mask",
+      "pass": true
+    },
+    {
+      "check": "U102.3 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U102.4 front mask",
+      "pass": true
+    },
+    {
+      "check": "U102.4 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U102.5 front mask",
+      "pass": true
+    },
+    {
+      "check": "U102.5 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U102.6 front mask",
+      "pass": true
+    },
+    {
+      "check": "U102.6 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U102.7 front mask",
+      "pass": true
+    },
+    {
+      "check": "U102.7 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U102.8 front mask",
+      "pass": true
+    },
+    {
+      "check": "U102.8 netlist match",
+      "pass": true
+    },
+    {
+      "check": "TP3.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "TP3.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U1.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "U1.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U1.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "U1.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U1.3 front mask",
+      "pass": true
+    },
+    {
+      "check": "U1.3 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U1.4 front mask",
+      "pass": true
+    },
+    {
+      "check": "U1.4 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U1.5 front mask",
+      "pass": true
+    },
+    {
+      "check": "U1.5 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U1.6 front mask",
+      "pass": true
+    },
+    {
+      "check": "U1.6 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U1.7 front mask",
+      "pass": true
+    },
+    {
+      "check": "U1.7 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U1.8 front mask",
+      "pass": true
+    },
+    {
+      "check": "U1.8 netlist match",
+      "pass": true
+    },
+    {
+      "check": "JP1.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "JP1.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "JP1.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "JP1.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "JP102.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "JP102.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "JP102.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "JP102.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "TP106.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "TP106.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R104.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "R104.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R104.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "R104.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R7.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "R7.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R7.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "R7.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R103.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "R103.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R103.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "R103.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U4.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "U4.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U4.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "U4.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U4.3 front mask",
+      "pass": true
+    },
+    {
+      "check": "U4.3 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U4.4 front mask",
+      "pass": true
+    },
+    {
+      "check": "U4.4 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U4.5 front mask",
+      "pass": true
+    },
+    {
+      "check": "U4.5 netlist match",
+      "pass": true
+    },
+    {
+      "check": "U4.6 front mask",
+      "pass": true
+    },
+    {
+      "check": "U4.6 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J102.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "J102.1 back mask",
+      "pass": true
+    },
+    {
+      "check": "J102.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J102.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "J102.2 back mask",
+      "pass": true
+    },
+    {
+      "check": "J102.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J102.3 front mask",
+      "pass": true
+    },
+    {
+      "check": "J102.3 back mask",
+      "pass": true
+    },
+    {
+      "check": "J102.3 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J102.4 front mask",
+      "pass": true
+    },
+    {
+      "check": "J102.4 back mask",
+      "pass": true
+    },
+    {
+      "check": "J102.4 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J102.5 front mask",
+      "pass": true
+    },
+    {
+      "check": "J102.5 back mask",
+      "pass": true
+    },
+    {
+      "check": "J102.5 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.1 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.2 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.3 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.3 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.3 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.4 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.4 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.4 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.5 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.5 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.5 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.6 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.6 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.6 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.7 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.7 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.7 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.8 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.8 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.8 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.9 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.9 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.9 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.10 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.10 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.10 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.11 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.11 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.11 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.12 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.12 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.12 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.13 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.13 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.13 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.14 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.14 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.14 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.15 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.15 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.15 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.16 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.16 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.16 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.17 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.17 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.17 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.18 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.18 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.18 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.19 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.19 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.19 netlist match",
+      "pass": true
+    },
+    {
+      "check": "J1.20 front mask",
+      "pass": true
+    },
+    {
+      "check": "J1.20 back mask",
+      "pass": true
+    },
+    {
+      "check": "J1.20 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C101.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "C101.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "C101.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "C101.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R5.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "R5.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R5.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "R5.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R11.1 front mask",
+      "pass": true
+    },
+    {
+      "check": "R11.1 netlist match",
+      "pass": true
+    },
+    {
+      "check": "R11.2 front mask",
+      "pass": true
+    },
+    {
+      "check": "R11.2 netlist match",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv C1",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv C2",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv C3",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv C4",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv C5",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv C6",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv C101",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv C102",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv C103",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv C104",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv C105",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv C106",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv J2",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv R1",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv R2",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv R3",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv R4",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv R5",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv R6",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv R7",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv R8",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv R9",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv R10",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv R11",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv R101",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv R102",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv R103",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv R104",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv U1",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv U2",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv U3",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv U4",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv U101",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-All-SMD.csv U102",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv C1",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv C2",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv C3",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv C4",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv C5",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv C6",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv C101",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv C102",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv C103",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv C104",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv C105",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv C106",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv J2",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv R1",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv R2",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv R3",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv R4",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv R5",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv R6",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv R7",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv R8",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv R9",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv R10",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv R11",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv R101",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv R102",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv R103",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv R104",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv U1",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv U2",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv U101",
+      "pass": true
+    },
+    {
+      "check": "CPL-Top-Factory.csv U102",
+      "pass": true
+    },
+    {
+      "check": "After-Cut-KB violations",
+      "pass": true
+    },
+    {
+      "check": "After-Cut-KB unconnected_items",
+      "pass": true
+    },
+    {
+      "check": "After-Cut-KB all section footprints retained",
+      "pass": true
+    },
+    {
+      "check": "After-Cut-GPS violations",
+      "pass": true
+    },
+    {
+      "check": "After-Cut-GPS unconnected_items",
+      "pass": true
+    },
+    {
+      "check": "After-Cut-GPS all section footprints retained",
+      "pass": true
+    }
+  ]
+}

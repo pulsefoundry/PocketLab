@@ -1,0 +1,9 @@
+{
+  "samples": 55078,
+  "end_time_s": 0.055,
+  "max_RP15_V": 2.45704287,
+  "min_RP15_V": -0.159112339,
+  "min_Vsg_valid_1p5_V": 4.15555037,
+  "min_Vsg_valid_3_V": 4.01542119,
+  "max_abs_Vsg_off_after_12ms_V": 0.011771737
+}

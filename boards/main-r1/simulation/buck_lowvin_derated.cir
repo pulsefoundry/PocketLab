@@ -1,0 +1,33 @@
+PocketLab 5V to 3.3V - TI TPS62160 transient model
+.include TPS62160_ngspice.lib
+.param VIN_DC=4.75 COUT=11u
+Vsrc source 0 PWL(0 0 10u 0 110u {VIN_DC})
+Rsource source vin 0.10
+Cin vin 0 10u
+Cinhf vin 0 100n
+XU2 vin vin 0 0 0 pg fb vout sw TPS62160_TRANS
+L2 sw lind 2.2u
+Rind lind vout 0.056
+Rcesr vout co 0.01
+Cout co 0 {COUT}
+Chf vout 0 100n
+R14 vout fb 470k
+R15 fb 0 150k
+Rpg vout pg 100k
+Iload vout 0 PWL(0 0 1m 0.1 2m 0.1 2.01m 0.7 3m 0.7 3.01m 0.1 4m 0.1)
+.options method=gear reltol=0.003 abstol=1n vntol=10u itl4=500
+.save v(vin) v(vout) i(L2) v(pg)
+.tran 50n 4m 0 50n uic
+.meas tran vout_avg AVG v(vout) FROM=1.5m TO=1.9m
+.meas tran vout_min MIN v(vout) FROM=1.5m TO=3.9m
+.meas tran vout_max MAX v(vout) FROM=1.5m TO=3.9m
+.meas tran ripple_pp PP v(vout) FROM=2.7m TO=2.9m
+.meas tran peak_il MAX i(L2)
+.control
+run
+set wr_singlescale
+set wr_vecnames
+wrdata buck_lowvin_derated.dat v(vin) v(vout) i(L2) v(pg)
+quit
+.endc
+.end

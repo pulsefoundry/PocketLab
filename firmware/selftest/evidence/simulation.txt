@@ -1,0 +1,2 @@
+PASS image header, startup, RAM, CRC, timer wrap, GPIO output whitelist, LED, UART, USB requests and nonce, four keys, bounce and simultaneous keys
+PASS bad CRC + PHY timeout: UART fault report, four flashes, loop alive

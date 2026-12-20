@@ -1,0 +1,3684 @@
+{
+  "date": "2026-12-10",
+  "critical_pin_rows": 188,
+  "total_checks": 919,
+  "passed": 919,
+  "checks": [
+    {
+      "check": "U1.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.3 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.3 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.4 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.4 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.5 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.5 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.6 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.6 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.7 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.7 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.8 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.8 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.9 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.9 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.10 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.10 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.11 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.11 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.12 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.12 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.13 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.13 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.14 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.14 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.15 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.15 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.16 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.16 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.17 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.17 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.18 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.18 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.19 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.19 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.20 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.20 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.21 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.21 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.22 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.22 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.23 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.23 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.24 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.24 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U1.25 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U1.25 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.3 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.3 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.4 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.4 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.5 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.5 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.6 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.6 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.7 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.7 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.8 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.8 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.9 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.9 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.10 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.10 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.11 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.11 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.12 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.12 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.13 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.13 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.14 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.14 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.15 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.15 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.16 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.16 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.17 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.17 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.18 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.18 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.19 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.19 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.20 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.20 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.21 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.21 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.22 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.22 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.23 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.23 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.24 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.24 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U3.25 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U3.25 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.3 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.3 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.4 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.4 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.5 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.5 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.6 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.6 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.7 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.7 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.8 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.8 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.9 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.9 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.10 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.10 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.11 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.11 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.12 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.12 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.13 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.13 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.14 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.14 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.15 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.15 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.16 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.16 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.17 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.17 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.18 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.18 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.19 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.19 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.20 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.20 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.21 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U4.21 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.21 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.21 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.21 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U4.21 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U5.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U5.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U5.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U5.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U5.3 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U5.3 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U5.4 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U5.4 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U5.5 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U5.5 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U5.6 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U5.6 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U5.7 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U5.7 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U5.8 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U5.8 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U6.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U6.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U6.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U6.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U6.3 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U6.3 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U6.4 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U6.4 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U6.5 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U6.5 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U6.6 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U6.6 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U7.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U7.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U7.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U7.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U7.3 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U7.3 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U7.4 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U7.4 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U7.5 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U7.5 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U7.6 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U7.6 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U7.7 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U7.7 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "U7.8 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "U7.8 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q1.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q1.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q1.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q1.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q1.3 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q1.3 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q1.4 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q1.4 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q1.5 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q1.5 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q1.6 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q1.6 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q1.7 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q1.7 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q1.8 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q1.8 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q2.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q2.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q2.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q2.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q2.3 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q2.3 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q10.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q10.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q10.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q10.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q10.3 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q10.3 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "D3.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "D3.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "D3.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "D3.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "D3.3 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "D3.3 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "D4.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "D4.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "D4.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "D4.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "D4.3 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "D4.3 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q3.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q3.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q3.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q3.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q3.3 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q3.3 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q8.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q8.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q8.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q8.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q8.3 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q8.3 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q9.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q9.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q9.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q9.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q9.3 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q9.3 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J2.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J2.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J2.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J2.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J3.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J3.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J3.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J3.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J3.3 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J3.3 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J3.4 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J3.4 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J4.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J4.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J4.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J4.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J4.3 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J4.3 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J4.4 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J4.4 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J4.5 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J4.5 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J4.6 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J4.6 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J5.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J5.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J5.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J5.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J6.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J6.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J6.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J6.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "D1.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "D1.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "D1.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "D1.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "D1.3 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "D1.3 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "D1.4 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "D1.4 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "D1.5 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "D1.5 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "D1.6 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "D1.6 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "R16.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "R16.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "R16.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "R16.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "F1.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "F1.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "F1.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "F1.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q4.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q4.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q4.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q4.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q4.3 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q4.3 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q4.4 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q4.4 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q4.5 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q4.5 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q4.6 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q4.6 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q4.7 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q4.7 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q4.8 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q4.8 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q6.1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q6.1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q6.2 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q6.2 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q6.3 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q6.3 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q6.4 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q6.4 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q6.5 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q6.5 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q6.6 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q6.6 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q6.7 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q6.7 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "Q6.8 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "Q6.8 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.A1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J1.A1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.A4 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J1.A4 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.A5 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J1.A5 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.A6 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J1.A6 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.A7 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J1.A7 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.A8 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J1.A8 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.A9 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J1.A9 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.A12 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J1.A12 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.B1 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J1.B1 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.B4 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J1.B4 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.B5 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J1.B5 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.B6 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J1.B6 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.B7 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J1.B7 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.B8 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J1.B8 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.B9 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J1.B9 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.B12 physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J1.B12 datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.SH physical pad exists",
+      "pass": true
+    },
+    {
+      "check": "J1.SH datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.SH datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.SH datasheet net",
+      "pass": true
+    },
+    {
+      "check": "J1.SH datasheet net",
+      "pass": true
+    },
+    {
+      "check": "R24.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R24.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C14.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C14.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R2.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R2.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R8.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R8.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J2.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J2.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R35.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R35.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.3 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.4 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.5 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.6 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.7 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.8 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.9 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.10 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.11 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.12 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.13 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.14 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.15 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.16 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.17 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.18 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.19 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.20 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.21 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.22 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.23 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.24 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U1.25 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C8.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C8.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C19.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C19.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C36.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C36.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C35.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C35.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "TP6.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R26.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R26.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "D2.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "D2.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R16.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R16.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C33.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C33.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R14.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R14.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C13.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C13.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q6.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q6.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q6.3 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q6.4 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q6.5 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q6.6 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q6.7 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q6.8 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C3.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C3.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J3.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J3.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J3.3 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J3.4 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R27.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R27.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R32.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R32.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R23.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R23.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R3.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R3.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q10.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q10.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q10.3 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q9.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q9.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q9.3 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q8.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q8.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q8.3 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C26.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C26.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R5.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R5.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C2.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C2.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C6.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C6.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "TP4.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C18.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C18.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.3 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.4 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.5 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.6 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.7 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.8 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.9 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.10 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.11 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.12 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.13 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.14 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.15 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.16 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.17 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.18 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.19 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.20 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.21 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.21 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.21 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.21 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U4.21 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R20.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R20.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "SW1.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "SW1.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "SW1.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "SW1.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "TP3.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R15.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R15.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C23.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C23.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q3.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q3.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q3.3 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "D1.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "D1.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "D1.3 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "D1.4 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "D1.5 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "D1.6 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "TP5.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R25.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R25.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "JP1.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "JP1.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C30.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C30.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C24.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C24.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C21.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C21.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.A1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.A4 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.A5 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.A6 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.A7 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.A8 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.A9 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.A12 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.B1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.B4 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.B5 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.B6 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.B7 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.B8 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.B9 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.B12 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.SH schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.SH schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.SH schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J1.SH schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R13.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R13.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "D3.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "D3.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "D3.3 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "L1.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "L1.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J5.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J5.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R4.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R4.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "TP2.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C12.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C12.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C1.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C1.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C31.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C31.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C20.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C20.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R12.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R12.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C5.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C5.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C10.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C10.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q4.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q4.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q4.3 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q4.4 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q4.5 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q4.6 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q4.7 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q4.8 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C28.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C28.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q1.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q1.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q1.3 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q1.4 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q1.5 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q1.6 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q1.7 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q1.8 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C11.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C11.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R18.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R18.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C34.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C34.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J6.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J6.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C29.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C29.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C32.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C32.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q2.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q2.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Q2.3 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C9.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C9.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C25.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C25.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "D4.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "D4.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "D4.3 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "TP10.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R21.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R21.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R19.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R19.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C4.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C4.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.3 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.4 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.5 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.6 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.7 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.8 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.9 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.10 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.11 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.12 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.13 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.14 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.15 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.16 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.17 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.18 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.19 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.20 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.21 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.22 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.23 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.24 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U3.25 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R11.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R11.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U7.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U7.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U7.3 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U7.4 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U7.5 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U7.6 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U7.7 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U7.8 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R9.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R9.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R6.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R6.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "F1.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "F1.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C7.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C7.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R28.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R28.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R29.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R29.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "TP1.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R10.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R10.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "TP8.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R22.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R22.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C17.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C17.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "TP12.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "TP11.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "TP9.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C16.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C16.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U6.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U6.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U6.3 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U6.4 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U6.5 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U6.6 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C27.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C27.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R17.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R17.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "L2.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "L2.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R33.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R33.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "TP7.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R34.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R34.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U5.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U5.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U5.3 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U5.4 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U5.5 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U5.6 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U5.7 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "U5.8 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C22.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C22.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C15.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "C15.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R1.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R1.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R7.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "R7.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J4.1 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J4.2 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J4.3 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J4.4 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J4.5 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "J4.6 schematic agreement",
+      "pass": true
+    },
+    {
+      "check": "Manual via 29.250 9.250 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 30.000 9.250 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 30.750 9.250 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 29.250 10.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 30.000 10.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 30.750 10.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 29.250 10.750 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 30.000 10.750 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 30.750 10.750 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 26.500 1.700 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 29.500 2.400 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 36.000 15.975 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 40.000 17.300 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 35.800 18.475 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 47.700 5.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 51.700 17.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 57.000 2.800 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 56.200 15.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 57.700 9.600 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 58.500 9.600 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 57.700 10.400 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 58.500 10.400 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 57.700 11.200 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 58.500 11.200 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 57.700 12.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 58.500 12.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 63.000 16.775 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 63.800 16.775 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 66.000 16.775 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 66.800 16.775 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 69.000 16.775 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 69.800 16.775 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 72.000 16.775 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 72.800 16.775 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 68.300 9.225 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 23.200 13.500 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 26.700 12.300 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 7.400 18.400 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 8.600 18.400 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 7.400 19.600 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 8.600 19.600 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 72.000 24.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 76.400 34.000 net remains V5_OUT",
+      "pass": true
+    },
+    {
+      "check": "Manual via 77.200 34.000 net remains V5_OUT",
+      "pass": true
+    },
+    {
+      "check": "Manual via 76.800 34.800 net remains V5_OUT",
+      "pass": true
+    },
+    {
+      "check": "Manual via 71.000 38.000 net remains V5_OUT",
+      "pass": true
+    },
+    {
+      "check": "Manual via 71.000 38.800 net remains V5_OUT",
+      "pass": true
+    },
+    {
+      "check": "Manual via 74.600 39.500 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 70.500 28.300 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 4.600 55.000 net remains CELL_N",
+      "pass": true
+    },
+    {
+      "check": "Manual via 5.400 55.000 net remains CELL_N",
+      "pass": true
+    },
+    {
+      "check": "Manual via 22.500 42.000 net remains BMS_D",
+      "pass": true
+    },
+    {
+      "check": "Manual via 24.500 42.000 net remains BMS_D",
+      "pass": true
+    },
+    {
+      "check": "Manual via 22.500 44.000 net remains BMS_D",
+      "pass": true
+    },
+    {
+      "check": "Manual via 24.500 44.000 net remains BMS_D",
+      "pass": true
+    },
+    {
+      "check": "Manual via 27.200 55.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 27.200 55.800 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 26.400 55.400 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 12.600 50.000 net remains BAT",
+      "pass": true
+    },
+    {
+      "check": "Manual via 13.400 50.000 net remains BAT",
+      "pass": true
+    },
+    {
+      "check": "Manual via 13.000 50.800 net remains BAT",
+      "pass": true
+    },
+    {
+      "check": "Manual via 33.600 15.525 net remains BAT",
+      "pass": true
+    },
+    {
+      "check": "Manual via 34.400 15.525 net remains BAT",
+      "pass": true
+    },
+    {
+      "check": "Manual via 34.000 14.725 net remains BAT",
+      "pass": true
+    },
+    {
+      "check": "Manual via 55.600 28.600 net remains V5_RAW",
+      "pass": true
+    },
+    {
+      "check": "Manual via 55.600 29.400 net remains V5_RAW",
+      "pass": true
+    },
+    {
+      "check": "Manual via 74.600 18.500 net remains V5_RAW",
+      "pass": true
+    },
+    {
+      "check": "Manual via 75.400 18.500 net remains V5_RAW",
+      "pass": true
+    },
+    {
+      "check": "Manual via 62.800 28.500 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 62.800 29.500 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 5.000 40.000 net remains CELL_N",
+      "pass": true
+    },
+    {
+      "check": "Manual via 5.000 46.000 net remains CELL_N",
+      "pass": true
+    },
+    {
+      "check": "Manual via 10.000 46.000 net remains CELL_N",
+      "pass": true
+    },
+    {
+      "check": "Manual via 4.000 11.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 4.000 17.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 14.000 20.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 20.000 27.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 27.000 27.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 36.000 31.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 39.000 46.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 46.000 51.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 50.000 42.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 57.000 49.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 62.000 42.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 74.000 45.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "Manual via 63.000 57.000 net remains GND",
+      "pass": true
+    },
+    {
+      "check": "J1 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "U1 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C1 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C2 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R1 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R2 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R3 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "Q1 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R4 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "Q2 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R5 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C3 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C4 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "D1 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "U3 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C5 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C6 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C7 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C8 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "L1 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C9 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C10 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C11 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R6 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R7 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "Q3 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R8 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R9 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C12 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "J2 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R10 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "D2 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R11 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "J5 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "F1 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "U6 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R12 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C13 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R13 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R14 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R15 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "Q4 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "Q6 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R16 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "U7 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C14 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C15 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C16 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R17 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R18 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C17 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R19 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "SW1 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "J6 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "Q8 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R20 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R21 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R22 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "Q9 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R23 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "JP1 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R24 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "U4 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "L2 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C18 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C19 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C20 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C21 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C22 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C23 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R25 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R26 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R27 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R28 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R29 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C24 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C25 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C26 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C27 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C28 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C29 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C30 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "U5 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C31 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C32 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R32 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C34 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "J3 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "J4 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C33 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "TP1 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "TP2 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "TP3 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "TP4 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "TP5 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "TP6 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "TP7 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "TP8 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "TP9 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "TP10 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "TP11 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "TP12 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C35 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "C36 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R35 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "Q10 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "D4 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "D3 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R33 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "R34 pads match physical numbering",
+      "pass": true
+    },
+    {
+      "check": "JP1 default open footprint",
+      "pass": true
+    },
+    {
+      "check": "No hidden DRC exclusions",
+      "pass": true
+    },
+    {
+      "check": "DRC.json/violations empty",
+      "pass": true
+    },
+    {
+      "check": "DRC.json/unconnected_items empty",
+      "pass": true
+    },
+    {
+      "check": "DRC.json/schematic_parity empty",
+      "pass": true
+    },
+    {
+      "check": "ERC zero violations",
+      "pass": true
+    }
+  ]
+}

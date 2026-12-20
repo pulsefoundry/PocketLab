@@ -1,0 +1,7 @@
+﻿Item,Quantity,Specification,Notes
+FC-20 排线,2,2×10 2.54mm 母头；1:1 直通；≤100mm,两块各一条；逐脚导通核对
+成品 GNSS 小板,1,参考 Waveshare L76K GPS Module；5V 输入；3.3V UART,必须是带稳压的成品小板，不是裸 L76K；采购链接见 README
+GNSS 天线,1,与所购 GNSS 小板匹配的原配/配套 I-PEX 天线,确认是否包含在小板套装中；不要重复购；天线需独立固定
+GNSS 转接线束,1,GNSS 小板原配 PH2.0 线束至本板 1×5 2.54mm 母壳/端子,按 VCC/GND/TX/RX/PPS 重排；不按线色；建议≤100mm
+microSDHC 卡,1,8–32GB；FAT32,与主板自带卡槽不是同一张卡；初始化后首测1MHz
+M2.5 安装螺钉/绝缘柱,4,匹配实际外壳高度,两块各2处；GNSS小板另行绝缘固定

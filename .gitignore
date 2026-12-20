@@ -1,0 +1,39 @@
+# Editor, KiCad and system state
+.DS_Store
+Thumbs.db
+*.kicad_prl
+*.kicad_pro-bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+~*
+*.lck
+fp-info-cache
+.vscode/
+.idea/
+# Local environments, generated firmware, device reads and private settings
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+*.o
+*.elf
+*.bin
+!boards/**/firmware/**/module-id.bin
+!boards/*/firmware/module-id.bin
+# Generated analog simulation data and downloaded models
+*.dat
+*.raw
+*.lib
+*.log
+!firmware/blink/evidence/*.log
+input-logic-cases/
+# Private project exports and vendor packages
+work/
+outputs/
+*.xlsx
+*.zip
+!boards/*/manufacturing/*-Gerber.zip
