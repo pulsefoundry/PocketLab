@@ -5,11 +5,10 @@
 *Portable modular instrument built around the HPM6P81 RISC-V MCU. KiCad hardware, manufacturing files, bare-metal firmware and first-board test results.*
 
 <p align="center">
-  <img src="boards/main-r1/docs/Gerber-top.svg" width="300" alt="PocketLab 主板 R1 顶层 Gerber 预览">
-  <img src="boards/gps-kb-panel-r1/docs/Gerber-top.png" width="360" alt="左侧为知识库，右侧为 GPS 的双模块拼板">
+  <a href="boards/main-r1/docs/main-r1-assembled.jpg?raw=1"><img src="boards/main-r1/docs/main-r1-assembled.jpg" width="760" alt="PocketLab R1 首块主板实拍，顶部为 A、B 两个插件槽，右侧为 microSD 卡座，右下角为 USB-C 数据口"></a>
 </p>
 
-<p align="center">主板 R1 与 GPS / 知识库拼板 R1 · 制造层预览，比例不同</p>
+<p align="center">PocketLab R1 首板实拍 · 80 × 100 mm · <a href="boards/main-r1/docs/Assembly-Top.svg">对照装配位号图</a></p>
 
 ## 第一块主板已经运行
 
@@ -25,6 +24,15 @@ HPM6P81IPB1 从内置 Flash 启动。自检程序通过 USB CDC 向 Mac 报告�
 
 [实测报告](firmware/selftest/实测报告.md) · [原始串口记录](firmware/selftest/evidence/) · [主板引脚分配](boards/main-r1/firmware/pinmap.json) · [连接器定义](boards/main-r1/docs/Connector-Pinout.csv)
 
+## 主板 R1 原理图
+
+点击下方预览可放大查看单页，也可以打开[完整原理图（3 页 PDF）](boards/main-r1/docs/Schematic.pdf)或 [KiCad 源工程](boards/main-r1/hardware/)。
+
+| 01 · 主控与时钟 | 02 · 电源与保护 | 03 · 插槽与外设 |
+| :---: | :---: | :---: |
+| [![主控、晶振与复位电路](boards/main-r1/docs/schematic-mcu.png)](boards/main-r1/docs/schematic-mcu.png?raw=1) | [![主板稳压与双槽限流电路](boards/main-r1/docs/schematic-power.png)](boards/main-r1/docs/schematic-power.png?raw=1) | [![插件槽及显示、存储和 USB 接口](boards/main-r1/docs/schematic-io.png)](boards/main-r1/docs/schematic-io.png?raw=1) |
+| HPM6P81、24 MHz 晶振、启动与复位 | 5 V 输入、3.3 V 稳压、插槽限流 | 双插件槽、LCD、microSD、USB-C |
+
 ## 硬件
 
 每份工程的 `hardware/` 目录包含 KiCad 10 原理图、PCB 和本地库。`manufacturing/` 目录提供对应版本的 Gerber、设计 BOM 和贴片坐标。
@@ -38,6 +46,17 @@ HPM6P81IPB1 从内置 Flash 启动。自检程序通过 USB CDC 向 Mac 报告�
 | [离线知识库 R1](boards/kb-r1/) | 36 × 44 mm · 2 层 | 单板制板选项，使用独立 microSD | [原理图](boards/kb-r1/docs/Schematic.pdf) · [Gerber](boards/kb-r1/manufacturing/PocketLab-KB-R1-Gerber.zip) |
 
 两块插件可选拼板或单独制作。拼板有独立的位号、BOM 和坐标，使用时请按[分板说明](boards/gps-kb-panel-r1/docs/Manufacturing-and-Depanel.md)操作。五份制造包的 SHA-256 见 [GERBERS.sha256](GERBERS.sha256)。
+
+<details>
+<summary>展开查看主板 R1 和 GPS / 知识库拼板 R1 的顶层 Gerber 预览</summary>
+
+<p align="center">
+  <img src="boards/main-r1/docs/Gerber-top.svg" width="300" alt="PocketLab 主板 R1 顶层 Gerber 预览">
+  <img src="boards/gps-kb-panel-r1/docs/Gerber-top.png" width="360" alt="左侧为知识库，右侧为 GPS 的双模块拼板">
+</p>
+
+<p align="center">两张预览图的比例不同。</p>
+</details>
 
 ### 连接和验证范围
 
